@@ -1,0 +1,396 @@
+player_id,player_name,country,role,batting_style,bowling_style
+1,Virat Kohli,India,Batter,Right-hand bat,Does not bowl
+2,Rohit Sharma,India,Batter,Right-hand bat,Does not bowl
+3,Shikhar Dhawan,India,Batter,Left-hand bat,Does not bowl
+4,David Warner,Australia,Batter,Left-hand bat,Does not bowl
+5,KL Rahul,India,Wicketkeeper-Batter,Right-hand bat,Does not bowl
+6,Suresh Raina,India,Batter,Left-hand bat,Does not bowl
+7,AB de Villiers,South Africa,Wicketkeeper-Batter,Right-hand bat,Does not bowl
+8,Chris Gayle,West Indies,Batter,Left-hand bat,Does not bowl
+9,Ajinkya Rahane,India,Batter,Right-hand bat,Does not bowl
+10,Faf du Plessis,South Africa,Batter,Right-hand bat,Does not bowl
+11,Steve Smith,Australia,Batter,Right-hand bat,Does not bowl
+12,Shreyas Iyer,India,Batter,Right-hand bat,Does not bowl
+13,Sanju Samson,India,Wicketkeeper-Batter,Right-hand bat,Does not bowl
+14,Rishabh Pant,India,Wicketkeeper-Batter,Left-hand bat,Does not bowl
+15,Ishan Kishan,India,Wicketkeeper-Batter,Left-hand bat,Does not bowl
+16,Suryakumar Yadav,India,Batter,Right-hand bat,Does not bowl
+17,Shubman Gill,India,Batter,Right-hand bat,Does not bowl
+18,Ruturaj Gaikwad,India,Batter,Right-hand bat,Does not bowl
+19,Yashasvi Jaiswal,India,Batter,Left-hand bat,Does not bowl
+20,Prithvi Shaw,India,Batter,Right-hand bat,Does not bowl
+21,Mayank Agarwal,India,Batter,Right-hand bat,Does not bowl
+22,Manish Pandey,India,Batter,Right-hand bat,Does not bowl
+23,Ambati Rayudu,India,Batter,Right-hand bat,Does not bowl
+24,Dinesh Karthik,India,Wicketkeeper-Batter,Right-hand bat,Does not bowl
+25,Robin Uthappa,India,Wicketkeeper-Batter,Right-hand bat,Does not bowl
+26,Gautam Gambhir,India,Batter,Left-hand bat,Does not bowl
+27,Virender Sehwag,India,Batter,Right-hand bat,Does not bowl
+28,Sachin Tendulkar,India,Batter,Right-hand bat,Does not bowl
+29,Rahul Dravid,India,Batter,Right-hand bat,Does not bowl
+30,Adam Gilchrist,Australia,Wicketkeeper-Batter,Left-hand bat,Does not bowl
+31,Michael Hussey,Australia,Batter,Left-hand bat,Does not bowl
+32,Matthew Hayden,Australia,Batter,Left-hand bat,Does not bowl
+33,Shane Watson,Australia,All-rounder,Right-hand bat,Right-arm fast-medium
+34,Kevin Pietersen,England,Batter,Right-hand bat,Does not bowl
+35,Jos Buttler,England,Wicketkeeper-Batter,Right-hand bat,Does not bowl
+36,Jonny Bairstow,England,Wicketkeeper-Batter,Right-hand bat,Does not bowl
+37,Quinton de Kock,South Africa,Wicketkeeper-Batter,Left-hand bat,Does not bowl
+38,Heinrich Klaasen,South Africa,Wicketkeeper-Batter,Right-hand bat,Does not bowl
+39,Travis Head,Australia,Batter,Left-hand bat,Does not bowl
+40,Glenn Maxwell,Australia,All-rounder,Right-hand bat,Right-arm offbreak
+41,Kane Williamson,New Zealand,Batter,Right-hand bat,Does not bowl
+42,Aaron Finch,Australia,Batter,Right-hand bat,Does not bowl
+43,Brendon McCullum,New Zealand,Batter,Right-hand bat,Does not bowl
+44,Kieron Pollard,West Indies,All-rounder,Right-hand bat,Right-arm medium
+45,Andre Russell,West Indies,All-rounder,Right-hand bat,Right-arm fast
+46,Sunil Narine,West Indies,All-rounder,Left-hand bat,Right-arm offbreak
+47,Hardik Pandya,India,All-rounder,Right-hand bat,Right-arm fast-medium
+48,Ravindra Jadeja,India,All-rounder,Left-hand bat,Left-arm orthodox
+49,Ravichandran Ashwin,India,All-rounder,Right-hand bat,Right-arm offbreak
+50,Axar Patel,India,All-rounder,Left-hand bat,Left-arm orthodox
+51,Krunal Pandya,India,All-rounder,Left-hand bat,Left-arm orthodox
+52,Washington Sundar,India,All-rounder,Left-hand bat,Right-arm offbreak
+53,Shivam Dube,India,All-rounder,Left-hand bat,Right-arm medium
+54,Marcus Stoinis,Australia,All-rounder,Right-hand bat,Right-arm medium
+55,Mitchell Marsh,Australia,All-rounder,Right-hand bat,Right-arm fast-medium
+56,Pat Cummins,Australia,Bowler,Right-hand bat,Right-arm fast
+57,Sam Curran,England,All-rounder,Left-hand bat,Left-arm fast-medium
+58,Ben Stokes,England,All-rounder,Left-hand bat,Right-arm fast-medium
+59,Moeen Ali,England,All-rounder,Left-hand bat,Right-arm offbreak
+60,Liam Livingstone,England,All-rounder,Right-hand bat,Right-arm legbreak
+61,Jofra Archer,England,Bowler,Right-hand bat,Right-arm fast
+62,Rashid Khan,Afghanistan,Bowler,Right-hand bat,Left-arm wrist-spin
+63,Trent Boult,New Zealand,Bowler,Right-hand bat,Left-arm fast-medium
+64,Kagiso Rabada,South Africa,Bowler,Right-hand bat,Right-arm fast
+65,Lasith Malinga,Sri Lanka,Bowler,Right-hand bat,Right-arm fast
+66,Dale Steyn,South Africa,Bowler,Right-hand bat,Right-arm fast
+67,Harbhajan Singh,India,Bowler,Right-hand bat,Right-arm offbreak
+68,Amit Mishra,India,Bowler,Right-hand bat,Right-arm legbreak
+69,Piyush Chawla,India,Bowler,Right-hand bat,Right-arm legbreak
+70,Yuzvendra Chahal,India,Bowler,Right-hand bat,Right-arm legbreak
+71,Kuldeep Yadav,India,Bowler,Left-hand bat,Left-arm wrist-spin
+72,Bhuvneshwar Kumar,India,Bowler,Right-hand bat,Right-arm fast-medium
+73,Jasprit Bumrah,India,Bowler,Right-hand bat,Right-arm fast
+74,Mohammed Shami,India,Bowler,Right-hand bat,Right-arm fast-medium
+75,Mohammed Siraj,India,Bowler,Right-hand bat,Right-arm fast
+76,Arshdeep Singh,India,Bowler,Left-hand bat,Left-arm fast-medium
+77,Umesh Yadav,India,Bowler,Right-hand bat,Right-arm fast
+78,Ishant Sharma,India,Bowler,Right-hand bat,Right-arm fast-medium
+79,Zaheer Khan,India,Bowler,Left-hand bat,Left-arm fast-medium
+80,Dwayne Bravo,West Indies,All-rounder,Right-hand bat,Right-arm fast-medium
+81,Sandeep Sharma,India,Bowler,Right-hand bat,Right-arm fast-medium
+82,T Natarajan,India,Bowler,Left-hand bat,Left-arm fast-medium
+83,Harshal Patel,India,Bowler,Right-hand bat,Right-arm fast-medium
+84,Deepak Chahar,India,Bowler,Right-hand bat,Right-arm fast-medium
+85,Shardul Thakur,India,All-rounder,Right-hand bat,Right-arm fast-medium
+86,Varun Chakravarthy,India,Bowler,Right-hand bat,Right-arm legbreak
+87,Ravi Bishnoi,India,Bowler,Right-hand bat,Right-arm legbreak
+88,Mohit Sharma,India,Bowler,Right-hand bat,Right-arm medium
+89,Mitchell Starc,Australia,Bowler,Left-hand bat,Left-arm fast
+90,Josh Hazlewood,Australia,Bowler,Left-hand bat,Right-arm fast-medium
+91,Adam Zampa,Australia,Bowler,Right-hand bat,Right-arm legbreak
+92,Shakib Al Hasan,Bangladesh,All-rounder,Left-hand bat,Left-arm orthodox
+93,Mustafizur Rahman,Bangladesh,Bowler,Left-hand bat,Left-arm fast-medium
+94,Imran Tahir,South Africa,Bowler,Right-hand bat,Right-arm legbreak
+95,Marco Jansen,South Africa,All-rounder,Left-hand bat,Left-arm fast-medium
+96,Anrich Nortje,South Africa,Bowler,Right-hand bat,Right-arm fast
+97,Lungi Ngidi,South Africa,Bowler,Right-hand bat,Right-arm fast
+98,David Miller,South Africa,Batter,Left-hand bat,Does not bowl
+99,Rahmanullah Gurbaz,Afghanistan,Wicketkeeper-Batter,Right-hand bat,Does not bowl
+100,Nicholas Pooran,West Indies,Wicketkeeper-Batter,Left-hand bat,Does not bowl
+101,Shimron Hetmyer,West Indies,Batter,Left-hand bat,Does not bowl
+102,Rovman Powell,West Indies,Batter,Right-hand bat,Does not bowl
+103,Tilak Varma,India,Batter,Left-hand bat,Does not bowl
+104,Rinku Singh,India,Batter,Left-hand bat,Does not bowl
+105,Venkatesh Iyer,India,All-rounder,Left-hand bat,Right-arm medium
+106,Rajat Patidar,India,Batter,Right-hand bat,Does not bowl
+107,Sai Sudharsan,India,Batter,Left-hand bat,Does not bowl
+108,Abhishek Sharma,India,All-rounder,Left-hand bat,Left-arm orthodox
+109,Nitish Kumar Reddy,India,All-rounder,Right-hand bat,Right-arm medium
+110,Riyan Parag,India,All-rounder,Right-hand bat,Right-arm offbreak
+111,Dhruv Jurel,India,Wicketkeeper-Batter,Right-hand bat,Does not bowl
+112,Jitesh Sharma,India,Wicketkeeper-Batter,Right-hand bat,Does not bowl
+113,Phil Salt,England,Wicketkeeper-Batter,Right-hand bat,Does not bowl
+114,MS Dhoni,India,Wicketkeeper-Batter,Right-hand bat,Does not bowl
+115,Yusuf Pathan,India,All-rounder,Right-hand bat,Right-arm offbreak
+116,Irfan Pathan,India,All-rounder,Left-hand bat,Left-arm fast-medium
+117,Murali Vijay,India,Batter,Right-hand bat,Does not bowl
+118,Wriddhiman Saha,India,Wicketkeeper-Batter,Right-hand bat,Does not bowl
+119,Naman Ojha,India,Wicketkeeper-Batter,Right-hand bat,Does not bowl
+120,Parthiv Patel,India,Wicketkeeper-Batter,Left-hand bat,Does not bowl
+121,Jacques Kallis,South Africa,All-rounder,Right-hand bat,Right-arm fast-medium
+122,Mahela Jayawardene,Sri Lanka,Batter,Right-hand bat,Does not bowl
+123,Kumar Sangakkara,Sri Lanka,Wicketkeeper-Batter,Left-hand bat,Does not bowl
+124,Muttiah Muralitharan,Sri Lanka,Bowler,Right-hand bat,Right-arm offbreak
+125,Shane Warne,Australia,Bowler,Right-hand bat,Right-arm legbreak
+126,Glenn McGrath,Australia,Bowler,Right-hand bat,Right-arm fast-medium
+127,Brett Lee,Australia,Bowler,Right-hand bat,Right-arm fast
+128,Shaun Pollock,South Africa,All-rounder,Right-hand bat,Right-arm fast-medium
+129,Sanath Jayasuriya,Sri Lanka,All-rounder,Left-hand bat,Left-arm orthodox
+130,Sourav Ganguly,India,Batter,Left-hand bat,Does not bowl
+131,Yuvraj Singh,India,All-rounder,Left-hand bat,Left-arm orthodox
+132,Mitchell Johnson,Australia,Bowler,Left-hand bat,Left-arm fast
+133,Chris Morris,South Africa,All-rounder,Right-hand bat,Right-arm fast-medium
+134,Jason Holder,West Indies,All-rounder,Right-hand bat,Right-arm fast-medium
+135,Mark Wood,England,Bowler,Right-hand bat,Right-arm fast
+136,Wanindu Hasaranga,Sri Lanka,All-rounder,Right-hand bat,Right-arm legbreak
+137,Maheesh Theekshana,Sri Lanka,Bowler,Right-hand bat,Right-arm offbreak
+138,Matheesha Pathirana,Sri Lanka,Bowler,Right-hand bat,Right-arm fast
+139,Noor Ahmad,Afghanistan,Bowler,Left-hand bat,Left-arm wrist-spin
+140,Tim Southee,New Zealand,Bowler,Right-hand bat,Right-arm fast-medium
+141,Lockie Ferguson,New Zealand,Bowler,Right-hand bat,Right-arm fast
+142,Devon Conway,New Zealand,Wicketkeeper-Batter,Left-hand bat,Does not bowl
+143,Daryl Mitchell,New Zealand,All-rounder,Right-hand bat,Right-arm medium
+144,Rachin Ravindra,New Zealand,All-rounder,Left-hand bat,Left-arm orthodox
+145,Avesh Khan,India,Bowler,Right-hand bat,Right-arm fast-medium
+146,Prasidh Krishna,India,Bowler,Right-hand bat,Right-arm fast-medium
+147,Yash Dayal,India,Bowler,Left-hand bat,Left-arm fast-medium
+148,Mayank Yadav,India,Bowler,Right-hand bat,Right-arm fast
+149,Harshit Rana,India,Bowler,Right-hand bat,Right-arm fast-medium
+150,Tushar Deshpande,India,Bowler,Right-hand bat,Right-arm fast-medium
+151,Rahul Chahar,India,Bowler,Right-hand bat,Right-arm legbreak
+152,Rahul Tewatia,India,All-rounder,Left-hand bat,Right-arm legbreak
+153,Shahbaz Ahmed,India,All-rounder,Left-hand bat,Left-arm orthodox
+154,Vijay Shankar,India,All-rounder,Right-hand bat,Right-arm medium
+155,Sherfane Rutherford,West Indies,All-rounder,Left-hand bat,Right-arm medium
+156,Romario Shepherd,West Indies,All-rounder,Right-hand bat,Right-arm fast-medium
+157,Alzarri Joseph,West Indies,Bowler,Right-hand bat,Right-arm fast
+158,Tim David,Australia,All-rounder,Right-hand bat,Right-arm offbreak
+159,Cameron Green,Australia,All-rounder,Right-hand bat,Right-arm fast-medium
+160,Jake Fraser-McGurk,Australia,Batter,Right-hand bat,Does not bowl
+161,Tristan Stubbs,South Africa,Wicketkeeper-Batter,Right-hand bat,Does not bowl
+162,Aiden Markram,South Africa,Batter,Right-hand bat,Does not bowl
+163,Dewald Brevis,South Africa,Batter,Right-hand bat,Does not bowl
+201,Wian van Wyk,South Africa,Batter,Right-hand bat,Does not bowl
+202,Arjun Verma,India,All-rounder,Right-hand bat,Right-arm legbreak
+203,Jaco Pienaar,South Africa,Bowler,Left-hand bat,Right-arm fast
+204,Lachlan Cartwright,Australia,Bowler,Right-hand bat,Left-arm fast-medium
+205,Rohan Rawat,India,Batter,Left-hand bat,Does not bowl
+206,Harsh Yadav,India,Batter,Right-hand bat,Does not bowl
+207,Aditya Zaveri,India,Batter,Right-hand bat,Does not bowl
+208,Kabir Naik,India,All-rounder,Right-hand bat,Left-arm orthodox
+209,Chirag Rawat,India,All-rounder,Right-hand bat,Left-arm orthodox
+210,Akeem Payne,West Indies,All-rounder,Left-hand bat,Left-arm fast-medium
+211,Tiaan Erasmus,South Africa,Bowler,Right-hand bat,Left-arm orthodox
+212,Aarav Joshi,India,Bowler,Right-hand bat,Left-arm orthodox
+213,Hemant Iyengar,India,Bowler,Left-hand bat,Right-arm medium
+214,Manav Rawat,India,Bowler,Left-hand bat,Right-arm fast-medium
+215,Cooper Whitfield,Australia,Bowler,Right-hand bat,Right-arm medium
+216,Gaurav Patel,India,Bowler,Right-hand bat,Right-arm fast-medium
+217,Kabir Bhatt,India,Wicketkeeper-Batter,Right-hand bat,Does not bowl
+218,Jordan Pembroke,Australia,Batter,Right-hand bat,Does not bowl
+219,Tom Whitlock,England,Batter,Right-hand bat,Does not bowl
+220,Ishan Zaveri,India,Bowler,Left-hand bat,Right-arm offbreak
+221,Karan Deshmukh,India,Bowler,Right-hand bat,Right-arm legbreak
+222,Dev Banerjee,India,Bowler,Right-hand bat,Right-arm medium
+223,Siddharth Mehta,India,Bowler,Right-hand bat,Right-arm offbreak
+224,Manav Dhillon,India,Wicketkeeper-Batter,Right-hand bat,Does not bowl
+225,Lakshya Mehta,India,Batter,Left-hand bat,Does not bowl
+226,Pranav Menon,India,All-rounder,Left-hand bat,Right-arm fast-medium
+227,Tiaan Steyl,South Africa,All-rounder,Right-hand bat,Left-arm fast
+228,Hemant Verma,India,All-rounder,Right-hand bat,Right-arm fast-medium
+229,Aarav Mehta,India,Bowler,Right-hand bat,Right-arm fast-medium
+230,Tejas Bhatt,India,Bowler,Left-hand bat,Right-arm fast
+231,Rashaad Bascombe,West Indies,Bowler,Right-hand bat,Left-arm fast-medium
+232,Harsh Rao,India,Bowler,Right-hand bat,Right-arm fast
+233,Jatin Nair,India,Bowler,Right-hand bat,Right-arm offbreak
+234,Aniket Banerjee,India,Wicketkeeper-Batter,Left-hand bat,Does not bowl
+235,Tejas Iyengar,India,Wicketkeeper-Batter,Left-hand bat,Does not bowl
+236,Josh Lowry,New Zealand,Batter,Left-hand bat,Does not bowl
+237,Yash Chauhan,India,Batter,Right-hand bat,Does not bowl
+238,Aniket Tiwari,India,All-rounder,Right-hand bat,Right-arm fast-medium
+239,Tom Langley,England,All-rounder,Right-hand bat,Right-arm fast-medium
+240,Kunal Patel,India,Bowler,Right-hand bat,Right-arm fast-medium
+241,Dwight Seales,West Indies,Bowler,Left-hand bat,Right-arm medium
+242,Ishan Kulkarni,India,Bowler,Right-hand bat,Right-arm medium
+243,Jatin Shetty,India,Bowler,Right-hand bat,Left-arm fast-medium
+244,Nuwan Gunasekara,Sri Lanka,Batter,Right-hand bat,Does not bowl
+245,Nikhil Deshmukh,India,All-rounder,Left-hand bat,Left-arm orthodox
+246,Yash Mehta,India,All-rounder,Right-hand bat,Right-arm fast
+247,Vihaan Hooda,India,All-rounder,Right-hand bat,Left-arm fast-medium
+248,Parth Rawat,India,Bowler,Right-hand bat,Right-arm offbreak
+249,Naveen Deshmukh,India,Bowler,Left-hand bat,Right-arm medium
+250,Ojas Verma,India,Bowler,Right-hand bat,Left-arm orthodox
+251,Chirag Bose,India,Bowler,Right-hand bat,Left-arm orthodox
+252,Arjun Pillai,India,Bowler,Right-hand bat,Right-arm fast-medium
+253,Karan Iyengar,India,Wicketkeeper-Batter,Left-hand bat,Does not bowl
+254,Jermaine Crichlow,West Indies,Wicketkeeper-Batter,Right-hand bat,Does not bowl
+255,Jatin Iyengar,India,Batter,Right-hand bat,Does not bowl
+256,Hemant Pillai,India,Batter,Left-hand bat,Does not bowl
+257,Pranav Kulkarni,India,Batter,Left-hand bat,Does not bowl
+258,Tejas Banerjee,India,Batter,Right-hand bat,Does not bowl
+259,Aarav Saxena,India,Bowler,Right-hand bat,Right-arm offbreak
+260,Harry Ashworth,England,Bowler,Right-hand bat,Left-arm orthodox
+261,Manav Tiwari,India,Bowler,Left-hand bat,Right-arm medium
+262,Jatin Banerjee,India,Bowler,Right-hand bat,Right-arm offbreak
+263,Jatin Sethi,India,Bowler,Left-hand bat,Left-arm fast-medium
+264,Yash Rawat,India,Wicketkeeper-Batter,Right-hand bat,Does not bowl
+265,Hemant Deshmukh,India,Batter,Right-hand bat,Does not bowl
+266,Jatin Mehta,India,All-rounder,Left-hand bat,Left-arm fast-medium
+267,Rohan Joshi,India,All-rounder,Right-hand bat,Right-arm fast-medium
+268,Rashaad Payne,West Indies,All-rounder,Right-hand bat,Left-arm fast-medium
+269,Aditya Rao,India,Bowler,Right-hand bat,Right-arm offbreak
+270,Cooper Cartwright,Australia,Bowler,Right-hand bat,Right-arm offbreak
+271,Tanmay Verma,India,Bowler,Right-hand bat,Right-arm fast-medium
+272,Arjun Saxena,India,Bowler,Right-hand bat,Right-arm legbreak
+273,Sarthak Dhillon,India,Bowler,Right-hand bat,Right-arm fast-medium
+274,Delroy Greaves,West Indies,Bowler,Right-hand bat,Left-arm fast-medium
+275,Chirag Pillai,India,Wicketkeeper-Batter,Right-hand bat,Does not bowl
+276,Parth Menon,India,Bowler,Right-hand bat,Left-arm fast-medium
+277,Tejas Kapoor,India,Bowler,Right-hand bat,Left-arm orthodox
+278,Kabir Rawat,India,Bowler,Right-hand bat,Right-arm offbreak
+279,Sarthak Yadav,India,Bowler,Right-hand bat,Right-arm fast-medium
+280,Wafi Mangal,Afghanistan,Bowler,Right-hand bat,Left-arm wrist-spin
+281,Tejas Pillai,India,All-rounder,Left-hand bat,Left-arm fast
+282,Tanmay Naik,India,Wicketkeeper-Batter,Left-hand bat,Does not bowl
+283,Ritvik Naik,India,Batter,Right-hand bat,Does not bowl
+284,Kabir Yadav,India,All-rounder,Right-hand bat,Left-arm fast-medium
+285,Siddharth Zaveri,India,All-rounder,Right-hand bat,Right-arm fast
+286,Cole Cranston,New Zealand,Bowler,Right-hand bat,Right-arm medium
+287,Chirag Mehta,India,Wicketkeeper-Batter,Right-hand bat,Does not bowl
+288,Arjun Gupta,India,All-rounder,Left-hand bat,Right-arm medium
+289,Lakshya Patel,India,Bowler,Left-hand bat,Right-arm medium
+290,Hamish Sinclair,New Zealand,Wicketkeeper-Batter,Right-hand bat,Does not bowl
+291,Ritvik Mehta,India,Wicketkeeper-Batter,Right-hand bat,Does not bowl
+292,Kabir Kapoor,India,All-rounder,Right-hand bat,Right-arm fast-medium
+293,Chirag Banerjee,India,All-rounder,Right-hand bat,Left-arm orthodox
+294,Aniket Kapoor,India,Batter,Right-hand bat,Does not bowl
+295,Ojas Banerjee,India,Bowler,Right-hand bat,Right-arm fast-medium
+296,Naveen Banerjee,India,Bowler,Right-hand bat,Right-arm legbreak
+297,Parth Iyengar,India,Bowler,Right-hand bat,Right-arm medium
+298,Kunal Tiwari,India,Wicketkeeper-Batter,Right-hand bat,Does not bowl
+299,Siddharth Dhillon,India,Wicketkeeper-Batter,Right-hand bat,Does not bowl
+300,Jatin Zaveri,India,Batter,Right-hand bat,Does not bowl
+301,Aarav Sinha,India,All-rounder,Left-hand bat,Right-arm fast-medium
+302,Siddharth Joshi,India,All-rounder,Right-hand bat,Right-arm fast
+303,Ojas Sinha,India,Bowler,Right-hand bat,Left-arm fast-medium
+304,Gaurav Gupta,India,Bowler,Right-hand bat,Right-arm medium
+305,Gaurav Naik,India,Bowler,Left-hand bat,Left-arm fast-medium
+306,Manav Nair,India,Bowler,Right-hand bat,Left-arm wrist-spin
+307,Rohan Sinha,India,Wicketkeeper-Batter,Left-hand bat,Does not bowl
+308,Manav Kulkarni,India,Batter,Right-hand bat,Does not bowl
+309,Dane du Toit,South Africa,Batter,Right-hand bat,Does not bowl
+310,Rohan Verma,India,Bowler,Right-hand bat,Right-arm fast
+311,Josh Waddell,New Zealand,Wicketkeeper-Batter,Right-hand bat,Does not bowl
+312,Harsh Nair,India,Batter,Right-hand bat,Does not bowl
+313,Kunal Chauhan,India,Batter,Right-hand bat,Does not bowl
+314,Aniket Verma,India,Batter,Right-hand bat,Does not bowl
+315,Mihir Iyengar,India,All-rounder,Right-hand bat,Right-arm offbreak
+316,Aditya Banerjee,India,All-rounder,Right-hand bat,Right-arm fast-medium
+317,Nikhil Menon,India,Bowler,Right-hand bat,Left-arm fast-medium
+318,Mihir Chauhan,India,Bowler,Left-hand bat,Left-arm orthodox
+319,Karan Zaveri,India,Bowler,Left-hand bat,Right-arm fast-medium
+320,Nikhil Hooda,India,Bowler,Right-hand bat,Right-arm fast
+321,Ojas Kapoor,India,Bowler,Right-hand bat,Right-arm offbreak
+322,Vihaan Joshi,India,Bowler,Right-hand bat,Right-arm fast-medium
+323,Dev Nair,India,Bowler,Right-hand bat,Right-arm fast
+324,Karan Reddy,India,Batter,Right-hand bat,Does not bowl
+325,Naveen Bose,India,Bowler,Right-hand bat,Right-arm fast-medium
+326,Vihaan Kulkarni,India,Bowler,Right-hand bat,Right-arm fast
+327,Shane Pascal,West Indies,Batter,Right-hand bat,Does not bowl
+328,Harsh Shetty,India,Wicketkeeper-Batter,Right-hand bat,Does not bowl
+329,Liam Garrick,Australia,Bowler,Right-hand bat,Left-arm orthodox
+330,Naveen Gupta,India,Bowler,Right-hand bat,Right-arm medium
+331,Yash Kulkarni,India,Bowler,Right-hand bat,Right-arm fast-medium
+332,Kabir Dhillon,India,Bowler,Right-hand bat,Left-arm orthodox
+333,Nikhil Saxena,India,Bowler,Right-hand bat,Right-arm offbreak
+334,Chirag Gupta,India,Bowler,Left-hand bat,Right-arm medium
+335,Aniket Deshmukh,India,Bowler,Right-hand bat,Right-arm fast-medium
+336,Aditya Tiwari,India,Bowler,Left-hand bat,Right-arm fast-medium
+337,Hendrik Pienaar,South Africa,Batter,Right-hand bat,Does not bowl
+338,Lakshya Banerjee,India,Batter,Right-hand bat,Does not bowl
+339,Lakshya Gupta,India,Batter,Left-hand bat,Does not bowl
+340,Pieter Erasmus,South Africa,Bowler,Right-hand bat,Right-arm fast
+341,Yash Banerjee,India,Bowler,Right-hand bat,Left-arm fast-medium
+342,Gaurav Bose,India,Bowler,Right-hand bat,Right-arm fast-medium
+343,Mihir Kulkarni,India,Bowler,Right-hand bat,Right-arm fast
+344,Gaurav Chauhan,India,Bowler,Right-hand bat,Right-arm medium
+345,Jatin Kulkarni,India,Batter,Left-hand bat,Does not bowl
+346,Sarthak Kulkarni,India,Bowler,Right-hand bat,Right-arm fast
+347,Hemant Naik,India,Batter,Left-hand bat,Does not bowl
+348,Jamie Carver,England,Batter,Right-hand bat,Does not bowl
+349,Pranav Rao,India,Bowler,Right-hand bat,Right-arm offbreak
+350,Harsh Hooda,India,Batter,Left-hand bat,Does not bowl
+351,Aniket Chauhan,India,Batter,Right-hand bat,Does not bowl
+352,Harsh Kapoor,India,Bowler,Right-hand bat,Right-arm offbreak
+353,Hemant Shetty,India,Batter,Right-hand bat,Does not bowl
+354,Naveen Menon,India,Bowler,Right-hand bat,Right-arm offbreak
+355,Pranav Tiwari,India,Bowler,Right-hand bat,Right-arm fast-medium
+356,Jamal Ahmadzai,Afghanistan,Batter,Right-hand bat,Does not bowl
+357,Tejas Joshi,India,Bowler,Right-hand bat,Right-arm offbreak
+358,Pranav Reddy,India,Bowler,Left-hand bat,Right-arm fast
+359,Aniket Bajwa,India,Bowler,Right-hand bat,Left-arm orthodox
+360,Karan Shetty,India,Bowler,Left-hand bat,Right-arm offbreak
+361,Tiaan Meyer,South Africa,Wicketkeeper-Batter,Left-hand bat,Does not bowl
+362,Pranav Dhillon,India,Batter,Right-hand bat,Does not bowl
+363,Tanmay Saxena,India,All-rounder,Left-hand bat,Right-arm fast-medium
+364,Blair Tennant,New Zealand,Batter,Right-hand bat,Does not bowl
+365,Kabir Reddy,India,Batter,Right-hand bat,Does not bowl
+366,Vihaan Chauhan,India,Wicketkeeper-Batter,Left-hand bat,Does not bowl
+367,Harsh Patel,India,Wicketkeeper-Batter,Left-hand bat,Does not bowl
+368,Siddharth Saxena,India,Wicketkeeper-Batter,Left-hand bat,Does not bowl
+369,Kunal Menon,India,Bowler,Right-hand bat,Left-arm fast
+370,Harsh Deshmukh,India,Bowler,Right-hand bat,Right-arm medium
+371,Arjun Kulkarni,India,Bowler,Left-hand bat,Right-arm offbreak
+372,Hemant Gupta,India,Bowler,Right-hand bat,Left-arm fast
+373,Cooper Garrick,Australia,Batter,Right-hand bat,Does not bowl
+374,Kunal Yadav,India,Batter,Right-hand bat,Does not bowl
+375,Lakshya Zaveri,India,Batter,Right-hand bat,Does not bowl
+376,Karan Sethi,India,Batter,Left-hand bat,Does not bowl
+377,Johan Meyer,South Africa,Batter,Right-hand bat,Does not bowl
+378,Aditya Shetty,India,All-rounder,Left-hand bat,Right-arm medium
+379,Dev Rawat,India,All-rounder,Right-hand bat,Right-arm fast
+380,Dev Dhillon,India,Bowler,Right-hand bat,Right-arm medium
+381,Arjun Nair,India,Bowler,Right-hand bat,Left-arm fast-medium
+382,Hemant Saxena,India,Bowler,Right-hand bat,Right-arm legbreak
+383,Dilan Pathmasiri,Sri Lanka,Bowler,Left-hand bat,Right-arm fast-medium
+384,Lachlan Whitfield,Australia,Bowler,Left-hand bat,Right-arm offbreak
+385,Ishan Sinha,India,Wicketkeeper-Batter,Right-hand bat,Does not bowl
+386,Ewan Lowry,New Zealand,Bowler,Right-hand bat,Left-arm wrist-spin
+387,Chirag Verma,India,Bowler,Left-hand bat,Right-arm fast-medium
+388,Kunal Zaveri,India,Batter,Right-hand bat,Does not bowl
+389,Nikhil Iyengar,India,Batter,Right-hand bat,Does not bowl
+390,Kunal Pillai,India,Bowler,Right-hand bat,Right-arm fast-medium
+391,Aarav Naik,India,Wicketkeeper-Batter,Right-hand bat,Does not bowl
+392,Nikhil Gupta,India,Wicketkeeper-Batter,Right-hand bat,Does not bowl
+393,Arjun Patel,India,Batter,Right-hand bat,Does not bowl
+394,Hemant Zaveri,India,Bowler,Left-hand bat,Right-arm fast-medium
+395,Arjun Bajwa,India,Bowler,Right-hand bat,Right-arm offbreak
+396,Ishan Bhatt,India,Batter,Right-hand bat,Does not bowl
+397,Mihir Naik,India,Bowler,Right-hand bat,Right-arm medium
+398,Rohan Sethi,India,Batter,Left-hand bat,Does not bowl
+399,Pranav Sinha,India,Batter,Right-hand bat,Does not bowl
+400,Harsh Zaveri,India,Bowler,Right-hand bat,Right-arm medium
+401,Jaco Steyl,South Africa,All-rounder,Left-hand bat,Left-arm fast-medium
+402,Rohan Bose,India,Bowler,Right-hand bat,Right-arm legbreak
+403,Siddharth Chauhan,India,Wicketkeeper-Batter,Right-hand bat,Does not bowl
+404,Harsh Mehta,India,Batter,Right-hand bat,Does not bowl
+405,Sarthak Chauhan,India,Batter,Right-hand bat,Does not bowl
+406,Blair Cranston,New Zealand,Batter,Right-hand bat,Does not bowl
+407,Oliver Whitlock,England,Bowler,Right-hand bat,Left-arm fast-medium
+408,Rohan Saxena,India,Bowler,Left-hand bat,Right-arm legbreak
+409,Tanmay Pillai,India,Wicketkeeper-Batter,Right-hand bat,Does not bowl
+410,Tane Waddell,New Zealand,All-rounder,Right-hand bat,Right-arm fast-medium
+411,Tejas Reddy,India,Bowler,Left-hand bat,Right-arm medium
+412,Arjun Mehta,India,Wicketkeeper-Batter,Right-hand bat,Does not bowl
+413,Parth Patel,India,Batter,Right-hand bat,Does not bowl
+414,Aditya Yadav,India,Wicketkeeper-Batter,Right-hand bat,Does not bowl
+415,Kabir Mehta,India,Batter,Right-hand bat,Does not bowl
+416,Sarthak Banerjee,India,Bowler,Left-hand bat,Right-arm fast
+417,Siddharth Bhatt,India,Bowler,Left-hand bat,Left-arm fast-medium
+418,Nikhil Zaveri,India,Bowler,Left-hand bat,Right-arm offbreak
+419,Aniket Shetty,India,Wicketkeeper-Batter,Left-hand bat,Does not bowl
+420,Arjun Banerjee,India,Bowler,Right-hand bat,Left-arm orthodox
+421,Gaurav Rao,India,Batter,Right-hand bat,Does not bowl
+422,Pranav Mehta,India,Bowler,Right-hand bat,Right-arm fast-medium
+423,Vihaan Dhillon,India,All-rounder,Right-hand bat,Right-arm offbreak
+424,Manav Iyengar,India,Bowler,Right-hand bat,Right-arm offbreak
+425,Arjun Yadav,India,Bowler,Left-hand bat,Right-arm fast-medium
+426,Yash Sinha,India,Batter,Right-hand bat,Does not bowl
+427,Chirag Kulkarni,India,Batter,Right-hand bat,Does not bowl
+428,Sarthak Iyengar,India,All-rounder,Left-hand bat,Right-arm fast-medium
+429,Tejas Tiwari,India,Batter,Right-hand bat,Does not bowl
+430,Parth Joshi,India,Batter,Left-hand bat,Does not bowl
+431,Jatin Yadav,India,Wicketkeeper-Batter,Left-hand bat,Does not bowl
+432,Ishan Bajwa,India,Wicketkeeper-Batter,Right-hand bat,Does not bowl

@@ -1,0 +1,34 @@
+<!doctype html><html><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>IPL Dashboard Preview (simulated data)</title>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.4.1/chart.umd.js"></script>
+<style>body{font-family:system-ui,sans-serif;max-width:760px;margin:0 auto;padding:12px;color:#1a1a1a;background:#f6f6f4}
+.pg{background:#fff;border:1px solid #ddd;border-radius:12px;padding:14px;margin-bottom:16px}h2{font-size:17px;margin:0 0 10px;font-weight:500}h3{font-size:13px;font-weight:500;margin:14px 0 6px}
+.k{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:8px}.k div{background:#f1f1ee;border-radius:8px;padding:8px 10px;font-size:11px;color:#666}.k b{display:block;font-size:20px;font-weight:500;color:#1a1a1a}
+.r{display:flex;align-items:center;gap:8px;margin-bottom:5px;font-size:12px}.r span:first-child{width:110px;color:#666}.r .t{flex:1;background:#eee;border-radius:3px;height:12px}.r .t i{display:block;height:12px;border-radius:3px}.r .v{width:46px;text-align:right}
+table{width:100%;font-size:12px;border-collapse:collapse}td,th{padding:4px 0;border-top:1px solid #eee;text-align:left;font-weight:400}th{color:#666;border:0}.c{position:relative;height:150px}.n{font-size:11px;color:#888}</style></head><body>
+<p class="n"><b>Simulated data for academic use. Not actual IPL records.</b></p>
+<div class="pg"><h2>Page 1 · Tournament overview</h2>
+<div class="k"><div>Total matches<b>1,079</b></div><div>Total runs<b>319,382</b></div><div>Avg 1st innings<b>165</b></div><div>Champion seasons<b>18</b></div></div>
+<h3>Runs per season</h3><div class="c"><canvas id="a"></canvas></div>
+<h3>Win % by team</h3><div id="w"></div><h3>Titles won</h3><div id="t"></div></div>
+<div class="pg"><h2>Page 2 · Player performance</h2>
+<h3>Top 5 batters by runs</h3><div id="b"></div><h3>Top 5 bowlers by wickets</h3><div id="o"></div><h3>Player of the Match awards</h3><div id="p"></div>
+<h3>Highest individual scores</h3><table><tr><th>Batter</th><th>Season</th><th>Runs</th></tr><tr><td>Heinrich Klaasen</td><td>2025</td><td>148</td></tr><tr><td>Hardik Pandya</td><td>2023</td><td>147</td></tr><tr><td>Abhishek Sharma</td><td>2020</td><td>138</td></tr><tr><td>Yashasvi Jaiswal</td><td>2023</td><td>138</td></tr></table></div>
+<div class="pg"><h2>Page 3 · Match insights</h2>
+<div class="k"><div>Toss winner won (chose bat)<b>54.8%</b></div><div>Toss winner won (chose field)<b>49.2%</b></div></div>
+<h3>Share of toss winners choosing to field</h3><div class="c"><canvas id="f"></canvas></div>
+<h3>Busiest venues</h3><table><tr><th>Venue</th><th>Matches</th><th>Avg 1st inn</th></tr><tr><td>Wankhede</td><td>127</td><td>169</td></tr><tr><td>Chinnaswamy</td><td>110</td><td>171</td></tr><tr><td>Rajiv Gandhi Intl</td><td>99</td><td>173</td></tr><tr><td>Eden Gardens</td><td>94</td><td>162</td></tr><tr><td>MA Chidambaram</td><td>93</td><td>155</td></tr></table>
+<h3>Fours (solid) and sixes (dashed) per season</h3><div class="c"><canvas id="s"></canvas></div></div>
+<script>
+function bars(id,d,m,c){document.getElementById(id).innerHTML=d.map(function(x){return '<div class="r"><span>'+x[0]+'</span><span class="t"><i style="width:'+x[1]/m*100+'%;background:'+c+'"></i></span><span class="v">'+x[1].toLocaleString()+'</span></div>'}).join('')}
+bars('w',[['KKR',54.5],['MI',52.6],['CSK',52.5],['DC',50.2],['RCB',49.6],['PBKS',48.2]],60,'#257de0');
+bars('t',[['KKR',5],['RCB',3],['MI',3],['Deccan Chargers',2],['DC',2],['SRH',1]],5,'#f47230');
+bars('b',[['Virat Kohli',7719],['Rohit Sharma',6362],['David Warner',5845],['Chris Gayle',5468],['AB de Villiers',5409]],7719,'#257de0');
+bars('o',[['Bhuvneshwar K.',246],['R Jadeja',238],['J Bumrah',226],['Harbhajan Singh',209],['Ishant Sharma',205]],246,'#00b894');
+bars('p',[['R Jadeja',30],['Hardik Pandya',27],['Virat Kohli',24],['Axar Patel',19],['Shane Watson',17]],30,'#f2a600');
+var Y=[];for(var y=2008;y<=2025;y++)Y.push(y);
+function ln(id,ds){new Chart(document.getElementById(id),{type:'line',data:{labels:Y,datasets:ds},options:{responsive:true,maintainAspectRatio:false,plugins:{legend:{display:false}},scales:{x:{grid:{display:false}}}}})}
+ln('a',[{data:[17267,14851,16381,14343,15198,15751,17215,17159,16715,18240,18165,18338,17946,17129,19861,20919,23216,20688],borderColor:'#257de0',borderWidth:2,pointRadius:0,tension:.3}]);
+ln('f',[{data:[46,51,54,56,52,55,62,60,70,75,67,75,75,73,72,77,77,70],borderColor:'#00b894',borderWidth:2,pointRadius:0,tension:.3}]);
+ln('s',[{data:[1513,1267,1443,1241,1338,1369,1524,1462,1489,1603,1572,1627,1518,1498,1738,1814,2028,1834],borderColor:'#257de0',borderWidth:2,pointRadius:0,tension:.3},{data:[747,580,703,609,627,653,740,753,687,814,845,825,837,749,895,1019,1222,1020],borderColor:'#f47230',borderWidth:2,borderDash:[5,3],pointRadius:0,tension:.3}]);
+</script></body></html>

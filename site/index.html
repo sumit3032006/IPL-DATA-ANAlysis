@@ -1,0 +1,152 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="color-scheme" content="dark">
+    <title>IPL Analytics Dashboard</title>
+    <meta name="description" content="Interactive IPL analytics dashboard with season and player filters, batting and bowling profiles, venue, team and result charts, computed from the provided CSV datasets.">
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%23257DE0'/%3E%3Ctext x='32' y='41' font-family='Arial' font-size='21' font-weight='700' text-anchor='middle' fill='%2303101C'%3EIPL%3C/text%3E%3C/svg%3E">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<noscript>
+    <div class="shell">
+        <div class="noscript">This dashboard needs JavaScript to render its charts and filters. Please enable JavaScript and reload the page.</div>
+    </div>
+</noscript>
+
+<div class="shell">
+    <div class="topbar">
+        <div class="brand">
+            <div class="brand-mark" aria-hidden="true"><span>IPL</span></div>
+            <div class="brand-copy">
+                <div class="brand-eyebrow">Indian Premier League · Analytics</div>
+                <h1 class="brand-title">IPL <span class="accent">Dashboard</span></h1>
+                <div class="brand-sub" id="brandSub">Loading the provided CSV datasets…</div>
+            </div>
+        </div>
+        <div class="season-control">
+            <label class="season-caption" for="seasonSelect">Season filter</label>
+            <div class="select-wrap">
+                <select id="seasonSelect" aria-label="Season"></select>
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+            </div>
+        </div>
+    </div>
+
+    <main>
+        <section class="kpi-grid" id="kpiGrid" aria-label="Key statistics"></section>
+        <div class="data-strip" id="dataStrip"></div>
+
+        <div class="panel-row row-main">
+            <section class="panel" aria-labelledby="battingTitle">
+                <div class="panel-head">
+                    <div class="panel-icon" aria-hidden="true">
+                        <svg viewBox="0 0 24 24"><path d="m14.5 3.5 6 6-8.7 8.7-6.3 1.1 1.1-6.3 7.9-9.5Z"/><path d="m5.5 18.5 3-3"/></svg>
+                    </div>
+                    <div class="panel-head-text">
+                        <div class="panel-title" id="battingTitle">IPL Batting Stats</div>
+                        <div class="panel-sub">Ball-by-ball batter profile</div>
+                    </div>
+                </div>
+                <div id="batterPicker"></div>
+                <div id="batterMeta"></div>
+                <div id="batterMetrics"></div>
+                <div class="panel-note" id="batterNote"></div>
+            </section>
+
+            <section class="panel" aria-labelledby="bowlingTitle">
+                <div class="panel-head">
+                    <div class="panel-icon" aria-hidden="true">
+                        <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="8"/><path d="M7.5 5.5c2.8 2.4 2.8 10.6 0 13"/><path d="M16.5 5.5c-2.8 2.4-2.8 10.6 0 13"/></svg>
+                    </div>
+                    <div class="panel-head-text">
+                        <div class="panel-title" id="bowlingTitle">IPL Bowling Stats</div>
+                        <div class="panel-sub">Wickets, economy and pressure</div>
+                    </div>
+                </div>
+                <div id="bowlerPicker"></div>
+                <div id="bowlerMeta"></div>
+                <div id="bowlerMetrics"></div>
+                <div class="panel-note" id="bowlerNote"></div>
+            </section>
+
+            <section class="panel" aria-labelledby="tossTitle">
+                <div class="panel-head">
+                    <div class="panel-icon" aria-hidden="true">
+                        <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="8"/><path d="M9 9.5c0-1 .9-1.8 2-1.8s2 .8 2 1.8c0 1.5-2 1.8-2 3"/><path d="M11 16h.01"/></svg>
+                    </div>
+                    <div class="panel-head-text">
+                        <div class="panel-title" id="tossTitle">Winner by Toss Decision</div>
+                        <div class="panel-sub">Toss choices in matches with a winner</div>
+                    </div>
+                </div>
+                <div id="tossChart"></div>
+                <div class="panel-note">Distribution of toss decisions, not the toss winner's match-win rate. No-result matches are excluded.</div>
+            </section>
+        </div>
+
+        <div class="panel-row row-charts">
+            <section class="panel" aria-labelledby="venueTitle">
+                <div class="panel-head">
+                    <div class="panel-icon" aria-hidden="true">
+                        <svg viewBox="0 0 24 24"><path d="M4 20V9l8-5 8 5v11"/><path d="M7 20v-7h10v7"/><path d="M4 20h16"/><path d="M9 9h6"/></svg>
+                    </div>
+                    <div class="panel-head-text">
+                        <div class="panel-title" id="venueTitle">Matches Won by Venues</div>
+                        <div class="panel-sub">Outcome mix at each ground</div>
+                    </div>
+                </div>
+                <div id="venueChart"></div>
+                <div class="panel-note" id="venueNote"></div>
+            </section>
+
+            <section class="panel" aria-labelledby="teamsTitle">
+                <div class="panel-head">
+                    <div class="panel-icon" aria-hidden="true">
+                        <svg viewBox="0 0 24 24"><circle cx="9" cy="8" r="3"/><path d="M3.5 19a5.5 5.5 0 0 1 11 0"/><circle cx="17" cy="9" r="2.3"/><path d="M16 14.5c2.7 0 4.5 1.8 4.5 4.5"/></svg>
+                    </div>
+                    <div class="panel-head-text">
+                        <div class="panel-title" id="teamsTitle">Total Wins by Teams</div>
+                        <div class="panel-sub">Match winners across the selected scope</div>
+                    </div>
+                </div>
+                <div id="teamsChart"></div>
+                <div class="panel-note" id="teamsNote"></div>
+            </section>
+
+            <section class="panel" aria-labelledby="resultTitle">
+                <div class="panel-head">
+                    <div class="panel-icon" aria-hidden="true">
+                        <svg viewBox="0 0 24 24"><path d="M12 3a9 9 0 1 0 9 9h-9V3Z"/><path d="M16 3.8A9 9 0 0 1 20.2 8H16V3.8Z"/></svg>
+                    </div>
+                    <div class="panel-head-text">
+                        <div class="panel-title" id="resultTitle">Winner Based on Types</div>
+                        <div class="panel-sub">How the winning side got the result</div>
+                    </div>
+                </div>
+                <div id="resultChart"></div>
+                <div class="panel-note" id="resultNote"></div>
+            </section>
+        </div>
+
+        <details class="quality" id="qualityPanel">
+            <summary>
+                <span id="qualitySummaryText">Data quality &amp; methodology</span>
+                <svg class="chevron" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+            </summary>
+            <div class="quality-body" id="qualityBody"></div>
+        </details>
+
+        <footer class="app-footer">
+            <span>IPL Analytics Dashboard · public static edition of the local Streamlit app</span>
+            <span>Computed from the provided CSV datasets · simulated data, not official IPL records · not affiliated with BCCI or the IPL</span>
+        </footer>
+    </main>
+</div>
+
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

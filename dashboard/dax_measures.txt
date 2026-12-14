@@ -1,0 +1,12 @@
+Total Matches = DISTINCTCOUNT(matches[match_id])
+Total Runs = SUM(deliveries[total_runs])
+Wickets (Bowler) = CALCULATE(SUM(deliveries[is_wicket]), deliveries[dismissal_kind] <> "run out")
+Strike Rate = DIVIDE(SUM(player_season_stats[runs]), SUM(player_season_stats[balls_faced])) * 100
+Avg Economy = CALCULATE(AVERAGE(player_season_stats[economy_rate]), player_season_stats[economy_rate] > 0)
+Matches Played (Team) = CALCULATE(COUNTROWS(matches), USERELATIONSHIP(teams[team_name], matches[team1])) + CALCULATE(COUNTROWS(matches), USERELATIONSHIP(teams[team_name], matches[team2]))
+Win % = DIVIDE(COUNTROWS(matches), [Matches Played (Team)])
+Toss Winner Won Match % = DIVIDE(COUNTROWS(FILTER(matches, matches[toss_winner] = matches[winner])), COUNTROWS(FILTER(matches, matches[winner] <> "No Result")))
+Boundary Run Share = DIVIDE(CALCULATE(SUM(deliveries[batsman_runs]), deliveries[batsman_runs] IN {4, 6}), SUM(deliveries[batsman_runs]))
+Titles Won = VAR t = SELECTEDVALUE(teams[team_name]) RETURN SUMX(VALUES(matches[season]), VAR s = matches[season] VAR finalId = CALCULATE(MAX(matches[match_id]), ALL(matches), matches[season] = s) RETURN IF(LOOKUPVALUE(matches[winner], matches[match_id], finalId) = t, 1, 0))
+Player of Match Awards = CALCULATE(COUNTROWS(matches), matches[player_of_match] <> "No Award")
+Avg 1st Innings Score = AVERAGEX(VALUES(deliveries[match_id]), CALCULATE(SUM(deliveries[total_runs]), deliveries[inning] = 1))

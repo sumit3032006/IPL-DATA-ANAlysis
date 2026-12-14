@@ -1,0 +1,2458 @@
+season,player_name,team_name,matches_played,runs,balls_faced,batting_average,strike_rate,fours,sixes,wickets,economy_rate
+2008,Matthew Hayden,Chennai Super Kings,16,576,421,44.31,136.82,54,25,0,0.0
+2008,Michael Hussey,Chennai Super Kings,15,397,286,30.54,138.81,44,17,0,0.0
+2008,Suresh Raina,Chennai Super Kings,16,390,279,32.5,139.78,42,13,0,0.0
+2008,MS Dhoni,Chennai Super Kings,15,269,216,20.69,124.54,21,13,0,0.0
+2008,Tiaan Steyl,Chennai Super Kings,10,177,135,35.4,131.11,16,7,12,7.26
+2008,Pranav Menon,Chennai Super Kings,11,122,106,24.4,115.09,13,4,9,9.12
+2008,Lakshya Mehta,Chennai Super Kings,12,105,99,21.0,106.06,8,5,0,0.0
+2008,Harsh Rao,Chennai Super Kings,14,74,58,18.5,127.59,3,6,11,8.28
+2008,Manav Dhillon,Chennai Super Kings,5,73,56,24.33,130.36,6,3,0,0.0
+2008,Jatin Nair,Chennai Super Kings,14,65,62,21.67,104.84,3,3,16,8.08
+2008,Muttiah Muralitharan,Chennai Super Kings,15,56,44,14.0,127.27,4,3,15,6.95
+2008,Hemant Verma,Chennai Super Kings,7,46,38,11.5,121.05,4,2,8,8.17
+2008,Aarav Mehta,Chennai Super Kings,12,18,23,9.0,78.26,2,0,18,8.02
+2008,Rashaad Bascombe,Chennai Super Kings,3,8,16,8.0,50.0,0,0,4,8.73
+2008,Tejas Bhatt,Chennai Super Kings,11,4,6,4.0,66.67,1,0,10,8.28
+2008,Rohit Sharma,Deccan Chargers,13,521,396,43.42,131.57,45,22,0,0.0
+2008,Kabir Naik,Deccan Chargers,13,261,210,26.1,124.29,30,7,6,8.54
+2008,Adam Gilchrist,Deccan Chargers,14,242,188,18.62,128.72,15,12,0,0.0
+2008,Harsh Yadav,Deccan Chargers,14,220,169,20.0,130.18,18,11,0,0.0
+2008,Rohan Rawat,Deccan Chargers,13,196,148,16.33,132.43,24,7,0,0.0
+2008,Parthiv Patel,Deccan Chargers,4,153,110,38.25,139.09,17,5,0,0.0
+2008,Aditya Zaveri,Deccan Chargers,6,106,78,26.5,135.9,12,3,0,0.0
+2008,Chirag Rawat,Deccan Chargers,10,104,92,14.86,113.04,8,5,7,7.89
+2008,Gaurav Patel,Deccan Chargers,13,92,71,18.4,129.58,4,5,15,7.56
+2008,Aarav Joshi,Deccan Chargers,11,35,36,5.83,97.22,4,1,7,7.81
+2008,Akeem Payne,Deccan Chargers,8,35,41,7.0,85.37,2,1,1,7.19
+2008,Cooper Whitfield,Deccan Chargers,12,31,45,6.2,68.89,2,0,21,8.03
+2008,Tiaan Erasmus,Deccan Chargers,9,16,26,3.2,61.54,1,0,14,8.21
+2008,Manav Rawat,Deccan Chargers,8,9,16,9.0,56.25,0,0,10,8.64
+2008,Hemant Iyengar,Deccan Chargers,6,7,4,3.5,175.0,0,1,3,10.7
+2008,Virender Sehwag,Delhi Capitals,14,544,359,54.4,151.53,50,24,0,0.0
+2008,Shikhar Dhawan,Delhi Capitals,14,344,263,24.57,130.8,36,13,0,0.0
+2008,Gautam Gambhir,Delhi Capitals,13,324,207,27.0,156.52,32,14,0,0.0
+2008,AB de Villiers,Delhi Capitals,14,266,189,19.0,140.74,17,15,0,0.0
+2008,Vihaan Hooda,Delhi Capitals,14,246,187,24.6,131.55,12,17,22,8.5
+2008,Nuwan Gunasekara,Delhi Capitals,15,197,161,16.42,122.36,19,6,0,0.0
+2008,Yash Mehta,Delhi Capitals,8,138,103,27.6,133.98,8,9,11,8.78
+2008,Dinesh Karthik,Delhi Capitals,5,73,54,14.6,135.19,6,3,0,0.0
+2008,Naveen Deshmukh,Delhi Capitals,7,40,62,10.0,64.52,3,0,3,9.08
+2008,Ojas Verma,Delhi Capitals,10,32,33,10.67,96.97,3,1,8,6.63
+2008,Parth Rawat,Delhi Capitals,15,30,29,7.5,103.45,1,2,19,7.14
+2008,Glenn McGrath,Delhi Capitals,12,28,26,7.0,107.69,3,1,15,6.83
+2008,Chirag Bose,Delhi Capitals,10,25,31,8.33,80.65,1,1,10,7.25
+2008,Nikhil Deshmukh,Delhi Capitals,6,24,31,4.0,77.42,1,1,6,10.17
+2008,Arjun Pillai,Delhi Capitals,8,4,10,2.0,40.0,0,0,6,7.12
+2008,Chris Gayle,Kolkata Knight Riders,15,373,276,26.64,135.14,22,22,0,0.0
+2008,Wriddhiman Saha,Kolkata Knight Riders,15,311,229,22.21,135.81,22,18,0,0.0
+2008,Hemant Deshmukh,Kolkata Knight Riders,11,299,217,33.22,137.79,27,9,0,0.0
+2008,Brendon McCullum,Kolkata Knight Riders,14,270,221,20.77,122.17,26,12,0,0.0
+2008,Rashaad Payne,Kolkata Knight Riders,14,237,172,21.55,137.79,29,6,6,8.31
+2008,Sarthak Dhillon,Kolkata Knight Riders,15,138,125,23.0,110.4,15,3,22,8.11
+2008,Sourav Ganguly,Kolkata Knight Riders,14,133,120,11.08,110.83,13,6,0,0.0
+2008,Rohan Joshi,Kolkata Knight Riders,11,87,69,9.67,126.09,8,2,9,7.67
+2008,Tanmay Verma,Kolkata Knight Riders,13,64,85,12.8,75.29,4,1,15,8.96
+2008,Cooper Cartwright,Kolkata Knight Riders,5,60,47,12.0,127.66,4,3,3,7.4
+2008,Arjun Saxena,Kolkata Knight Riders,12,59,54,11.8,109.26,7,2,16,6.68
+2008,Yash Rawat,Kolkata Knight Riders,2,40,34,20.0,117.65,3,1,0,0.0
+2008,Jatin Mehta,Kolkata Knight Riders,10,32,40,3.56,80.0,5,0,11,10.0
+2008,Aditya Rao,Kolkata Knight Riders,16,25,28,25.0,89.29,2,0,17,7.27
+2008,Delroy Greaves,Kolkata Knight Riders,9,23,26,7.67,88.46,2,0,6,7.57
+2008,Sachin Tendulkar,Mumbai Indians,13,375,290,31.25,129.31,24,20,0,0.0
+2008,Dwayne Bravo,Mumbai Indians,14,287,229,26.09,125.33,28,9,19,9.03
+2008,Robin Uthappa,Mumbai Indians,12,250,216,22.73,115.74,24,10,0,0.0
+2008,Jordan Pembroke,Mumbai Indians,12,242,184,24.2,131.52,25,9,0,0.0
+2008,Tom Whitlock,Mumbai Indians,11,217,153,21.7,141.83,23,8,0,0.0
+2008,Ajinkya Rahane,Mumbai Indians,12,191,148,19.1,129.05,18,7,0,0.0
+2008,Sanath Jayasuriya,Mumbai Indians,12,113,71,12.56,159.15,8,9,8,8.38
+2008,Harbhajan Singh,Mumbai Indians,13,105,84,26.25,125.0,7,6,24,7.77
+2008,Kabir Bhatt,Mumbai Indians,7,69,64,11.5,107.81,7,2,0,0.0
+2008,Ishan Zaveri,Mumbai Indians,11,48,38,16.0,126.32,5,1,8,7.66
+2008,Karan Deshmukh,Mumbai Indians,8,40,30,20.0,133.33,6,0,6,8.81
+2008,Shaun Pollock,Mumbai Indians,4,22,16,11.0,137.5,2,1,7,9.54
+2008,Siddharth Mehta,Mumbai Indians,12,21,12,10.5,175.0,1,2,17,8.47
+2008,Lasith Malinga,Mumbai Indians,3,20,11,10.0,181.82,2,1,5,8.45
+2008,Dev Banerjee,Mumbai Indians,10,7,5,2.33,140.0,0,1,6,7.55
+2008,Mahela Jayawardene,Punjab Kings,13,338,244,33.8,138.52,32,16,0,0.0
+2008,Murali Vijay,Punjab Kings,12,280,213,31.11,131.46,22,14,0,0.0
+2008,Kumar Sangakkara,Punjab Kings,12,258,207,21.5,124.64,24,10,0,0.0
+2008,Wian van Wyk,Punjab Kings,13,242,177,20.17,136.72,25,9,0,0.0
+2008,Manish Pandey,Punjab Kings,14,220,139,20.0,158.27,21,12,0,0.0
+2008,Arjun Verma,Punjab Kings,14,198,149,19.8,132.89,13,12,11,7.94
+2008,Yuvraj Singh,Punjab Kings,8,154,139,19.25,110.79,9,8,11,8.42
+2008,Amit Mishra,Punjab Kings,14,125,110,20.83,113.64,13,4,27,7.8
+2008,Irfan Pathan,Punjab Kings,9,75,69,12.5,108.7,6,3,7,7.92
+2008,Ishant Sharma,Punjab Kings,11,53,38,53.0,139.47,6,1,10,7.81
+2008,Piyush Chawla,Punjab Kings,12,51,35,7.29,145.71,3,4,16,7.21
+2008,Naman Ojha,Punjab Kings,4,33,35,8.25,94.29,1,2,0,0.0
+2008,Lachlan Cartwright,Punjab Kings,7,32,32,16.0,100.0,3,0,9,7.17
+2008,Brett Lee,Punjab Kings,7,22,15,7.33,146.67,3,1,10,9.92
+2008,Jaco Pienaar,Punjab Kings,4,0,0,0.0,0.0,0,0,4,8.64
+2008,Shane Watson,Rajasthan Royals,13,429,317,35.75,135.33,37,18,13,8.47
+2008,Pranav Kulkarni,Rajasthan Royals,13,277,216,34.62,128.24,23,9,0,0.0
+2008,Jatin Iyengar,Rajasthan Royals,13,258,200,21.5,129.0,17,15,0,0.0
+2008,Karan Iyengar,Rajasthan Royals,13,250,195,19.23,128.21,27,10,0,0.0
+2008,Tejas Banerjee,Rajasthan Royals,14,206,139,17.17,148.2,15,13,0,0.0
+2008,Yusuf Pathan,Rajasthan Royals,7,179,126,29.83,142.06,13,10,5,9.32
+2008,Hemant Pillai,Rajasthan Royals,13,160,140,16.0,114.29,15,4,0,0.0
+2008,Aarav Saxena,Rajasthan Royals,12,63,52,10.5,121.15,5,3,15,8.1
+2008,Manav Tiwari,Rajasthan Royals,9,47,39,9.4,120.51,2,3,10,9.63
+2008,Ravindra Jadeja,Rajasthan Royals,9,46,42,7.67,109.52,5,1,19,6.36
+2008,Jatin Banerjee,Rajasthan Royals,9,40,28,20.0,142.86,4,2,9,8.57
+2008,Jatin Sethi,Rajasthan Royals,8,36,20,12.0,180.0,4,2,5,10.39
+2008,Jermaine Crichlow,Rajasthan Royals,2,34,33,17.0,103.03,2,2,0,0.0
+2008,Shane Warne,Rajasthan Royals,13,33,37,4.12,89.19,4,0,17,8.0
+2008,Harry Ashworth,Rajasthan Royals,6,10,11,2.5,90.91,1,0,5,10.61
+2008,Virat Kohli,Royal Challengers Bengaluru,15,601,390,42.93,154.1,54,31,0,0.0
+2008,Jacques Kallis,Royal Challengers Bengaluru,15,355,266,23.67,133.46,36,13,10,8.07
+2008,Yash Chauhan,Royal Challengers Bengaluru,12,251,180,22.82,139.44,18,17,0,0.0
+2008,Rahul Dravid,Royal Challengers Bengaluru,13,241,173,21.91,139.31,25,7,0,0.0
+2008,Aniket Banerjee,Royal Challengers Bengaluru,13,206,195,20.6,105.64,13,8,0,0.0
+2008,Josh Lowry,Royal Challengers Bengaluru,13,128,121,11.64,105.79,9,6,0,0.0
+2008,Aniket Tiwari,Royal Challengers Bengaluru,9,92,75,11.5,122.67,10,4,7,9.11
+2008,Zaheer Khan,Royal Challengers Bengaluru,13,72,71,8.0,101.41,8,1,13,8.41
+2008,Dale Steyn,Royal Challengers Bengaluru,13,63,57,15.75,110.53,6,1,11,7.56
+2008,Jatin Shetty,Royal Challengers Bengaluru,14,52,34,26.0,152.94,2,4,21,7.02
+2008,Kunal Patel,Royal Challengers Bengaluru,11,51,35,12.75,145.71,5,3,11,9.6
+2008,Tejas Iyengar,Royal Challengers Bengaluru,2,47,35,23.5,134.29,5,2,0,0.0
+2008,Tom Langley,Royal Challengers Bengaluru,6,37,31,9.25,119.35,2,2,2,10.79
+2008,Dwight Seales,Royal Challengers Bengaluru,6,30,31,7.5,96.77,1,1,5,8.31
+2008,Ishan Kulkarni,Royal Challengers Bengaluru,10,11,19,3.67,57.89,0,0,13,7.4
+2009,Suresh Raina,Chennai Super Kings,15,462,375,35.54,123.2,43,16,0,0.0
+2009,Michael Hussey,Chennai Super Kings,15,392,307,35.64,127.69,35,16,0,0.0
+2009,MS Dhoni,Chennai Super Kings,15,383,312,34.82,122.76,35,13,0,0.0
+2009,Matthew Hayden,Chennai Super Kings,14,297,229,27.0,129.69,23,17,0,0.0
+2009,Ravichandran Ashwin,Chennai Super Kings,13,189,168,21.0,112.5,15,7,16,6.06
+2009,Lakshya Mehta,Chennai Super Kings,12,128,119,18.29,107.56,7,6,0,0.0
+2009,Tiaan Steyl,Chennai Super Kings,7,61,55,15.25,110.91,6,2,0,7.86
+2009,Harsh Rao,Chennai Super Kings,14,56,49,28.0,114.29,6,1,14,6.8
+2009,Hemant Verma,Chennai Super Kings,5,45,30,22.5,150.0,2,4,1,6.25
+2009,Muttiah Muralitharan,Chennai Super Kings,14,26,23,13.0,113.04,2,1,22,6.65
+2009,Aarav Mehta,Chennai Super Kings,12,20,18,10.0,111.11,3,0,15,6.74
+2009,Jatin Nair,Chennai Super Kings,12,15,13,15.0,115.38,2,0,18,7.44
+2009,Manav Dhillon,Chennai Super Kings,1,10,9,10.0,111.11,0,1,0,0.0
+2009,Tejas Bhatt,Chennai Super Kings,8,7,5,7.0,140.0,0,1,7,5.57
+2009,Pranav Menon,Chennai Super Kings,4,3,5,3.0,60.0,0,0,5,9.3
+2009,Rashaad Bascombe,Chennai Super Kings,4,0,0,0.0,0.0,0,0,6,7.7
+2009,Rohit Sharma,Deccan Chargers,13,371,289,30.92,128.37,32,14,0,0.0
+2009,Kabir Naik,Deccan Chargers,13,316,252,39.5,125.4,30,10,12,8.54
+2009,Rohan Rawat,Deccan Chargers,13,310,281,34.44,110.32,25,14,0,0.0
+2009,Adam Gilchrist,Deccan Chargers,11,299,222,37.38,134.68,23,14,0,0.0
+2009,Parthiv Patel,Deccan Chargers,7,194,190,27.71,102.11,17,8,0,0.0
+2009,Harsh Yadav,Deccan Chargers,9,114,99,28.5,115.15,9,4,0,0.0
+2009,Cooper Whitfield,Deccan Chargers,14,87,67,29.0,129.85,10,3,14,7.13
+2009,Akeem Payne,Deccan Chargers,9,75,83,12.5,90.36,5,2,5,6.32
+2009,Chirag Rawat,Deccan Chargers,6,64,67,64.0,95.52,5,2,3,11.2
+2009,Aditya Zaveri,Deccan Chargers,10,63,67,10.5,94.03,9,0,0,0.0
+2009,Aarav Joshi,Deccan Chargers,12,22,24,22.0,91.67,3,0,9,7.22
+2009,Gaurav Patel,Deccan Chargers,13,8,6,2.67,133.33,2,0,15,7.4
+2009,Manav Rawat,Deccan Chargers,9,8,4,8.0,200.0,0,1,8,6.88
+2009,Tiaan Erasmus,Deccan Chargers,10,0,2,0.0,0.0,0,0,7,7.55
+2009,Hemant Iyengar,Deccan Chargers,5,0,0,0.0,0.0,0,0,2,9.46
+2009,AB de Villiers,Delhi Capitals,12,277,221,25.18,125.34,23,14,0,0.0
+2009,Gautam Gambhir,Delhi Capitals,12,223,171,22.3,130.41,19,10,0,0.0
+2009,David Warner,Delhi Capitals,12,215,179,17.92,120.11,23,5,0,0.0
+2009,Shikhar Dhawan,Delhi Capitals,10,167,155,16.7,107.74,19,4,0,0.0
+2009,Vihaan Hooda,Delhi Capitals,10,132,119,16.5,110.92,13,5,11,7.88
+2009,Rashaad Payne,Delhi Capitals,8,99,94,14.14,105.32,7,4,7,6.75
+2009,Dinesh Karthik,Delhi Capitals,3,85,81,42.5,104.94,9,2,0,0.0
+2009,Virender Sehwag,Delhi Capitals,12,72,98,6.0,73.47,7,1,0,0.0
+2009,Nikhil Deshmukh,Delhi Capitals,7,72,75,18.0,96.0,2,4,1,8.88
+2009,Nuwan Gunasekara,Delhi Capitals,5,59,34,19.67,173.53,4,4,0,0.0
+2009,Parth Menon,Delhi Capitals,11,37,55,9.25,67.27,3,0,7,8.41
+2009,Arjun Pillai,Delhi Capitals,11,37,51,18.5,72.55,3,0,6,7.42
+2009,Parth Rawat,Delhi Capitals,11,37,36,7.4,102.78,1,2,7,6.45
+2009,Ojas Verma,Delhi Capitals,5,27,27,27.0,100.0,1,1,2,6.33
+2009,Chirag Bose,Delhi Capitals,9,25,31,8.33,80.65,2,0,8,6.85
+2009,Naveen Deshmukh,Delhi Capitals,5,13,15,4.33,86.67,1,0,7,6.23
+2009,Chris Gayle,Kolkata Knight Riders,16,519,401,37.07,129.43,44,21,0,0.0
+2009,Wriddhiman Saha,Kolkata Knight Riders,15,378,286,34.36,132.17,29,21,0,0.0
+2009,Kevin Pietersen,Kolkata Knight Riders,14,290,263,22.31,110.27,28,9,0,0.0
+2009,Sourav Ganguly,Kolkata Knight Riders,14,229,219,22.9,104.57,22,4,0,0.0
+2009,Brendon McCullum,Kolkata Knight Riders,14,222,195,20.18,113.85,21,6,0,0.0
+2009,Rohan Joshi,Kolkata Knight Riders,11,184,155,26.29,118.71,18,6,10,7.63
+2009,Yash Mehta,Kolkata Knight Riders,12,139,135,34.75,102.96,13,5,10,6.56
+2009,Jatin Mehta,Kolkata Knight Riders,12,112,120,18.67,93.33,7,4,4,7.73
+2009,Yash Rawat,Kolkata Knight Riders,6,34,39,8.5,87.18,2,1,0,0.0
+2009,Arjun Saxena,Kolkata Knight Riders,11,20,17,20.0,117.65,1,2,15,5.73
+2009,Sarthak Dhillon,Kolkata Knight Riders,14,19,19,9.5,100.0,2,0,12,7.64
+2009,Cooper Cartwright,Kolkata Knight Riders,6,10,9,5.0,111.11,1,0,2,7.86
+2009,Delroy Greaves,Kolkata Knight Riders,7,9,12,9.0,75.0,1,0,4,7.5
+2009,Aditya Rao,Kolkata Knight Riders,15,4,1,4.0,400.0,1,0,21,6.79
+2009,Tanmay Verma,Kolkata Knight Riders,9,0,0,0.0,0.0,0,0,4,7.45
+2009,Sachin Tendulkar,Mumbai Indians,14,320,294,24.62,108.84,28,10,0,0.0
+2009,Kabir Bhatt,Mumbai Indians,13,235,239,19.58,98.33,20,8,0,0.0
+2009,Ajinkya Rahane,Mumbai Indians,13,180,191,16.36,94.24,15,4,0,0.0
+2009,Tom Whitlock,Mumbai Indians,11,171,145,15.55,117.93,13,9,0,0.0
+2009,Dwayne Bravo,Mumbai Indians,14,157,145,12.08,108.28,13,7,16,6.52
+2009,Jordan Pembroke,Mumbai Indians,12,111,117,9.25,94.87,8,5,0,0.0
+2009,Shaun Pollock,Mumbai Indians,9,92,74,15.33,124.32,8,4,10,5.5
+2009,Harbhajan Singh,Mumbai Indians,14,84,87,9.33,96.55,5,4,20,6.19
+2009,Sanath Jayasuriya,Mumbai Indians,8,72,71,14.4,101.41,6,3,2,7.93
+2009,Chirag Pillai,Mumbai Indians,5,43,49,10.75,87.76,4,1,0,0.0
+2009,Karan Deshmukh,Mumbai Indians,10,22,33,2.44,66.67,2,1,5,8.14
+2009,Ishan Zaveri,Mumbai Indians,12,20,38,4.0,52.63,2,0,9,7.74
+2009,Siddharth Mehta,Mumbai Indians,9,15,19,3.75,78.95,2,0,9,8.17
+2009,Dev Banerjee,Mumbai Indians,9,15,16,7.5,93.75,1,1,12,8.35
+2009,Lasith Malinga,Mumbai Indians,1,1,2,1.0,50.0,0,0,2,3.6
+2009,Murali Vijay,Punjab Kings,12,369,333,36.9,110.81,34,12,0,0.0
+2009,Naman Ojha,Punjab Kings,12,333,284,41.62,117.25,28,16,0,0.0
+2009,Kumar Sangakkara,Punjab Kings,9,225,177,28.12,127.12,23,8,0,0.0
+2009,Arjun Verma,Punjab Kings,11,217,179,24.11,121.23,17,9,1,8.12
+2009,Manish Pandey,Punjab Kings,11,188,172,31.33,109.3,20,3,0,0.0
+2009,Mahela Jayawardene,Punjab Kings,11,155,129,22.14,120.16,16,4,0,0.0
+2009,Wian van Wyk,Punjab Kings,13,154,150,15.4,102.67,8,6,0,0.0
+2009,Yuvraj Singh,Punjab Kings,7,40,27,8.0,148.15,4,2,2,7.77
+2009,Irfan Pathan,Punjab Kings,9,40,36,8.0,111.11,6,0,14,7.37
+2009,Amit Mishra,Punjab Kings,13,23,34,11.5,67.65,3,0,15,6.72
+2009,Brett Lee,Punjab Kings,11,20,17,10.0,117.65,4,0,12,6.96
+2009,Piyush Chawla,Punjab Kings,13,18,14,4.5,128.57,1,2,14,6.85
+2009,Ishant Sharma,Punjab Kings,11,8,10,2.0,80.0,0,1,15,7.33
+2009,Lachlan Cartwright,Punjab Kings,4,8,7,8.0,114.29,1,0,4,7.22
+2009,Jaco Pienaar,Punjab Kings,7,2,3,2.0,66.67,0,0,10,5.11
+2009,Shane Watson,Rajasthan Royals,14,343,265,28.58,129.43,32,15,15,6.85
+2009,Jatin Iyengar,Rajasthan Royals,15,281,259,21.62,108.49,23,10,0,0.0
+2009,Karan Iyengar,Rajasthan Royals,15,249,256,16.6,97.27,17,14,0,0.0
+2009,Pranav Kulkarni,Rajasthan Royals,15,232,222,21.09,104.5,19,10,0,0.0
+2009,Tejas Banerjee,Rajasthan Royals,14,206,191,25.75,107.85,17,9,0,0.0
+2009,Yusuf Pathan,Rajasthan Royals,7,202,140,33.67,144.29,14,14,6,7.05
+2009,Hemant Pillai,Rajasthan Royals,14,198,181,24.75,109.39,13,10,0,0.0
+2009,Ravindra Jadeja,Rajasthan Royals,11,141,137,17.62,102.92,13,3,16,7.31
+2009,Shane Warne,Rajasthan Royals,14,48,57,12.0,84.21,3,1,15,6.13
+2009,Aarav Saxena,Rajasthan Royals,14,34,24,8.5,141.67,3,2,16,7.35
+2009,Jatin Sethi,Rajasthan Royals,12,22,22,5.5,100.0,3,0,9,6.89
+2009,Jermaine Crichlow,Rajasthan Royals,3,20,28,6.67,71.43,4,0,0,0.0
+2009,Harry Ashworth,Rajasthan Royals,6,19,12,19.0,158.33,2,1,3,4.3
+2009,Jatin Banerjee,Rajasthan Royals,13,17,15,8.5,113.33,1,1,10,6.3
+2009,Manav Tiwari,Rajasthan Royals,9,6,7,2.0,85.71,1,0,3,9.83
+2009,Virat Kohli,Royal Challengers Bengaluru,13,447,324,44.7,137.96,32,30,0,0.0
+2009,Jacques Kallis,Royal Challengers Bengaluru,14,256,234,19.69,109.4,18,12,13,7.0
+2009,Rahul Dravid,Royal Challengers Bengaluru,14,193,171,19.3,112.87,15,8,0,0.0
+2009,Robin Uthappa,Royal Challengers Bengaluru,10,169,153,21.12,110.46,18,4,0,0.0
+2009,Yash Chauhan,Royal Challengers Bengaluru,12,133,136,19.0,97.79,13,3,0,0.0
+2009,Josh Lowry,Royal Challengers Bengaluru,11,128,127,18.29,100.79,9,5,0,0.0
+2009,Aniket Tiwari,Royal Challengers Bengaluru,9,126,123,18.0,102.44,10,5,7,7.17
+2009,Zaheer Khan,Royal Challengers Bengaluru,11,66,83,13.2,79.52,3,4,9,6.58
+2009,Kunal Patel,Royal Challengers Bengaluru,11,65,52,21.67,125.0,7,2,10,7.16
+2009,Dale Steyn,Royal Challengers Bengaluru,14,61,44,12.2,138.64,7,2,22,6.64
+2009,Aniket Banerjee,Royal Challengers Bengaluru,2,24,26,12.0,92.31,0,1,0,0.0
+2009,Tom Langley,Royal Challengers Bengaluru,6,23,29,5.75,79.31,1,1,5,8.0
+2009,Jatin Shetty,Royal Challengers Bengaluru,13,19,24,3.8,79.17,1,1,12,6.31
+2009,Dwight Seales,Royal Challengers Bengaluru,7,9,22,4.5,40.91,0,0,5,7.26
+2009,Tejas Iyengar,Royal Challengers Bengaluru,2,5,5,5.0,100.0,0,0,0,0.0
+2009,Ishan Kulkarni,Royal Challengers Bengaluru,5,0,2,0.0,0.0,0,0,6,9.67
+2010,Suresh Raina,Chennai Super Kings,12,342,246,34.2,139.02,21,24,0,0.0
+2010,Michael Hussey,Chennai Super Kings,13,282,259,25.64,108.88,20,13,0,0.0
+2010,Matthew Hayden,Chennai Super Kings,13,266,231,22.17,115.15,27,8,0,0.0
+2010,Ravichandran Ashwin,Chennai Super Kings,11,198,196,28.29,101.02,14,9,5,7.13
+2010,MS Dhoni,Chennai Super Kings,14,185,163,13.21,113.5,9,12,0,0.0
+2010,Tiaan Steyl,Chennai Super Kings,11,138,96,19.71,143.75,13,7,9,7.79
+2010,Lakshya Mehta,Chennai Super Kings,9,84,93,14.0,90.32,5,3,0,0.0
+2010,Hemant Verma,Chennai Super Kings,6,75,55,15.0,136.36,4,6,1,10.86
+2010,Harsh Rao,Chennai Super Kings,12,63,62,31.5,101.61,7,2,11,9.21
+2010,Muttiah Muralitharan,Chennai Super Kings,12,42,41,21.0,102.44,4,0,7,6.91
+2010,Manav Dhillon,Chennai Super Kings,3,38,34,19.0,111.76,4,1,0,0.0
+2010,Tejas Bhatt,Chennai Super Kings,9,27,35,13.5,77.14,2,0,5,8.88
+2010,Aarav Mehta,Chennai Super Kings,11,11,11,3.67,100.0,0,1,17,6.97
+2010,Jatin Nair,Chennai Super Kings,9,7,7,7.0,100.0,0,0,8,8.23
+2010,Pranav Menon,Chennai Super Kings,4,5,10,2.5,50.0,0,0,1,10.86
+2010,Rashaad Bascombe,Chennai Super Kings,5,1,3,1.0,33.33,0,0,6,6.5
+2010,Adam Gilchrist,Deccan Chargers,15,538,354,41.38,151.98,53,25,0,0.0
+2010,Rohit Sharma,Deccan Chargers,14,455,357,41.36,127.45,51,14,0,0.0
+2010,Rohan Rawat,Deccan Chargers,15,296,227,22.77,130.4,31,10,0,0.0
+2010,Kabir Naik,Deccan Chargers,14,202,181,16.83,111.6,21,8,11,7.79
+2010,Harsh Yadav,Deccan Chargers,13,188,145,26.86,129.66,16,8,0,0.0
+2010,Aditya Zaveri,Deccan Chargers,11,175,139,29.17,125.9,16,7,0,0.0
+2010,Akeem Payne,Deccan Chargers,8,121,95,30.25,127.37,14,3,8,10.33
+2010,Umesh Yadav,Deccan Chargers,14,107,86,17.83,124.42,7,6,13,7.2
+2010,Cooper Whitfield,Deccan Chargers,15,89,62,22.25,143.55,11,3,23,8.27
+2010,Chirag Rawat,Deccan Chargers,5,70,51,14.0,137.25,7,3,2,7.91
+2010,Tiaan Erasmus,Deccan Chargers,14,44,39,44.0,112.82,4,1,12,8.2
+2010,Aarav Joshi,Deccan Chargers,10,20,24,10.0,83.33,2,0,5,8.42
+2010,Gaurav Patel,Deccan Chargers,11,11,15,3.67,73.33,2,0,13,7.83
+2010,Parthiv Patel,Deccan Chargers,1,10,6,10.0,166.67,2,0,0,0.0
+2010,Hemant Iyengar,Deccan Chargers,5,0,0,0.0,0.0,0,0,1,10.4
+2010,David Warner,Delhi Capitals,16,388,282,27.71,137.59,33,19,0,0.0
+2010,Shikhar Dhawan,Delhi Capitals,15,371,244,26.5,152.05,36,18,0,0.0
+2010,AB de Villiers,Delhi Capitals,12,233,156,23.3,149.36,16,15,0,0.0
+2010,Gautam Gambhir,Delhi Capitals,14,222,181,22.2,122.65,28,4,0,0.0
+2010,Vihaan Hooda,Delhi Capitals,15,200,157,20.0,127.39,14,11,18,7.88
+2010,Virender Sehwag,Delhi Capitals,12,174,120,15.82,145.0,15,8,0,0.0
+2010,Nikhil Deshmukh,Delhi Capitals,6,135,115,27.0,117.39,8,7,10,8.63
+2010,Rashaad Payne,Delhi Capitals,11,101,90,12.62,112.22,7,5,7,8.41
+2010,Parth Menon,Delhi Capitals,12,82,78,13.67,105.13,6,3,13,7.81
+2010,Dinesh Karthik,Delhi Capitals,4,65,61,16.25,106.56,5,3,0,0.0
+2010,Arjun Pillai,Delhi Capitals,15,51,39,17.0,130.77,5,3,13,8.0
+2010,Ojas Verma,Delhi Capitals,9,44,58,8.8,75.86,3,1,7,8.24
+2010,Chirag Bose,Delhi Capitals,8,30,23,7.5,130.43,4,1,5,8.29
+2010,Nuwan Gunasekara,Delhi Capitals,8,25,32,5.0,78.12,1,1,0,0.0
+2010,Naveen Deshmukh,Delhi Capitals,5,23,20,11.5,115.0,2,1,7,8.83
+2010,Parth Rawat,Delhi Capitals,14,12,23,3.0,52.17,0,0,19,6.63
+2010,Brendon McCullum,Kolkata Knight Riders,14,414,288,29.57,143.75,43,17,0,0.0
+2010,Chris Gayle,Kolkata Knight Riders,14,393,261,35.73,150.57,33,19,0,0.0
+2010,Wriddhiman Saha,Kolkata Knight Riders,12,273,195,34.12,140.0,18,14,0,0.0
+2010,Sourav Ganguly,Kolkata Knight Riders,10,149,141,21.29,105.67,15,5,0,0.0
+2010,Rohan Joshi,Kolkata Knight Riders,12,123,110,12.3,111.82,14,2,10,7.68
+2010,Kevin Pietersen,Kolkata Knight Riders,12,116,103,10.55,112.62,9,3,0,0.0
+2010,Jatin Mehta,Kolkata Knight Riders,9,86,72,12.29,119.44,6,5,4,8.46
+2010,Sarthak Dhillon,Kolkata Knight Riders,13,85,84,14.17,101.19,8,3,18,7.32
+2010,Delroy Greaves,Kolkata Knight Riders,12,76,64,19.0,118.75,5,4,6,7.47
+2010,Yash Rawat,Kolkata Knight Riders,4,69,53,23.0,130.19,7,4,0,0.0
+2010,Arjun Saxena,Kolkata Knight Riders,11,64,62,12.8,103.23,6,2,6,8.35
+2010,Yash Mehta,Kolkata Knight Riders,5,47,46,15.67,102.17,4,2,3,6.71
+2010,Manav Rawat,Kolkata Knight Riders,12,31,38,6.2,81.58,2,1,7,8.16
+2010,Aditya Rao,Kolkata Knight Riders,13,10,21,2.5,47.62,1,0,14,6.19
+2010,Cooper Cartwright,Kolkata Knight Riders,1,0,2,0.0,0.0,0,0,1,10.0
+2010,Kieron Pollard,Mumbai Indians,10,247,180,24.7,137.22,20,13,10,9.76
+2010,Sachin Tendulkar,Mumbai Indians,13,246,181,18.92,135.91,23,14,0,0.0
+2010,Ambati Rayudu,Mumbai Indians,13,207,201,20.7,102.99,21,5,0,0.0
+2010,Kabir Bhatt,Mumbai Indians,11,199,175,22.11,113.71,18,7,0,0.0
+2010,Dwayne Bravo,Mumbai Indians,12,175,189,15.91,92.59,13,7,22,6.77
+2010,Ajinkya Rahane,Mumbai Indians,10,174,120,21.75,145.0,13,12,0,0.0
+2010,Sanath Jayasuriya,Mumbai Indians,4,110,71,55.0,154.93,9,7,4,7.71
+2010,Tom Whitlock,Mumbai Indians,9,106,82,15.14,129.27,11,2,0,0.0
+2010,Jordan Pembroke,Mumbai Indians,7,97,84,16.17,115.48,11,2,0,0.0
+2010,Harbhajan Singh,Mumbai Indians,14,71,72,8.88,98.61,8,2,18,7.04
+2010,Lasith Malinga,Mumbai Indians,10,63,43,12.6,146.51,4,5,11,7.03
+2010,Zaheer Khan,Mumbai Indians,13,60,58,15.0,103.45,6,1,14,7.01
+2010,Chirag Pillai,Mumbai Indians,4,57,46,19.0,123.91,4,3,0,0.0
+2010,Dev Banerjee,Mumbai Indians,5,32,22,16.0,145.45,6,0,2,6.71
+2010,Karan Deshmukh,Mumbai Indians,7,23,29,7.67,79.31,3,0,7,6.67
+2010,Ishan Zaveri,Mumbai Indians,5,7,8,7.0,87.5,1,0,4,7.27
+2010,Siddharth Mehta,Mumbai Indians,7,4,3,2.0,133.33,1,0,9,7.78
+2010,Yuvraj Singh,Punjab Kings,11,339,224,37.67,151.34,29,18,5,8.3
+2010,Murali Vijay,Punjab Kings,15,312,306,22.29,101.96,26,11,0,0.0
+2010,Naman Ojha,Punjab Kings,14,267,217,24.27,123.04,21,13,0,0.0
+2010,Mitchell Marsh,Punjab Kings,10,259,212,37.0,122.17,21,8,7,8.23
+2010,Wian van Wyk,Punjab Kings,13,232,184,25.78,126.09,18,10,0,0.0
+2010,Manish Pandey,Punjab Kings,15,209,162,19.0,129.01,15,9,0,0.0
+2010,Kumar Sangakkara,Punjab Kings,8,189,130,37.8,145.38,17,9,0,0.0
+2010,Mahela Jayawardene,Punjab Kings,13,155,170,14.09,91.18,13,5,0,0.0
+2010,Irfan Pathan,Punjab Kings,10,81,53,20.25,152.83,10,3,8,7.92
+2010,Amit Mishra,Punjab Kings,14,67,55,16.75,121.82,8,1,17,8.2
+2010,Piyush Chawla,Punjab Kings,14,60,61,15.0,98.36,7,0,13,8.01
+2010,Ishant Sharma,Punjab Kings,13,19,14,9.5,135.71,1,1,19,8.09
+2010,Brett Lee,Punjab Kings,7,12,10,4.0,120.0,2,0,6,8.29
+2010,Jaco Pienaar,Punjab Kings,5,6,2,6.0,300.0,0,1,8,6.73
+2010,Lachlan Cartwright,Punjab Kings,3,0,0,0.0,0.0,0,0,4,8.5
+2010,Shane Watson,Rajasthan Royals,12,309,248,34.33,124.6,27,13,13,7.37
+2010,Jatin Iyengar,Rajasthan Royals,11,237,179,26.33,132.4,23,10,0,0.0
+2010,Tejas Banerjee,Rajasthan Royals,11,229,159,32.71,144.03,24,10,0,0.0
+2010,Karan Iyengar,Rajasthan Royals,10,191,151,21.22,126.49,15,8,0,0.0
+2010,Yusuf Pathan,Rajasthan Royals,10,152,114,16.89,133.33,14,6,3,9.96
+2010,Arjun Verma,Rajasthan Royals,8,130,93,26.0,139.78,17,2,8,7.1
+2010,Pranav Kulkarni,Rajasthan Royals,11,115,108,12.78,106.48,7,7,0,0.0
+2010,Tejas Kapoor,Rajasthan Royals,12,101,70,20.2,144.29,11,4,12,8.56
+2010,Hemant Pillai,Rajasthan Royals,11,100,119,16.67,84.03,8,3,0,0.0
+2010,Shane Warne,Rajasthan Royals,13,97,75,10.78,129.33,4,7,13,7.79
+2010,Jermaine Crichlow,Rajasthan Royals,5,62,52,20.67,119.23,3,3,0,0.0
+2010,Kabir Rawat,Rajasthan Royals,12,44,42,7.33,104.76,5,1,11,8.21
+2010,Aarav Saxena,Rajasthan Royals,11,34,27,8.5,125.93,1,3,6,8.63
+2010,Harry Ashworth,Rajasthan Royals,7,23,19,7.67,121.05,0,2,3,9.13
+2010,Manav Tiwari,Rajasthan Royals,10,12,18,12.0,66.67,2,0,6,8.27
+2010,Virat Kohli,Royal Challengers Bengaluru,14,564,431,51.27,130.86,54,22,0,0.0
+2010,Rahul Dravid,Royal Challengers Bengaluru,14,335,233,33.5,143.78,29,17,0,0.0
+2010,Jacques Kallis,Royal Challengers Bengaluru,14,293,193,26.64,151.81,22,20,16,7.75
+2010,Robin Uthappa,Royal Challengers Bengaluru,14,277,220,25.18,125.91,22,11,0,0.0
+2010,Yash Chauhan,Royal Challengers Bengaluru,15,186,143,20.67,130.07,20,7,0,0.0
+2010,Aniket Tiwari,Royal Challengers Bengaluru,12,164,140,32.8,117.14,16,6,16,7.33
+2010,Josh Lowry,Royal Challengers Bengaluru,12,155,139,31.0,111.51,17,3,0,0.0
+2010,Aniket Banerjee,Royal Challengers Bengaluru,4,113,104,28.25,108.65,9,4,0,0.0
+2010,Tom Langley,Royal Challengers Bengaluru,5,78,68,78.0,114.71,5,4,5,7.23
+2010,Dwight Seales,Royal Challengers Bengaluru,10,44,30,22.0,146.67,2,3,12,7.41
+2010,Dale Steyn,Royal Challengers Bengaluru,16,42,43,10.5,97.67,2,3,24,6.89
+2010,Sarthak Yadav,Royal Challengers Bengaluru,15,18,16,9.0,112.5,2,0,15,6.66
+2010,Jatin Shetty,Royal Challengers Bengaluru,14,8,4,8.0,200.0,1,0,19,7.67
+2010,Ishan Kulkarni,Royal Challengers Bengaluru,11,1,3,1.0,33.33,0,0,11,7.78
+2010,Wafi Mangal,Royal Challengers Bengaluru,6,0,0,0.0,0.0,0,0,3,9.9
+2011,Suresh Raina,Chennai Super Kings,8,255,176,31.88,144.89,25,12,0,0.0
+2011,MS Dhoni,Chennai Super Kings,6,185,123,37.0,150.41,18,8,0,0.0
+2011,Dwayne Bravo,Chennai Super Kings,9,185,140,30.83,132.14,18,6,10,9.37
+2011,Brendon McCullum,Chennai Super Kings,8,144,118,18.0,122.03,12,9,0,0.0
+2011,Michael Hussey,Chennai Super Kings,9,132,117,16.5,112.82,12,5,0,0.0
+2011,Parth Iyengar,Chennai Super Kings,9,94,83,47.0,113.25,10,2,13,7.79
+2011,Ravichandran Ashwin,Chennai Super Kings,8,69,70,11.5,98.57,4,3,13,6.99
+2011,Aniket Kapoor,Chennai Super Kings,7,68,71,11.33,95.77,7,1,0,0.0
+2011,Wriddhiman Saha,Chennai Super Kings,2,42,38,21.0,110.53,3,2,0,0.0
+2011,Harsh Rao,Chennai Super Kings,6,29,37,9.67,78.38,2,1,5,10.22
+2011,Tiaan Steyl,Chennai Super Kings,1,15,14,15.0,107.14,1,0,0,2.0
+2011,Manav Dhillon,Chennai Super Kings,1,13,17,13.0,76.47,2,0,0,0.0
+2011,Pranav Menon,Chennai Super Kings,1,10,12,10.0,83.33,1,0,0,0.0
+2011,Ojas Banerjee,Chennai Super Kings,7,3,9,1.5,33.33,0,0,8,9.0
+2011,Naveen Banerjee,Chennai Super Kings,3,2,2,2.0,100.0,0,0,1,6.0
+2011,Aarav Mehta,Chennai Super Kings,5,0,0,0.0,0.0,0,0,3,5.11
+2011,Jatin Nair,Chennai Super Kings,9,0,3,0.0,0.0,0,0,5,8.34
+2011,Aaron Finch,Deccan Chargers,10,330,235,41.25,140.43,29,15,0,0.0
+2011,Kabir Naik,Deccan Chargers,9,295,220,49.17,134.09,28,11,7,7.14
+2011,Aditya Zaveri,Deccan Chargers,10,201,175,40.2,114.86,20,6,0,0.0
+2011,Parthiv Patel,Deccan Chargers,7,189,143,47.25,132.17,22,4,0,0.0
+2011,Rohan Rawat,Deccan Chargers,11,147,115,16.33,127.83,12,8,0,0.0
+2011,Harsh Yadav,Deccan Chargers,11,70,82,7.78,85.37,8,1,0,0.0
+2011,Akeem Payne,Deccan Chargers,8,66,73,22.0,90.41,8,0,8,6.98
+2011,Chirag Rawat,Deccan Chargers,8,53,33,10.6,160.61,5,3,1,6.09
+2011,Umesh Yadav,Deccan Chargers,11,43,39,7.17,110.26,3,2,15,6.92
+2011,Kumar Sangakkara,Deccan Chargers,8,42,51,6.0,82.35,2,1,0,0.0
+2011,Dale Steyn,Deccan Chargers,11,31,35,7.75,88.57,2,0,21,6.62
+2011,Gaurav Patel,Deccan Chargers,11,20,23,6.67,86.96,3,0,16,6.9
+2011,Imran Tahir,Deccan Chargers,7,13,15,4.33,86.67,3,0,9,6.04
+2011,Cooper Whitfield,Deccan Chargers,4,9,10,3.0,90.0,1,0,7,5.75
+2011,Hemant Iyengar,Deccan Chargers,6,6,4,6.0,150.0,1,0,3,5.9
+2011,David Warner,Delhi Capitals,11,448,305,44.8,146.89,40,22,0,0.0
+2011,Virender Sehwag,Delhi Capitals,11,311,220,31.1,141.36,21,18,0,0.0
+2011,Siddharth Joshi,Delhi Capitals,9,160,114,32.0,140.35,8,11,2,9.8
+2011,Nikhil Deshmukh,Delhi Capitals,8,146,123,36.5,118.7,15,3,11,8.59
+2011,Jatin Zaveri,Delhi Capitals,9,141,103,20.14,136.89,11,8,0,0.0
+2011,Nuwan Gunasekara,Delhi Capitals,8,140,126,23.33,111.11,13,5,0,0.0
+2011,Siddharth Dhillon,Delhi Capitals,3,96,79,32.0,121.52,9,3,0,0.0
+2011,Kunal Tiwari,Delhi Capitals,9,96,68,12.0,141.18,5,7,0,0.0
+2011,Gaurav Naik,Delhi Capitals,3,51,40,51.0,127.5,4,1,3,7.25
+2011,Ojas Verma,Delhi Capitals,9,40,35,13.33,114.29,4,1,5,8.01
+2011,Ojas Sinha,Delhi Capitals,11,17,13,4.25,130.77,0,2,14,8.6
+2011,Gaurav Gupta,Delhi Capitals,7,15,17,15.0,88.24,1,1,9,7.08
+2011,Manav Nair,Delhi Capitals,7,14,12,4.67,116.67,0,2,9,8.3
+2011,Aarav Sinha,Delhi Capitals,5,7,8,3.5,87.5,1,0,7,10.5
+2011,Arjun Pillai,Delhi Capitals,11,6,11,1.5,54.55,0,0,10,7.08
+2011,Ravindra Jadeja,Kochi Tuskers Kerala,12,291,234,29.1,124.36,20,15,20,6.09
+2011,Mahela Jayawardene,Kochi Tuskers Kerala,13,277,203,27.7,136.45,30,9,0,0.0
+2011,Steve Smith,Kochi Tuskers Kerala,12,269,203,22.42,132.51,24,11,0,0.0
+2011,Ritvik Naik,Kochi Tuskers Kerala,10,232,166,29.0,139.76,13,17,0,0.0
+2011,Tanmay Naik,Kochi Tuskers Kerala,12,204,192,25.5,106.25,19,6,0,0.0
+2011,Siddharth Zaveri,Kochi Tuskers Kerala,9,119,97,23.8,122.68,9,6,7,7.42
+2011,Kabir Yadav,Kochi Tuskers Kerala,9,75,70,8.33,107.14,10,1,8,7.58
+2011,Tejas Banerjee,Kochi Tuskers Kerala,9,41,39,8.2,105.13,4,1,0,0.0
+2011,Chirag Pillai,Kochi Tuskers Kerala,3,40,54,13.33,74.07,2,1,0,0.0
+2011,Tim Southee,Kochi Tuskers Kerala,12,33,30,11.0,110.0,3,1,18,8.53
+2011,Dev Banerjee,Kochi Tuskers Kerala,11,30,43,10.0,69.77,3,0,16,6.24
+2011,Naveen Deshmukh,Kochi Tuskers Kerala,6,15,19,15.0,78.95,2,0,5,7.38
+2011,Manav Rawat,Kochi Tuskers Kerala,13,13,19,4.33,68.42,0,1,7,7.38
+2011,Delroy Greaves,Kochi Tuskers Kerala,9,13,14,6.5,92.86,1,0,10,7.07
+2011,Cole Cranston,Kochi Tuskers Kerala,3,8,18,4.0,44.44,1,0,3,12.5
+2011,Gautam Gambhir,Kolkata Knight Riders,9,239,208,47.8,114.9,19,10,0,0.0
+2011,Shakib Al Hasan,Kolkata Knight Riders,8,161,152,26.83,105.92,9,10,8,6.14
+2011,Kevin Pietersen,Kolkata Knight Riders,8,154,124,19.25,124.19,20,3,0,0.0
+2011,Manav Kulkarni,Kolkata Knight Riders,8,131,133,21.83,98.5,9,3,0,0.0
+2011,Jacques Kallis,Kolkata Knight Riders,8,109,84,18.17,129.76,10,4,7,7.18
+2011,Yash Rawat,Kolkata Knight Riders,5,98,67,24.5,146.27,7,7,0,0.0
+2011,Dane du Toit,Kolkata Knight Riders,7,98,81,19.6,120.99,10,3,0,0.0
+2011,Yusuf Pathan,Kolkata Knight Riders,8,53,67,6.62,79.1,3,2,3,8.24
+2011,Sarthak Dhillon,Kolkata Knight Riders,9,53,38,13.25,139.47,4,3,10,7.33
+2011,Rohan Sinha,Kolkata Knight Riders,5,52,49,17.33,106.12,5,2,0,0.0
+2011,Brett Lee,Kolkata Knight Riders,6,35,48,11.67,72.92,4,0,5,7.58
+2011,Jatin Mehta,Kolkata Knight Riders,3,26,22,8.67,118.18,4,1,1,10.67
+2011,Arjun Saxena,Kolkata Knight Riders,8,21,18,5.25,116.67,1,1,10,7.0
+2011,Aditya Rao,Kolkata Knight Riders,9,16,17,8.0,94.12,1,1,17,6.97
+2011,Rohan Verma,Kolkata Knight Riders,7,12,15,4.0,80.0,1,0,4,9.1
+2011,Yash Mehta,Kolkata Knight Riders,2,6,12,6.0,50.0,0,0,0,0.0
+2011,Rohit Sharma,Mumbai Indians,8,195,139,27.86,140.29,19,8,0,0.0
+2011,Shikhar Dhawan,Mumbai Indians,7,193,167,38.6,115.57,16,9,0,0.0
+2011,Sachin Tendulkar,Mumbai Indians,8,180,130,30.0,138.46,17,7,0,0.0
+2011,Kieron Pollard,Mumbai Indians,8,153,116,30.6,131.9,9,9,6,8.61
+2011,Kabir Bhatt,Mumbai Indians,5,151,109,75.5,138.53,10,8,0,0.0
+2011,Ambati Rayudu,Mumbai Indians,5,97,91,32.33,106.59,10,2,0,0.0
+2011,Lasith Malinga,Mumbai Indians,10,62,59,15.5,105.08,5,3,14,6.5
+2011,Tejas Pillai,Mumbai Indians,7,46,48,15.33,95.83,5,1,3,6.6
+2011,Siddharth Mehta,Mumbai Indians,6,40,31,40.0,129.03,2,3,7,6.9
+2011,Karan Iyengar,Mumbai Indians,5,35,35,7.0,100.0,3,0,0,0.0
+2011,Harbhajan Singh,Mumbai Indians,9,27,29,6.75,93.1,1,2,6,7.13
+2011,Zaheer Khan,Mumbai Indians,8,26,23,13.0,113.04,1,1,12,6.81
+2011,Rohan Joshi,Mumbai Indians,4,22,22,7.33,100.0,2,0,4,9.0
+2011,Ishan Zaveri,Mumbai Indians,7,17,26,8.5,65.38,3,0,8,9.15
+2011,Jordan Pembroke,Mumbai Indians,5,17,23,3.4,73.91,1,0,0,0.0
+2011,Tom Whitlock,Mumbai Indians,2,7,5,7.0,140.0,0,1,0,0.0
+2011,Karan Deshmukh,Mumbai Indians,6,3,8,1.5,37.5,0,0,3,7.71
+2011,Yuvraj Singh,Pune Warriors India,8,389,269,77.8,144.61,34,19,4,8.79
+2011,Robin Uthappa,Pune Warriors India,10,202,160,22.44,126.25,18,5,0,0.0
+2011,Sourav Ganguly,Pune Warriors India,9,196,151,24.5,129.8,16,10,0,0.0
+2011,Harsh Nair,Pune Warriors India,10,191,182,27.29,104.95,16,9,0,0.0
+2011,Aditya Banerjee,Pune Warriors India,10,126,111,14.0,113.51,9,5,1,9.06
+2011,Aniket Verma,Pune Warriors India,10,110,79,22.0,139.24,5,7,0,0.0
+2011,Kunal Chauhan,Pune Warriors India,7,92,79,13.14,116.46,12,2,0,0.0
+2011,Mihir Iyengar,Pune Warriors India,4,56,46,56.0,121.74,3,2,4,8.25
+2011,Bhuvneshwar Kumar,Pune Warriors India,9,18,15,4.5,120.0,2,1,14,7.43
+2011,Nikhil Hooda,Pune Warriors India,5,17,14,17.0,121.43,1,1,5,8.89
+2011,Mihir Chauhan,Pune Warriors India,8,16,15,8.0,106.67,1,1,8,7.23
+2011,Nikhil Menon,Pune Warriors India,3,11,4,11.0,275.0,2,0,0,10.5
+2011,Ojas Kapoor,Pune Warriors India,9,9,5,9.0,180.0,0,1,8,7.55
+2011,Josh Waddell,Pune Warriors India,1,9,15,9.0,60.0,1,0,0,0.0
+2011,Karan Zaveri,Pune Warriors India,7,7,5,3.5,140.0,0,1,7,8.43
+2011,Dinesh Karthik,Punjab Kings,7,227,165,37.83,137.58,19,9,0,0.0
+2011,Murali Vijay,Punjab Kings,8,202,152,33.67,132.89,18,9,0,0.0
+2011,Adam Gilchrist,Punjab Kings,8,155,122,22.14,127.05,16,6,0,0.0
+2011,Manish Pandey,Punjab Kings,7,121,96,20.17,126.04,11,6,0,0.0
+2011,Mitchell Marsh,Punjab Kings,7,116,78,23.2,148.72,12,5,4,6.72
+2011,Irfan Pathan,Punjab Kings,9,114,96,19.0,118.75,15,2,5,8.26
+2011,Mayank Agarwal,Punjab Kings,9,110,102,22.0,107.84,8,5,0,0.0
+2011,Wian van Wyk,Punjab Kings,8,108,109,18.0,99.08,8,3,0,0.0
+2011,Naman Ojha,Punjab Kings,2,45,39,22.5,115.38,4,2,0,0.0
+2011,Ishant Sharma,Punjab Kings,6,35,23,35.0,152.17,2,3,5,8.0
+2011,Piyush Chawla,Punjab Kings,8,22,28,5.5,78.57,2,1,7,7.79
+2011,Amit Mishra,Punjab Kings,9,17,30,8.5,56.67,1,0,13,8.35
+2011,Rashaad Payne,Punjab Kings,3,13,19,4.33,68.42,0,1,1,7.64
+2011,Lachlan Cartwright,Punjab Kings,4,0,0,0.0,0.0,0,0,3,6.17
+2011,Jaco Pienaar,Punjab Kings,3,0,1,0.0,0.0,0,0,3,8.2
+2011,Rashaad Bascombe,Punjab Kings,1,0,0,0.0,0.0,0,0,0,11.33
+2011,Shane Watson,Rajasthan Royals,10,263,197,26.3,133.5,26,13,8,8.76
+2011,Rahul Dravid,Rajasthan Royals,9,143,127,17.88,112.6,14,5,0,0.0
+2011,Hemant Pillai,Rajasthan Royals,7,128,103,25.6,124.27,11,5,0,0.0
+2011,Pranav Kulkarni,Rajasthan Royals,8,124,114,15.5,108.77,8,5,0,0.0
+2011,Hamish Sinclair,Rajasthan Royals,9,118,101,13.11,116.83,8,7,0,0.0
+2011,Kabir Kapoor,Rajasthan Royals,7,96,83,16.0,115.66,7,5,5,9.25
+2011,Shane Warne,Rajasthan Royals,10,91,74,15.17,122.97,8,3,9,7.97
+2011,Chirag Banerjee,Rajasthan Royals,4,88,87,88.0,101.15,6,4,0,12.0
+2011,Ajinkya Rahane,Rajasthan Royals,9,84,77,9.33,109.09,7,4,0,0.0
+2011,Ritvik Mehta,Rajasthan Royals,3,78,61,39.0,127.87,11,1,0,0.0
+2011,Tejas Kapoor,Rajasthan Royals,8,27,32,6.75,84.38,2,1,7,7.94
+2011,Manav Tiwari,Rajasthan Royals,5,26,31,8.67,83.87,2,1,1,8.45
+2011,Aarav Saxena,Rajasthan Royals,10,19,27,9.5,70.37,1,0,4,8.53
+2011,Kabir Rawat,Rajasthan Royals,8,17,22,3.4,77.27,2,0,4,6.92
+2011,Harry Ashworth,Rajasthan Royals,3,8,10,8.0,80.0,1,0,0,8.0
+2011,AB de Villiers,Royal Challengers Bengaluru,12,361,225,40.11,160.44,28,24,0,0.0
+2011,Virat Kohli,Royal Challengers Bengaluru,10,324,194,40.5,167.01,34,15,0,0.0
+2011,Chris Gayle,Royal Challengers Bengaluru,11,215,160,23.89,134.38,20,10,0,0.0
+2011,Aniket Tiwari,Royal Challengers Bengaluru,11,170,123,24.29,138.21,16,7,9,6.9
+2011,Yash Chauhan,Royal Challengers Bengaluru,10,121,102,20.17,118.63,6,6,0,0.0
+2011,Josh Lowry,Royal Challengers Bengaluru,10,89,80,14.83,111.25,7,3,0,0.0
+2011,Arjun Gupta,Royal Challengers Bengaluru,9,72,77,14.4,93.51,5,3,5,7.09
+2011,Chirag Mehta,Royal Challengers Bengaluru,3,65,38,65.0,171.05,5,5,0,0.0
+2011,Tom Langley,Royal Challengers Bengaluru,5,56,55,11.2,101.82,6,2,3,9.45
+2011,Lakshya Patel,Royal Challengers Bengaluru,8,51,67,12.75,76.12,4,1,5,7.71
+2011,Muttiah Muralitharan,Royal Challengers Bengaluru,9,41,36,10.25,113.89,6,1,13,7.58
+2011,Jatin Shetty,Royal Challengers Bengaluru,11,38,28,19.0,135.71,2,3,8,7.29
+2011,Sarthak Yadav,Royal Challengers Bengaluru,11,32,29,8.0,110.34,3,2,17,7.92
+2011,Ishan Kulkarni,Royal Challengers Bengaluru,11,20,23,6.67,86.96,3,0,16,7.01
+2011,Wafi Mangal,Royal Challengers Bengaluru,1,0,0,0.0,0.0,0,0,0,10.33
+2012,Suresh Raina,Chennai Super Kings,11,305,237,33.89,128.69,30,10,0,0.0
+2012,Faf du Plessis,Chennai Super Kings,10,297,228,37.12,130.26,25,13,0,0.0
+2012,Michael Hussey,Chennai Super Kings,7,218,185,43.6,117.84,24,4,0,0.0
+2012,Harsh Rao,Chennai Super Kings,11,86,65,14.33,132.31,8,3,6,8.78
+2012,Ravindra Jadeja,Chennai Super Kings,9,81,87,13.5,93.1,5,2,8,6.83
+2012,MS Dhoni,Chennai Super Kings,8,71,68,10.14,104.41,4,4,0,0.0
+2012,Aarav Mehta,Chennai Super Kings,7,65,45,16.25,144.44,7,2,1,10.4
+2012,Aniket Kapoor,Chennai Super Kings,5,65,50,21.67,130.0,9,2,0,0.0
+2012,Ravichandran Ashwin,Chennai Super Kings,7,58,67,11.6,86.57,2,4,7,7.01
+2012,Brendon McCullum,Chennai Super Kings,9,56,44,6.22,127.27,4,3,0,0.0
+2012,Wriddhiman Saha,Chennai Super Kings,3,44,44,22.0,100.0,6,0,0,0.0
+2012,Naveen Deshmukh,Chennai Super Kings,7,33,29,11.0,113.79,1,2,4,9.93
+2012,Naveen Banerjee,Chennai Super Kings,3,32,27,32.0,118.52,4,0,0,8.5
+2012,Dwayne Bravo,Chennai Super Kings,4,21,31,7.0,67.74,1,0,4,8.62
+2012,Ojas Banerjee,Chennai Super Kings,11,20,27,6.67,74.07,2,1,8,7.5
+2012,Jatin Nair,Chennai Super Kings,8,19,13,19.0,146.15,1,2,12,7.65
+2012,Tiaan Steyl,Chennai Super Kings,1,13,19,13.0,68.42,1,0,0,5.0
+2012,Rohan Rawat,Deccan Chargers,14,485,332,48.5,146.08,37,29,0,0.0
+2012,Shikhar Dhawan,Deccan Chargers,13,409,304,51.12,134.54,43,13,0,0.0
+2012,Aaron Finch,Deccan Chargers,14,306,238,27.82,128.57,24,14,0,0.0
+2012,Kumar Sangakkara,Deccan Chargers,11,159,123,15.9,129.27,14,7,0,0.0
+2012,Kabir Yadav,Deccan Chargers,10,112,106,16.0,105.66,7,4,3,7.96
+2012,Kabir Naik,Deccan Chargers,12,95,102,10.56,93.14,7,3,9,7.52
+2012,Aditya Zaveri,Deccan Chargers,9,86,76,17.2,113.16,9,2,0,0.0
+2012,Siddharth Zaveri,Deccan Chargers,7,68,50,22.67,136.0,7,2,7,8.5
+2012,Umesh Yadav,Deccan Chargers,9,43,39,43.0,110.26,3,2,15,5.93
+2012,Harshal Patel,Deccan Chargers,12,35,45,7.0,77.78,0,3,17,7.13
+2012,Dale Steyn,Deccan Chargers,14,28,28,9.33,100.0,4,1,22,6.82
+2012,Parthiv Patel,Deccan Chargers,4,19,31,6.33,61.29,1,0,0,0.0
+2012,Imran Tahir,Deccan Chargers,12,11,22,3.67,50.0,0,0,4,7.56
+2012,Gaurav Patel,Deccan Chargers,11,10,19,10.0,52.63,1,0,9,7.63
+2012,Hemant Iyengar,Deccan Chargers,2,0,0,0.0,0.0,0,0,1,7.45
+2012,Virender Sehwag,Delhi Capitals,11,278,233,25.27,119.31,27,9,0,0.0
+2012,David Warner,Delhi Capitals,12,272,196,24.73,138.78,25,13,0,0.0
+2012,Andre Russell,Delhi Capitals,12,209,137,19.0,152.55,18,11,14,8.31
+2012,Mahela Jayawardene,Delhi Capitals,12,122,108,11.09,112.96,12,5,0,0.0
+2012,Tejas Banerjee,Delhi Capitals,8,121,94,24.2,128.72,11,4,0,0.0
+2012,Siddharth Joshi,Delhi Capitals,1,90,51,90.0,176.47,9,5,0,4.0
+2012,Chirag Pillai,Delhi Capitals,8,85,85,14.17,100.0,7,3,0,0.0
+2012,Gaurav Gupta,Delhi Capitals,11,79,85,11.29,92.94,8,3,12,7.13
+2012,Kunal Tiwari,Delhi Capitals,4,71,55,23.67,129.09,4,6,0,0.0
+2012,Aarav Sinha,Delhi Capitals,2,59,52,59.0,113.46,3,3,1,4.25
+2012,Ojas Sinha,Delhi Capitals,10,45,51,11.25,88.24,4,2,12,7.16
+2012,Nikhil Deshmukh,Delhi Capitals,4,36,48,18.0,75.0,4,0,2,7.75
+2012,Glenn Maxwell,Delhi Capitals,6,27,31,5.4,87.1,4,0,3,7.93
+2012,Arjun Pillai,Delhi Capitals,11,26,50,8.67,52.0,1,0,12,7.22
+2012,Gaurav Naik,Delhi Capitals,4,18,21,18.0,85.71,3,0,4,7.75
+2012,Manav Nair,Delhi Capitals,6,15,13,7.5,115.38,1,1,3,8.0
+2012,Ojas Verma,Delhi Capitals,10,13,25,2.17,52.0,0,1,10,7.18
+2012,Gautam Gambhir,Kolkata Knight Riders,12,264,220,22.0,120.0,19,14,0,0.0
+2012,Kevin Pietersen,Kolkata Knight Riders,13,261,203,23.73,128.57,28,9,0,0.0
+2012,Yusuf Pathan,Kolkata Knight Riders,9,256,211,32.0,121.33,24,11,13,7.54
+2012,Manav Kulkarni,Kolkata Knight Riders,11,197,171,28.14,115.2,18,6,0,0.0
+2012,Yash Rawat,Kolkata Knight Riders,9,167,132,41.75,126.52,12,9,0,0.0
+2012,Dane du Toit,Kolkata Knight Riders,10,144,122,28.8,118.03,15,3,0,0.0
+2012,Jacques Kallis,Kolkata Knight Riders,8,133,98,22.17,135.71,10,7,3,5.86
+2012,Sunil Narine,Kolkata Knight Riders,7,122,99,17.43,123.23,12,5,6,6.69
+2012,Arjun Saxena,Kolkata Knight Riders,9,108,76,36.0,142.11,11,4,9,10.52
+2012,Rohan Sinha,Kolkata Knight Riders,6,83,64,83.0,129.69,6,3,0,0.0
+2012,Shakib Al Hasan,Kolkata Knight Riders,6,72,59,18.0,122.03,8,2,9,7.45
+2012,Rohan Verma,Kolkata Knight Riders,11,27,21,27.0,128.57,1,2,15,7.35
+2012,Brett Lee,Kolkata Knight Riders,5,19,13,19.0,146.15,2,1,3,6.57
+2012,Ishant Sharma,Kolkata Knight Riders,12,13,17,4.33,76.47,1,0,14,7.17
+2012,Aditya Rao,Kolkata Knight Riders,12,2,3,2.0,66.67,0,0,7,6.74
+2012,Tim Southee,Kolkata Knight Riders,3,1,2,1.0,50.0,0,0,4,7.67
+2012,Ambati Rayudu,Mumbai Indians,5,249,167,62.25,149.1,17,16,0,0.0
+2012,Rohit Sharma,Mumbai Indians,12,188,160,15.67,117.5,12,9,0,0.0
+2012,Kieron Pollard,Mumbai Indians,10,160,137,17.78,116.79,15,9,4,9.4
+2012,Sachin Tendulkar,Mumbai Indians,8,155,145,25.83,106.9,14,5,0,0.0
+2012,Karan Iyengar,Mumbai Indians,7,137,113,27.4,121.24,11,6,0,0.0
+2012,Jordan Pembroke,Mumbai Indians,8,120,86,15.0,139.53,14,4,0,0.0
+2012,Suryakumar Yadav,Mumbai Indians,9,110,115,12.22,95.65,11,3,0,0.0
+2012,Tejas Pillai,Mumbai Indians,6,110,89,27.5,123.6,10,3,7,7.64
+2012,Rohan Joshi,Mumbai Indians,8,86,83,17.2,103.61,4,5,7,7.69
+2012,Dinesh Karthik,Mumbai Indians,3,70,54,35.0,129.63,10,2,0,0.0
+2012,Tom Whitlock,Mumbai Indians,3,42,32,21.0,131.25,4,1,0,0.0
+2012,Zaheer Khan,Mumbai Indians,11,33,28,8.25,117.86,3,2,11,7.56
+2012,Karan Deshmukh,Mumbai Indians,5,28,30,28.0,93.33,1,1,6,8.41
+2012,Harbhajan Singh,Mumbai Indians,8,23,34,7.67,67.65,3,0,11,6.79
+2012,Kabir Bhatt,Mumbai Indians,2,15,15,15.0,100.0,2,0,0,0.0
+2012,Siddharth Mehta,Mumbai Indians,10,13,18,6.5,72.22,0,1,9,7.69
+2012,Lasith Malinga,Mumbai Indians,12,4,13,2.0,30.77,0,0,24,5.43
+2012,Ishan Zaveri,Mumbai Indians,5,0,0,0.0,0.0,0,0,9,5.77
+2012,Steve Smith,Pune Warriors India,13,419,304,34.92,137.83,31,23,0,0.0
+2012,Robin Uthappa,Pune Warriors India,12,363,275,33.0,132.0,29,18,0,0.0
+2012,Yuvraj Singh,Pune Warriors India,11,289,191,28.9,151.31,25,17,2,9.8
+2012,Sourav Ganguly,Pune Warriors India,13,253,214,28.11,118.22,24,8,0,0.0
+2012,Harsh Nair,Pune Warriors India,13,228,179,25.33,127.37,22,8,0,0.0
+2012,Aditya Banerjee,Pune Warriors India,7,122,107,30.5,114.02,12,4,7,8.0
+2012,Nikhil Hooda,Pune Warriors India,12,73,49,18.25,148.98,5,4,8,9.13
+2012,Mihir Iyengar,Pune Warriors India,7,72,77,18.0,93.51,7,2,5,9.71
+2012,Bhuvneshwar Kumar,Pune Warriors India,14,58,39,11.6,148.72,5,3,24,6.62
+2012,Aniket Verma,Pune Warriors India,6,49,55,12.25,89.09,5,0,0,0.0
+2012,Josh Waddell,Pune Warriors India,3,44,44,14.67,100.0,7,0,0,0.0
+2012,Kunal Chauhan,Pune Warriors India,6,41,36,13.67,113.89,2,3,0,0.0
+2012,Ojas Kapoor,Pune Warriors India,12,28,26,14.0,107.69,1,2,8,7.17
+2012,Mihir Chauhan,Pune Warriors India,11,11,14,5.5,78.57,1,0,8,7.78
+2012,Karan Zaveri,Pune Warriors India,9,3,5,3.0,60.0,0,0,10,8.74
+2012,Nikhil Menon,Pune Warriors India,5,1,3,1.0,33.33,0,0,4,6.57
+2012,Murali Vijay,Punjab Kings,11,373,311,53.29,119.94,35,12,0,0.0
+2012,Mitchell Marsh,Punjab Kings,8,290,183,58.0,158.47,27,15,5,7.39
+2012,Adam Gilchrist,Punjab Kings,12,270,197,27.0,137.06,19,18,0,0.0
+2012,Manish Pandey,Punjab Kings,11,229,165,28.62,138.79,20,12,0,0.0
+2012,Mayank Agarwal,Punjab Kings,8,216,188,36.0,114.89,20,9,0,0.0
+2012,David Miller,Punjab Kings,11,147,126,18.38,116.67,11,7,0,0.0
+2012,Wian van Wyk,Punjab Kings,9,136,107,27.2,127.1,16,4,0,0.0
+2012,Irfan Pathan,Punjab Kings,11,78,62,13.0,125.81,5,5,21,7.36
+2012,Piyush Chawla,Punjab Kings,10,46,50,46.0,92.0,3,1,17,6.94
+2012,Rashaad Payne,Punjab Kings,6,45,32,7.5,140.62,5,2,6,7.6
+2012,Parth Iyengar,Punjab Kings,12,40,26,40.0,153.85,2,2,8,7.76
+2012,Naman Ojha,Punjab Kings,6,32,44,8.0,72.73,2,0,0,0.0
+2012,Manav Tiwari,Punjab Kings,12,11,12,11.0,91.67,1,0,10,7.36
+2012,Amit Mishra,Punjab Kings,12,6,11,1.5,54.55,1,0,11,8.1
+2012,Lachlan Cartwright,Punjab Kings,2,0,0,0.0,0.0,0,0,2,11.14
+2012,Jaco Pienaar,Punjab Kings,2,0,0,0.0,0.0,0,0,0,6.4
+2012,Shane Watson,Rajasthan Royals,12,232,208,19.33,111.54,24,5,5,7.34
+2012,Ajinkya Rahane,Rajasthan Royals,11,184,166,20.44,110.84,21,3,0,0.0
+2012,Pranav Kulkarni,Rajasthan Royals,11,161,159,16.1,101.26,16,5,0,0.0
+2012,Hamish Sinclair,Rajasthan Royals,12,160,169,14.55,94.67,13,5,0,0.0
+2012,Rahul Dravid,Rajasthan Royals,10,158,104,19.75,151.92,14,9,0,0.0
+2012,Hemant Pillai,Rajasthan Royals,10,154,127,22.0,121.26,15,5,0,0.0
+2012,Kabir Rawat,Rajasthan Royals,9,77,70,19.25,110.0,6,3,11,7.88
+2012,Dev Banerjee,Rajasthan Royals,10,77,50,38.5,154.0,4,5,8,8.67
+2012,Tejas Kapoor,Rajasthan Royals,11,61,55,7.62,110.91,7,1,10,6.22
+2012,Aarav Saxena,Rajasthan Royals,9,36,35,12.0,102.86,3,1,9,7.17
+2012,Kabir Kapoor,Rajasthan Royals,8,32,38,5.33,84.21,4,0,11,6.0
+2012,Chirag Banerjee,Rajasthan Royals,5,17,36,8.5,47.22,0,0,1,8.88
+2012,Manav Rawat,Rajasthan Royals,9,12,20,4.0,60.0,0,1,7,9.26
+2012,Harry Ashworth,Rajasthan Royals,4,5,4,5.0,125.0,1,0,3,6.13
+2012,Ritvik Mehta,Rajasthan Royals,1,0,1,0.0,0.0,0,0,0,0.0
+2012,Chris Gayle,Royal Challengers Bengaluru,10,316,237,39.5,133.33,29,13,0,0.0
+2012,AB de Villiers,Royal Challengers Bengaluru,11,280,199,28.0,140.7,24,12,0,0.0
+2012,Virat Kohli,Royal Challengers Bengaluru,10,261,181,29.0,144.2,20,15,0,0.0
+2012,Yash Chauhan,Royal Challengers Bengaluru,11,164,133,18.22,123.31,17,6,0,0.0
+2012,Ishan Kulkarni,Royal Challengers Bengaluru,10,81,75,16.2,108.0,5,4,12,9.04
+2012,Arjun Gupta,Royal Challengers Bengaluru,10,79,71,9.88,111.27,11,0,8,8.6
+2012,Tom Langley,Royal Challengers Bengaluru,6,65,71,10.83,91.55,4,3,1,10.15
+2012,Jatin Shetty,Royal Challengers Bengaluru,10,57,46,19.0,123.91,7,2,17,6.94
+2012,Muttiah Muralitharan,Royal Challengers Bengaluru,10,56,59,9.33,94.92,6,2,12,7.23
+2012,Jatin Zaveri,Royal Challengers Bengaluru,9,55,52,6.88,105.77,7,1,0,0.0
+2012,Lakshya Patel,Royal Challengers Bengaluru,5,32,26,10.67,123.08,2,2,3,8.5
+2012,Wafi Mangal,Royal Challengers Bengaluru,5,32,23,16.0,139.13,3,2,1,8.73
+2012,Pranav Menon,Royal Challengers Bengaluru,3,27,35,13.5,77.14,1,1,2,10.67
+2012,Sarthak Yadav,Royal Challengers Bengaluru,11,26,20,6.5,130.0,1,1,12,8.87
+2013,Michael Hussey,Chennai Super Kings,14,351,284,39.0,123.59,25,16,0,0.0
+2013,Faf du Plessis,Chennai Super Kings,11,323,265,35.89,121.89,26,13,0,0.0
+2013,Suresh Raina,Chennai Super Kings,13,246,204,20.5,120.59,22,9,0,0.0
+2013,Brendon McCullum,Chennai Super Kings,11,227,149,20.64,152.35,13,16,0,0.0
+2013,Dwayne Bravo,Chennai Super Kings,9,139,110,23.17,126.36,9,7,10,8.97
+2013,MS Dhoni,Chennai Super Kings,10,117,100,14.62,117.0,6,5,0,0.0
+2013,Sandeep Sharma,Chennai Super Kings,13,114,99,38.0,115.15,11,3,19,8.3
+2013,Wriddhiman Saha,Chennai Super Kings,5,85,73,28.33,116.44,5,4,0,0.0
+2013,Aniket Kapoor,Chennai Super Kings,6,70,66,23.33,106.06,6,2,0,0.0
+2013,Aarav Mehta,Chennai Super Kings,9,46,36,15.33,127.78,5,2,4,9.13
+2013,Jatin Nair,Chennai Super Kings,13,44,30,44.0,146.67,6,1,10,6.28
+2013,Ravichandran Ashwin,Chennai Super Kings,6,41,46,20.5,89.13,4,1,9,8.0
+2013,Ravindra Jadeja,Chennai Super Kings,9,38,40,6.33,95.0,4,1,12,7.05
+2013,Naveen Banerjee,Chennai Super Kings,6,35,45,11.67,77.78,2,1,3,9.94
+2013,Chris Morris,Chennai Super Kings,5,28,25,9.33,112.0,3,1,6,7.62
+2013,Imran Tahir,Chennai Super Kings,6,28,26,14.0,107.69,4,1,10,6.67
+2013,Ojas Banerjee,Chennai Super Kings,8,1,6,0.5,16.67,0,0,11,7.57
+2013,David Warner,Delhi Capitals,10,286,200,28.6,143.0,26,13,0,0.0
+2013,Andre Russell,Delhi Capitals,10,248,196,35.43,126.53,15,13,18,7.26
+2013,Kabir Bhatt,Delhi Capitals,5,205,181,41.0,113.26,16,9,0,0.0
+2013,Mahela Jayawardene,Delhi Capitals,10,182,155,20.22,117.42,16,8,0,0.0
+2013,Virender Sehwag,Delhi Capitals,10,175,120,25.0,145.83,15,10,0,0.0
+2013,Siddharth Joshi,Delhi Capitals,4,66,35,66.0,188.57,7,4,1,6.6
+2013,Parthiv Patel,Delhi Capitals,8,58,63,14.5,92.06,5,1,0,0.0
+2013,Aditya Zaveri,Delhi Capitals,8,58,72,9.67,80.56,6,1,0,0.0
+2013,Aarav Sinha,Delhi Capitals,6,55,56,13.75,98.21,4,2,5,8.67
+2013,Nikhil Deshmukh,Delhi Capitals,5,48,38,16.0,126.32,3,3,3,7.0
+2013,Kabir Rawat,Delhi Capitals,8,18,15,9.0,120.0,2,1,9,7.34
+2013,Ojas Verma,Delhi Capitals,8,16,33,4.0,48.48,1,1,11,6.71
+2013,Manav Nair,Delhi Capitals,8,13,11,6.5,118.18,1,1,10,9.14
+2013,Gaurav Naik,Delhi Capitals,3,13,9,13.0,144.44,1,1,2,8.29
+2013,Ojas Sinha,Delhi Capitals,10,12,17,6.0,70.59,2,0,9,7.25
+2013,Arjun Pillai,Delhi Capitals,8,8,9,4.0,88.89,0,1,14,6.74
+2013,Kevin Pietersen,Kolkata Knight Riders,11,250,203,25.0,123.15,21,13,0,0.0
+2013,Manav Kulkarni,Kolkata Knight Riders,12,200,177,22.22,112.99,13,10,0,0.0
+2013,Gautam Gambhir,Kolkata Knight Riders,10,172,149,17.2,115.44,21,4,0,0.0
+2013,Dane du Toit,Kolkata Knight Riders,8,147,151,29.4,97.35,13,4,0,0.0
+2013,Jacques Kallis,Kolkata Knight Riders,6,135,104,27.0,129.81,13,5,5,7.53
+2013,Sunil Narine,Kolkata Knight Riders,11,135,118,15.0,114.41,9,6,9,7.53
+2013,Mohammed Shami,Kolkata Knight Riders,10,109,101,18.17,107.92,9,3,14,7.22
+2013,Yash Rawat,Kolkata Knight Riders,9,94,67,10.44,140.3,11,4,0,0.0
+2013,Rohan Sinha,Kolkata Knight Riders,3,86,71,28.67,121.13,4,5,0,0.0
+2013,Yusuf Pathan,Kolkata Knight Riders,7,54,48,7.71,112.5,5,2,9,8.0
+2013,Tim Southee,Kolkata Knight Riders,4,43,34,14.33,126.47,3,2,3,6.54
+2013,Ishant Sharma,Kolkata Knight Riders,12,41,32,20.5,128.12,4,1,17,6.9
+2013,Shakib Al Hasan,Kolkata Knight Riders,5,34,47,8.5,72.34,2,0,8,7.33
+2013,Arjun Saxena,Kolkata Knight Riders,11,18,22,2.57,81.82,1,1,8,8.11
+2013,Aditya Rao,Kolkata Knight Riders,11,14,10,4.67,140.0,1,1,4,7.15
+2013,Cole Cranston,Kolkata Knight Riders,2,2,3,2.0,66.67,0,0,2,5.75
+2013,Rohit Sharma,Mumbai Indians,14,329,216,27.42,152.31,29,15,0,0.0
+2013,Karan Iyengar,Mumbai Indians,8,284,172,71.0,165.12,30,14,0,0.0
+2013,Sachin Tendulkar,Mumbai Indians,8,260,203,43.33,128.08,29,8,0,0.0
+2013,Tejas Pillai,Mumbai Indians,11,208,154,29.71,135.06,22,4,9,8.12
+2013,Glenn Maxwell,Mumbai Indians,8,179,124,29.83,144.35,17,8,1,9.09
+2013,Suryakumar Yadav,Mumbai Indians,10,152,116,16.89,131.03,15,6,0,0.0
+2013,Kieron Pollard,Mumbai Indians,7,151,122,21.57,123.77,16,2,5,11.64
+2013,Jordan Pembroke,Mumbai Indians,8,146,124,29.2,117.74,11,6,0,0.0
+2013,Harbhajan Singh,Mumbai Indians,13,103,114,25.75,90.35,8,3,13,6.99
+2013,Ambati Rayudu,Mumbai Indians,6,73,57,14.6,128.07,5,4,0,0.0
+2013,Tom Whitlock,Mumbai Indians,5,61,50,15.25,122.0,2,4,0,0.0
+2013,Lasith Malinga,Mumbai Indians,9,57,49,19.0,116.33,4,2,11,7.44
+2013,Jasprit Bumrah,Mumbai Indians,12,56,47,28.0,119.15,3,4,17,6.55
+2013,Dinesh Karthik,Mumbai Indians,7,38,37,5.43,102.7,5,0,0,0.0
+2013,Yuzvendra Chahal,Mumbai Indians,12,22,13,5.5,169.23,3,1,10,7.02
+2013,Zaheer Khan,Mumbai Indians,7,21,14,21.0,150.0,1,1,16,6.33
+2013,Karan Deshmukh,Mumbai Indians,5,10,8,10.0,125.0,2,0,4,10.13
+2013,Siddharth Mehta,Mumbai Indians,4,0,0,0.0,0.0,0,0,1,6.38
+2013,Steve Smith,Pune Warriors India,11,420,274,52.5,153.28,46,16,0,0.0
+2013,Harsh Nair,Pune Warriors India,12,262,223,32.75,117.49,28,9,0,0.0
+2013,Kunal Chauhan,Pune Warriors India,12,197,155,28.14,127.1,20,9,0,0.0
+2013,Robin Uthappa,Pune Warriors India,10,183,148,22.88,123.65,18,7,0,0.0
+2013,Yuvraj Singh,Pune Warriors India,9,162,126,23.14,128.57,13,8,2,9.73
+2013,Kabir Naik,Pune Warriors India,7,159,147,26.5,108.16,15,6,9,8.32
+2013,Karan Reddy,Pune Warriors India,7,82,74,13.67,110.81,5,4,0,0.0
+2013,Bhuvneshwar Kumar,Pune Warriors India,12,57,51,9.5,111.76,4,3,13,7.65
+2013,Josh Waddell,Pune Warriors India,2,57,50,28.5,114.0,7,1,0,0.0
+2013,Nikhil Hooda,Pune Warriors India,5,38,37,19.0,102.7,4,1,6,8.47
+2013,Vihaan Kulkarni,Pune Warriors India,11,28,35,5.6,80.0,2,0,7,7.97
+2013,Mihir Iyengar,Pune Warriors India,6,22,22,7.33,100.0,3,0,0,7.19
+2013,Naveen Bose,Pune Warriors India,9,16,13,16.0,123.08,1,1,7,8.57
+2013,Karan Zaveri,Pune Warriors India,9,8,8,4.0,100.0,1,0,3,7.91
+2013,Ojas Kapoor,Pune Warriors India,10,1,10,0.25,10.0,0,0,11,8.21
+2013,Adam Gilchrist,Punjab Kings,7,275,206,45.83,133.5,26,10,0,0.0
+2013,David Miller,Punjab Kings,11,273,238,30.33,114.71,21,9,0,0.0
+2013,Murali Vijay,Punjab Kings,10,203,184,22.56,110.33,13,7,0,0.0
+2013,Manish Pandey,Punjab Kings,8,203,184,25.38,110.33,14,10,0,0.0
+2013,Naman Ojha,Punjab Kings,7,176,116,29.33,151.72,14,11,0,0.0
+2013,Mitchell Marsh,Punjab Kings,10,168,135,16.8,124.44,13,8,11,8.1
+2013,Axar Patel,Punjab Kings,12,134,112,13.4,119.64,9,7,10,7.14
+2013,Wian van Wyk,Punjab Kings,12,91,72,11.38,126.39,10,2,0,0.0
+2013,Mohit Sharma,Punjab Kings,10,59,41,29.5,143.9,5,3,9,7.94
+2013,Parth Iyengar,Punjab Kings,12,51,39,17.0,130.77,5,2,13,7.41
+2013,Mayank Agarwal,Punjab Kings,7,51,40,12.75,127.5,4,2,0,0.0
+2013,Irfan Pathan,Punjab Kings,4,49,40,49.0,122.5,4,3,5,6.73
+2013,Amit Mishra,Punjab Kings,11,42,40,6.0,105.0,2,1,6,7.88
+2013,Mitchell Johnson,Punjab Kings,5,17,18,8.5,94.44,1,1,10,6.31
+2013,Piyush Chawla,Punjab Kings,12,13,25,2.17,52.0,0,0,13,6.65
+2013,Lachlan Cartwright,Punjab Kings,5,0,2,0.0,0.0,0,0,9,6.26
+2013,Ajinkya Rahane,Rajasthan Royals,10,234,169,29.25,138.46,26,7,0,0.0
+2013,Shane Watson,Rajasthan Royals,11,184,164,16.73,112.2,15,8,7,7.28
+2013,Hamish Sinclair,Rajasthan Royals,10,184,155,18.4,118.71,16,7,0,0.0
+2013,Sanju Samson,Rajasthan Royals,7,126,81,18.0,155.56,16,3,0,0.0
+2013,Pranav Kulkarni,Rajasthan Royals,10,116,99,11.6,117.17,9,6,0,0.0
+2013,Kabir Kapoor,Rajasthan Royals,7,98,75,16.33,130.67,4,6,4,9.23
+2013,Tejas Kapoor,Rajasthan Royals,9,87,96,10.88,90.62,10,2,11,7.65
+2013,Hemant Pillai,Rajasthan Royals,8,87,85,12.43,102.35,6,4,0,0.0
+2013,Manav Rawat,Rajasthan Royals,9,61,64,15.25,95.31,6,2,12,6.82
+2013,Dev Nair,Rajasthan Royals,8,49,45,16.33,108.89,4,1,5,7.73
+2013,Rahul Dravid,Rajasthan Royals,8,45,60,5.62,75.0,4,0,0,0.0
+2013,Aarav Saxena,Rajasthan Royals,7,24,31,6.0,77.42,2,0,9,7.15
+2013,Vihaan Joshi,Rajasthan Royals,9,24,26,4.8,92.31,3,1,6,8.76
+2013,Chirag Banerjee,Rajasthan Royals,4,11,18,3.67,61.11,1,0,1,10.43
+2013,Harry Ashworth,Rajasthan Royals,4,10,6,5.0,166.67,0,1,1,7.91
+2013,AB de Villiers,Royal Challengers Bengaluru,9,509,328,84.83,155.18,39,32,0,0.0
+2013,Virat Kohli,Royal Challengers Bengaluru,13,456,321,50.67,142.06,47,16,0,0.0
+2013,Chris Gayle,Royal Challengers Bengaluru,14,354,257,29.5,137.74,24,19,0,0.0
+2013,Jatin Zaveri,Royal Challengers Bengaluru,9,169,109,33.8,155.05,12,11,0,0.0
+2013,Kabir Yadav,Royal Challengers Bengaluru,11,148,121,24.67,122.31,15,6,6,9.28
+2013,KL Rahul,Royal Challengers Bengaluru,8,143,104,17.88,137.5,18,5,0,0.0
+2013,Rashaad Payne,Royal Challengers Bengaluru,8,120,101,24.0,118.81,10,5,7,8.21
+2013,Pranav Menon,Royal Challengers Bengaluru,8,101,72,16.83,140.28,12,3,6,6.72
+2013,Yash Chauhan,Royal Challengers Bengaluru,12,86,82,12.29,104.88,5,4,0,0.0
+2013,Nikhil Menon,Royal Challengers Bengaluru,9,37,34,18.5,108.82,5,0,10,9.14
+2013,Rashaad Bascombe,Royal Challengers Bengaluru,7,28,26,9.33,107.69,3,1,7,7.52
+2013,Lakshya Patel,Royal Challengers Bengaluru,10,28,20,9.33,140.0,3,1,14,7.98
+2013,Jatin Shetty,Royal Challengers Bengaluru,13,25,16,12.5,156.25,3,1,15,7.18
+2013,Muttiah Muralitharan,Royal Challengers Bengaluru,13,12,17,4.0,70.59,0,1,7,8.1
+2013,Chirag Mehta,Royal Challengers Bengaluru,2,6,12,3.0,50.0,0,0,0,0.0
+2013,Hemant Iyengar,Royal Challengers Bengaluru,8,4,7,4.0,57.14,0,0,6,11.68
+2013,Shikhar Dhawan,Sunrisers Hyderabad,11,347,234,38.56,148.29,32,15,0,0.0
+2013,Aaron Finch,Sunrisers Hyderabad,10,340,252,48.57,134.92,23,21,0,0.0
+2013,Ritvik Naik,Sunrisers Hyderabad,9,237,201,26.33,117.91,23,6,0,0.0
+2013,Rohan Rawat,Sunrisers Hyderabad,11,187,165,20.78,113.33,17,6,0,0.0
+2013,Akeem Payne,Sunrisers Hyderabad,7,172,124,34.4,138.71,11,8,2,7.82
+2013,Quinton de Kock,Sunrisers Hyderabad,10,138,108,13.8,127.78,15,2,0,0.0
+2013,Harshal Patel,Sunrisers Hyderabad,9,50,46,25.0,108.7,7,0,8,7.68
+2013,Chirag Rawat,Sunrisers Hyderabad,8,40,36,10.0,111.11,3,2,11,8.32
+2013,Tom Langley,Sunrisers Hyderabad,5,37,34,9.25,108.82,4,1,2,9.57
+2013,Umesh Yadav,Sunrisers Hyderabad,8,20,13,6.67,153.85,1,2,12,7.76
+2013,Rohan Verma,Sunrisers Hyderabad,5,17,24,17.0,70.83,2,0,4,9.41
+2013,Kumar Sangakkara,Sunrisers Hyderabad,1,8,9,8.0,88.89,0,1,0,0.0
+2013,Dale Steyn,Sunrisers Hyderabad,9,6,9,2.0,66.67,1,0,12,6.99
+2013,Ishan Kulkarni,Sunrisers Hyderabad,8,6,5,6.0,120.0,1,0,5,9.23
+2013,Sarthak Yadav,Sunrisers Hyderabad,10,5,14,5.0,35.71,0,0,13,6.87
+2014,MS Dhoni,Chennai Super Kings,16,452,316,34.77,143.04,40,22,0,0.0
+2014,Suresh Raina,Chennai Super Kings,13,305,251,27.73,121.51,27,10,0,0.0
+2014,Faf du Plessis,Chennai Super Kings,16,292,232,19.47,125.86,21,18,0,0.0
+2014,Karan Reddy,Chennai Super Kings,14,224,191,20.36,117.28,20,10,0,0.0
+2014,Dane du Toit,Chennai Super Kings,14,210,159,26.25,132.08,18,9,0,0.0
+2014,Ravindra Jadeja,Chennai Super Kings,8,206,143,29.43,144.06,24,8,12,6.0
+2014,Dwayne Bravo,Chennai Super Kings,10,125,85,17.86,147.06,15,4,10,7.74
+2014,Manav Dhillon,Chennai Super Kings,4,84,63,84.0,133.33,7,3,0,0.0
+2014,Amit Mishra,Chennai Super Kings,14,65,63,13.0,103.17,4,2,16,7.99
+2014,Ravichandran Ashwin,Chennai Super Kings,11,56,46,8.0,121.74,6,2,12,8.1
+2014,Chris Morris,Chennai Super Kings,4,43,27,10.75,159.26,2,4,2,7.8
+2014,Sandeep Sharma,Chennai Super Kings,14,38,41,7.6,92.68,2,2,12,7.82
+2014,Ojas Banerjee,Chennai Super Kings,10,25,25,8.33,100.0,3,0,15,7.22
+2014,Imran Tahir,Chennai Super Kings,15,21,11,7.0,190.91,3,1,17,7.05
+2014,Karan Zaveri,Chennai Super Kings,7,19,19,19.0,100.0,2,0,5,8.27
+2014,Aarav Mehta,Chennai Super Kings,6,10,14,3.33,71.43,0,1,6,9.2
+2014,Shane Pascal,Delhi Capitals,13,441,345,44.1,127.83,40,20,0,0.0
+2014,Quinton de Kock,Delhi Capitals,12,360,268,32.73,134.33,28,15,0,0.0
+2014,Mahela Jayawardene,Delhi Capitals,14,340,285,28.33,119.3,34,11,0,0.0
+2014,Kunal Chauhan,Delhi Capitals,13,197,158,19.7,124.68,12,11,0,0.0
+2014,Aditya Zaveri,Delhi Capitals,10,144,113,28.8,127.43,13,6,0,0.0
+2014,Siddharth Joshi,Delhi Capitals,7,140,90,35.0,155.56,17,5,4,9.58
+2014,Mohammed Shami,Delhi Capitals,13,115,74,28.75,155.41,10,7,10,7.96
+2014,Jason Holder,Delhi Capitals,11,109,95,13.62,114.74,10,4,12,7.96
+2014,Kabir Bhatt,Delhi Capitals,6,90,84,15.0,107.14,6,4,0,0.0
+2014,Aarav Sinha,Delhi Capitals,7,45,33,11.25,136.36,4,2,2,9.15
+2014,Zaheer Khan,Delhi Capitals,12,39,38,13.0,102.63,3,1,12,7.35
+2014,Ojas Sinha,Delhi Capitals,9,15,11,15.0,136.36,2,0,10,7.9
+2014,Kabir Rawat,Delhi Capitals,13,11,14,3.67,78.57,1,0,19,7.0
+2014,Ojas Verma,Delhi Capitals,5,11,5,11.0,220.0,2,0,3,7.94
+2014,Arjun Pillai,Delhi Capitals,8,9,8,9.0,112.5,1,0,9,7.57
+2014,Gaurav Naik,Delhi Capitals,1,0,0,0.0,0.0,0,0,1,11.0
+2014,Brendon McCullum,Kolkata Knight Riders,15,384,284,34.91,135.21,31,15,0,0.0
+2014,Robin Uthappa,Kolkata Knight Riders,15,372,248,31.0,150.0,32,19,0,0.0
+2014,Suryakumar Yadav,Kolkata Knight Riders,15,311,236,22.21,131.78,31,11,0,0.0
+2014,Kevin Pietersen,Kolkata Knight Riders,16,274,226,21.08,121.24,27,9,0,0.0
+2014,Jacques Kallis,Kolkata Knight Riders,8,258,178,51.6,144.94,25,11,11,7.96
+2014,Gautam Gambhir,Kolkata Knight Riders,12,231,178,28.88,129.78,25,5,0,0.0
+2014,Yusuf Pathan,Kolkata Knight Riders,11,153,132,19.12,115.91,12,8,2,8.65
+2014,Andre Russell,Kolkata Knight Riders,9,118,78,19.67,151.28,13,5,11,8.14
+2014,Sunil Narine,Kolkata Knight Riders,8,111,92,18.5,120.65,6,7,6,7.64
+2014,Shakib Al Hasan,Kolkata Knight Riders,5,65,52,21.67,125.0,7,2,4,7.62
+2014,Kuldeep Yadav,Kolkata Knight Riders,14,43,42,8.6,102.38,2,2,22,7.77
+2014,Pat Cummins,Kolkata Knight Riders,6,32,22,32.0,145.45,3,1,13,6.47
+2014,Ishant Sharma,Kolkata Knight Riders,15,26,25,13.0,104.0,2,1,16,8.52
+2014,Piyush Chawla,Kolkata Knight Riders,15,14,14,3.5,100.0,2,0,14,6.5
+2014,Aditya Rao,Kolkata Knight Riders,11,12,18,12.0,66.67,1,0,12,7.32
+2014,Rohan Sinha,Kolkata Knight Riders,2,4,4,4.0,100.0,1,0,0,0.0
+2014,Arjun Saxena,Kolkata Knight Riders,10,3,11,1.0,27.27,0,0,9,8.16
+2014,Kieron Pollard,Mumbai Indians,11,320,223,40.0,143.5,32,12,10,10.3
+2014,Rohit Sharma,Mumbai Indians,13,294,220,22.62,133.64,27,13,0,0.0
+2014,Tom Whitlock,Mumbai Indians,11,239,186,23.9,128.49,22,11,0,0.0
+2014,Ambati Rayudu,Mumbai Indians,12,237,171,21.55,138.6,21,14,0,0.0
+2014,Tejas Pillai,Mumbai Indians,12,167,138,20.88,121.01,18,6,9,8.3
+2014,Jordan Pembroke,Mumbai Indians,10,165,135,18.33,122.22,10,6,0,0.0
+2014,Josh Waddell,Mumbai Indians,9,152,123,21.71,123.58,15,5,0,0.0
+2014,Harbhajan Singh,Mumbai Indians,14,111,99,12.33,112.12,7,6,19,6.82
+2014,Karan Deshmukh,Mumbai Indians,11,93,89,18.6,104.49,11,1,8,8.83
+2014,Siddharth Zaveri,Mumbai Indians,6,71,69,14.2,102.9,4,2,2,8.29
+2014,Jasprit Bumrah,Mumbai Indians,14,69,58,23.0,118.97,7,2,16,8.87
+2014,Siddharth Dhillon,Mumbai Indians,7,38,38,7.6,100.0,2,1,0,0.0
+2014,Tim Southee,Mumbai Indians,4,23,22,23.0,104.55,2,0,3,8.0
+2014,Jatin Nair,Mumbai Indians,10,19,16,9.5,118.75,2,1,12,7.14
+2014,Lasith Malinga,Mumbai Indians,10,3,12,0.75,25.0,0,0,8,9.03
+2014,Virender Sehwag,Punjab Kings,16,496,318,35.43,155.97,42,29,0,0.0
+2014,Murali Vijay,Punjab Kings,11,256,198,28.44,129.29,23,11,0,0.0
+2014,Axar Patel,Punjab Kings,11,237,154,33.86,153.9,21,13,13,7.83
+2014,Mitchell Marsh,Punjab Kings,11,182,124,16.55,146.77,16,10,11,7.32
+2014,David Miller,Punjab Kings,9,169,150,21.12,112.67,14,8,0,0.0
+2014,Wriddhiman Saha,Punjab Kings,10,143,104,20.43,137.5,16,4,0,0.0
+2014,Wian van Wyk,Punjab Kings,11,142,137,15.78,103.65,13,5,0,0.0
+2014,Naveen Bose,Punjab Kings,11,134,113,44.67,118.58,10,7,9,8.65
+2014,Naman Ojha,Punjab Kings,9,132,118,16.5,111.86,16,2,0,0.0
+2014,Mayank Agarwal,Punjab Kings,7,131,93,26.2,140.86,17,3,0,0.0
+2014,Mitchell Johnson,Punjab Kings,9,75,68,18.75,110.29,6,3,15,7.39
+2014,Manish Pandey,Punjab Kings,8,73,68,9.12,107.35,7,3,0,0.0
+2014,Mohit Sharma,Punjab Kings,12,52,48,8.67,108.33,4,2,16,7.98
+2014,Glenn Maxwell,Punjab Kings,4,37,35,12.33,105.71,4,1,2,8.5
+2014,Parth Iyengar,Punjab Kings,11,34,29,11.33,117.24,4,1,9,8.22
+2014,Irfan Pathan,Punjab Kings,3,25,25,12.5,100.0,4,0,5,7.42
+2014,Ojas Kapoor,Punjab Kings,12,13,16,6.5,81.25,1,0,14,8.26
+2014,Lachlan Cartwright,Punjab Kings,11,4,12,0.8,33.33,0,0,5,8.32
+2014,Pranav Kulkarni,Rajasthan Royals,14,425,294,47.22,144.56,39,19,0,0.0
+2014,Ajinkya Rahane,Rajasthan Royals,12,282,224,28.2,125.89,21,13,0,0.0
+2014,Shane Watson,Rajasthan Royals,11,217,164,19.73,132.32,18,10,9,9.0
+2014,Sanju Samson,Rajasthan Royals,13,165,138,12.69,119.57,15,8,0,0.0
+2014,Hemant Pillai,Rajasthan Royals,13,147,136,13.36,108.09,11,7,0,0.0
+2014,Tejas Kapoor,Rajasthan Royals,12,132,94,18.86,140.43,15,4,6,8.33
+2014,Steve Smith,Rajasthan Royals,9,120,80,13.33,150.0,9,7,0,0.0
+2014,Hamish Sinclair,Rajasthan Royals,6,96,80,16.0,120.0,6,6,0,0.0
+2014,Kabir Kapoor,Rajasthan Royals,8,96,82,16.0,117.07,9,3,8,8.9
+2014,Aditya Banerjee,Rajasthan Royals,6,84,62,28.0,135.48,8,3,7,6.82
+2014,Vihaan Kulkarni,Rajasthan Royals,12,69,80,11.5,86.25,9,0,12,7.83
+2014,Vihaan Joshi,Rajasthan Royals,12,34,39,6.8,87.18,4,0,13,8.48
+2014,Dev Nair,Rajasthan Royals,8,32,31,16.0,103.23,2,2,14,6.89
+2014,Harry Ashworth,Rajasthan Royals,8,20,18,6.67,111.11,3,0,4,7.87
+2014,Manav Rawat,Rajasthan Royals,10,20,23,20.0,86.96,2,0,14,7.66
+2014,AB de Villiers,Royal Challengers Bengaluru,11,356,218,35.6,163.3,30,19,0,0.0
+2014,Virat Kohli,Royal Challengers Bengaluru,14,343,273,24.5,125.64,24,19,0,0.0
+2014,Yuvraj Singh,Royal Challengers Bengaluru,10,222,158,22.2,140.51,17,12,5,10.67
+2014,Chris Gayle,Royal Challengers Bengaluru,14,202,147,15.54,137.41,21,6,0,0.0
+2014,Dinesh Karthik,Royal Challengers Bengaluru,6,157,112,26.17,140.18,18,5,0,0.0
+2014,Rashaad Payne,Royal Challengers Bengaluru,13,133,117,11.08,113.68,7,7,7,9.74
+2014,Harsh Nair,Royal Challengers Bengaluru,13,130,124,11.82,104.84,12,3,0,0.0
+2014,Mitchell Starc,Royal Challengers Bengaluru,14,124,87,12.4,142.53,16,4,14,7.7
+2014,Pranav Menon,Royal Challengers Bengaluru,6,97,86,24.25,112.79,12,2,3,10.23
+2014,Yuzvendra Chahal,Royal Challengers Bengaluru,13,93,74,15.5,125.68,6,5,16,8.84
+2014,Jatin Zaveri,Royal Challengers Bengaluru,9,75,74,9.38,101.35,5,2,0,0.0
+2014,Jatin Shetty,Royal Challengers Bengaluru,13,27,35,6.75,77.14,0,1,7,8.52
+2014,Lakshya Patel,Royal Challengers Bengaluru,7,21,24,10.5,87.5,2,1,8,9.8
+2014,Manav Nair,Royal Challengers Bengaluru,7,3,7,1.5,42.86,0,0,5,9.24
+2014,Hemant Iyengar,Royal Challengers Bengaluru,4,3,2,3.0,150.0,0,0,2,10.6
+2014,David Warner,Sunrisers Hyderabad,13,576,364,48.0,158.24,38,37,0,0.0
+2014,Ritvik Naik,Sunrisers Hyderabad,14,403,282,40.3,142.91,37,17,0,0.0
+2014,Shikhar Dhawan,Sunrisers Hyderabad,15,349,266,24.93,131.2,28,17,0,0.0
+2014,KL Rahul,Sunrisers Hyderabad,15,241,179,17.21,134.64,24,11,0,0.0
+2014,Aaron Finch,Sunrisers Hyderabad,11,213,192,23.67,110.94,24,6,0,0.0
+2014,Chirag Rawat,Sunrisers Hyderabad,11,151,98,21.57,154.08,14,8,8,9.11
+2014,Vijay Shankar,Sunrisers Hyderabad,13,121,115,12.1,105.22,5,7,5,8.96
+2014,Parthiv Patel,Sunrisers Hyderabad,2,43,29,21.5,148.28,4,2,0,0.0
+2014,Akeem Payne,Sunrisers Hyderabad,6,36,37,7.2,97.3,6,0,4,9.6
+2014,Dale Steyn,Sunrisers Hyderabad,10,32,35,6.4,91.43,1,1,21,8.25
+2014,Trent Boult,Sunrisers Hyderabad,6,27,27,27.0,100.0,1,1,10,6.39
+2014,Sarthak Yadav,Sunrisers Hyderabad,7,25,18,25.0,138.89,2,1,12,9.0
+2014,Harshal Patel,Sunrisers Hyderabad,11,23,28,11.5,82.14,0,1,8,8.44
+2014,Bhuvneshwar Kumar,Sunrisers Hyderabad,11,21,25,3.5,84.0,1,1,13,7.31
+2014,Ishan Kulkarni,Sunrisers Hyderabad,3,16,11,16.0,145.45,1,1,2,8.89
+2014,Muttiah Muralitharan,Sunrisers Hyderabad,9,14,8,14.0,175.0,2,0,10,8.18
+2014,Umesh Yadav,Sunrisers Hyderabad,8,11,12,2.75,91.67,0,1,10,8.98
+2015,Suresh Raina,Chennai Super Kings,13,452,308,45.2,146.75,43,21,0,0.0
+2015,MS Dhoni,Chennai Super Kings,13,346,229,31.45,151.09,30,19,0,0.0
+2015,Lakshya Gupta,Chennai Super Kings,13,283,220,25.73,128.64,24,12,0,0.0
+2015,Faf du Plessis,Chennai Super Kings,11,266,213,26.6,124.88,17,14,0,0.0
+2015,Ravindra Jadeja,Chennai Super Kings,10,193,160,27.57,120.62,22,3,7,6.71
+2015,Dwayne Bravo,Chennai Super Kings,12,176,140,22.0,125.71,17,6,15,7.21
+2015,Ravichandran Ashwin,Chennai Super Kings,6,141,107,35.25,131.78,16,3,8,9.32
+2015,Chris Morris,Chennai Super Kings,6,60,64,12.0,93.75,3,2,4,6.25
+2015,Lakshya Banerjee,Chennai Super Kings,9,46,51,5.75,90.2,6,0,0,0.0
+2015,Amit Mishra,Chennai Super Kings,13,33,35,4.71,94.29,3,2,12,6.87
+2015,Aarav Mehta,Chennai Super Kings,8,21,13,7.0,161.54,4,0,5,9.2
+2015,Karan Zaveri,Chennai Super Kings,12,20,19,10.0,105.26,2,0,11,7.63
+2015,Ojas Banerjee,Chennai Super Kings,8,19,10,19.0,190.0,2,1,11,8.94
+2015,Imran Tahir,Chennai Super Kings,12,18,23,4.5,78.26,1,0,7,8.1
+2015,Manav Dhillon,Chennai Super Kings,1,18,15,18.0,120.0,3,0,0,0.0
+2015,Sandeep Sharma,Chennai Super Kings,7,16,18,5.33,88.89,2,0,5,8.6
+2015,Shreyas Iyer,Delhi Capitals,11,216,162,21.6,133.33,16,11,0,0.0
+2015,Quinton de Kock,Delhi Capitals,8,204,162,25.5,125.93,24,7,0,0.0
+2015,Dinesh Karthik,Delhi Capitals,9,170,157,21.25,108.28,10,7,0,0.0
+2015,Kevin Pietersen,Delhi Capitals,12,155,164,12.92,94.51,15,3,0,0.0
+2015,Shane Pascal,Delhi Capitals,12,141,130,14.1,108.46,8,9,0,0.0
+2015,Yuvraj Singh,Delhi Capitals,8,136,124,27.2,109.68,8,6,5,8.44
+2015,Siddharth Joshi,Delhi Capitals,7,121,103,20.17,117.48,5,8,1,8.14
+2015,Aarav Sinha,Delhi Capitals,6,117,92,29.25,127.17,10,4,3,8.4
+2015,Hendrik Pienaar,Delhi Capitals,13,98,90,9.8,108.89,8,5,0,0.0
+2015,Jason Holder,Delhi Capitals,6,66,47,13.2,140.43,6,4,9,6.95
+2015,Mohammed Shami,Delhi Capitals,12,53,61,8.83,86.89,5,1,13,8.24
+2015,Kabir Rawat,Delhi Capitals,14,48,52,12.0,92.31,4,2,12,6.94
+2015,Zaheer Khan,Delhi Capitals,13,46,52,6.57,88.46,7,0,16,8.06
+2015,Ojas Sinha,Delhi Capitals,11,25,50,3.57,50.0,3,0,11,6.83
+2015,Arjun Pillai,Delhi Capitals,9,19,15,6.33,126.67,2,1,7,7.38
+2015,Gaurav Naik,Delhi Capitals,1,5,9,5.0,55.56,0,0,1,9.67
+2015,Ojas Verma,Delhi Capitals,2,0,0,0.0,0.0,0,0,1,9.43
+2015,Brendon McCullum,Kolkata Knight Riders,12,445,286,44.5,155.59,37,24,0,0.0
+2015,Robin Uthappa,Kolkata Knight Riders,15,364,272,30.33,133.82,21,25,0,0.0
+2015,Suryakumar Yadav,Kolkata Knight Riders,16,340,268,26.15,126.87,28,16,0,0.0
+2015,Gautam Gambhir,Kolkata Knight Riders,14,314,245,31.4,128.16,25,16,0,0.0
+2015,Kunal Chauhan,Kolkata Knight Riders,11,189,157,31.5,120.38,20,4,0,0.0
+2015,Andre Russell,Kolkata Knight Riders,8,186,122,26.57,152.46,16,11,3,9.79
+2015,Yusuf Pathan,Kolkata Knight Riders,7,175,111,35.0,157.66,17,9,2,8.15
+2015,Sunil Narine,Kolkata Knight Riders,10,140,110,15.56,127.27,12,8,15,6.63
+2015,Shakib Al Hasan,Kolkata Knight Riders,10,103,94,17.17,109.57,10,2,16,7.47
+2015,Kuldeep Yadav,Kolkata Knight Riders,14,66,67,22.0,98.51,5,3,13,7.28
+2015,Pat Cummins,Kolkata Knight Riders,13,65,45,16.25,144.44,3,4,11,9.22
+2015,Aditya Rao,Kolkata Knight Riders,13,34,24,34.0,141.67,0,4,22,7.86
+2015,Piyush Chawla,Kolkata Knight Riders,11,25,24,12.5,104.17,1,1,14,7.69
+2015,Mitchell Johnson,Kolkata Knight Riders,10,23,12,23.0,191.67,0,3,12,6.74
+2015,Ishant Sharma,Kolkata Knight Riders,7,11,13,5.5,84.62,0,1,4,6.54
+2015,Arjun Saxena,Kolkata Knight Riders,4,0,2,0.0,0.0,0,0,2,8.43
+2015,Rohan Sinha,Kolkata Knight Riders,1,0,0,0.0,0.0,0,0,0,0.0
+2015,Hardik Pandya,Mumbai Indians,15,495,350,38.08,141.43,38,25,12,7.09
+2015,Rohit Sharma,Mumbai Indians,15,437,344,29.13,127.03,32,22,0,0.0
+2015,Ambati Rayudu,Mumbai Indians,15,245,205,18.85,119.51,22,10,0,0.0
+2015,Kieron Pollard,Mumbai Indians,11,234,194,26.0,120.62,18,10,6,9.57
+2015,Tom Whitlock,Mumbai Indians,14,233,179,29.12,130.17,13,15,0,0.0
+2015,Jordan Pembroke,Mumbai Indians,12,230,173,28.75,132.95,18,12,0,0.0
+2015,Harsh Shetty,Mumbai Indians,14,210,180,21.0,116.67,21,8,0,0.0
+2015,Siddharth Zaveri,Mumbai Indians,4,93,87,23.25,106.9,12,1,0,6.33
+2015,Harbhajan Singh,Mumbai Indians,12,61,42,20.33,145.24,7,3,11,7.5
+2015,Jasprit Bumrah,Mumbai Indians,16,51,39,12.75,130.77,5,1,13,7.11
+2015,Lasith Malinga,Mumbai Indians,14,33,28,6.6,117.86,6,0,21,7.36
+2015,Vihaan Joshi,Mumbai Indians,11,13,13,4.33,100.0,2,0,9,9.26
+2015,Siddharth Dhillon,Mumbai Indians,2,10,11,10.0,90.91,1,0,0,0.0
+2015,Tim Southee,Mumbai Indians,10,9,9,4.5,100.0,1,0,11,8.32
+2015,Jatin Shetty,Mumbai Indians,11,8,13,4.0,61.54,1,0,12,7.84
+2015,Virender Sehwag,Punjab Kings,14,249,208,19.15,119.71,18,15,0,0.0
+2015,David Miller,Punjab Kings,10,243,184,27.0,132.07,24,10,0,0.0
+2015,Wian van Wyk,Punjab Kings,7,201,150,67.0,134.0,20,8,0,0.0
+2015,Wriddhiman Saha,Punjab Kings,6,173,144,34.6,120.14,14,7,0,0.0
+2015,Aniket Deshmukh,Punjab Kings,8,124,91,24.8,136.26,15,3,7,9.26
+2015,Mohit Sharma,Punjab Kings,11,102,75,14.57,136.0,10,5,8,8.92
+2015,Axar Patel,Punjab Kings,12,98,123,10.89,79.67,8,1,15,7.95
+2015,Mitchell Marsh,Punjab Kings,6,96,77,24.0,124.68,9,2,5,7.78
+2015,Manish Pandey,Punjab Kings,8,85,72,12.14,118.06,9,3,0,0.0
+2015,Naman Ojha,Punjab Kings,7,83,68,16.6,122.06,5,4,0,0.0
+2015,Murali Vijay,Punjab Kings,10,66,77,7.33,85.71,4,3,0,0.0
+2015,Glenn Maxwell,Punjab Kings,7,66,61,9.43,108.2,7,1,6,9.24
+2015,Mayank Agarwal,Punjab Kings,6,63,57,12.6,110.53,5,3,0,0.0
+2015,Naveen Bose,Punjab Kings,13,60,69,10.0,86.96,5,1,8,7.73
+2015,Aditya Tiwari,Punjab Kings,11,42,41,14.0,102.44,4,1,12,7.83
+2015,Irfan Pathan,Punjab Kings,3,30,18,15.0,166.67,5,0,4,8.11
+2015,Chirag Gupta,Punjab Kings,6,10,16,5.0,62.5,1,0,5,6.87
+2015,Ojas Kapoor,Punjab Kings,9,8,11,4.0,72.73,1,0,9,7.72
+2015,Steve Smith,Rajasthan Royals,14,595,397,59.5,149.87,51,31,0,0.0
+2015,Shane Watson,Rajasthan Royals,15,372,265,28.62,140.38,39,15,11,8.26
+2015,Sanju Samson,Rajasthan Royals,10,216,178,24.0,121.35,13,12,0,0.0
+2015,Vijay Shankar,Rajasthan Royals,6,195,143,97.5,136.36,17,9,0,7.4
+2015,Ajinkya Rahane,Rajasthan Royals,15,190,193,19.0,98.45,20,4,0,0.0
+2015,Rahul Tewatia,Rajasthan Royals,11,187,167,20.78,111.98,19,5,3,8.0
+2015,Hamish Sinclair,Rajasthan Royals,7,172,150,34.4,114.67,14,8,0,0.0
+2015,Dane du Toit,Rajasthan Royals,14,65,85,8.12,76.47,5,1,0,0.0
+2015,Hemant Pillai,Rajasthan Royals,7,58,32,58.0,181.25,2,5,0,0.0
+2015,Liam Garrick,Rajasthan Royals,7,31,26,15.5,119.23,3,2,5,7.93
+2015,Vihaan Kulkarni,Rajasthan Royals,13,26,17,8.67,152.94,3,1,16,6.98
+2015,Tejas Kapoor,Rajasthan Royals,15,18,27,4.5,66.67,1,0,21,7.29
+2015,Yash Kulkarni,Rajasthan Royals,11,15,21,7.5,71.43,1,0,19,7.49
+2015,Naveen Gupta,Rajasthan Royals,9,10,6,10.0,166.67,0,1,5,9.81
+2015,Manav Nair,Rajasthan Royals,11,5,8,2.5,62.5,0,0,8,8.59
+2015,AB de Villiers,Royal Challengers Bengaluru,14,574,330,52.18,173.94,55,30,0,0.0
+2015,Virat Kohli,Royal Challengers Bengaluru,14,509,366,42.42,139.07,39,24,0,0.0
+2015,Chris Gayle,Royal Challengers Bengaluru,14,307,247,23.62,124.29,35,7,0,0.0
+2015,Aditya Banerjee,Royal Challengers Bengaluru,11,159,155,26.5,102.58,14,7,17,7.88
+2015,Jatin Zaveri,Royal Challengers Bengaluru,10,132,148,18.86,89.19,10,4,0,0.0
+2015,Harsh Nair,Royal Challengers Bengaluru,11,132,132,13.2,100.0,8,4,0,0.0
+2015,Rashaad Payne,Royal Challengers Bengaluru,13,129,124,11.73,104.03,11,3,9,8.83
+2015,Mitchell Starc,Royal Challengers Bengaluru,14,62,57,15.5,108.77,6,2,10,8.45
+2015,Yuzvendra Chahal,Royal Challengers Bengaluru,14,34,28,8.5,121.43,4,1,24,7.35
+2015,Pranav Menon,Royal Challengers Bengaluru,7,28,21,7.0,133.33,4,1,6,9.62
+2015,Yash Banerjee,Royal Challengers Bengaluru,11,23,18,23.0,127.78,2,0,7,8.21
+2015,Gaurav Bose,Royal Challengers Bengaluru,11,10,11,3.33,90.91,0,1,4,7.92
+2015,Hemant Iyengar,Royal Challengers Bengaluru,7,3,6,3.0,50.0,0,0,3,9.65
+2015,Chirag Mehta,Royal Challengers Bengaluru,2,0,0,0.0,0.0,0,0,0,0.0
+2015,Pieter Erasmus,Royal Challengers Bengaluru,1,0,0,0.0,0.0,0,0,1,7.0
+2015,KL Rahul,Sunrisers Hyderabad,17,570,431,35.62,132.25,50,24,0,0.0
+2015,David Warner,Sunrisers Hyderabad,17,440,292,33.85,150.68,32,28,0,0.0
+2015,Aaron Finch,Sunrisers Hyderabad,16,345,271,24.64,127.31,26,17,0,0.0
+2015,Kane Williamson,Sunrisers Hyderabad,14,297,220,22.85,135.0,29,14,0,0.0
+2015,Shikhar Dhawan,Sunrisers Hyderabad,12,175,169,15.91,103.55,10,8,0,0.0
+2015,Shardul Thakur,Sunrisers Hyderabad,14,171,124,19.0,137.9,12,8,14,7.01
+2015,Tejas Pillai,Sunrisers Hyderabad,11,143,120,17.88,119.17,13,5,8,8.07
+2015,Akeem Payne,Sunrisers Hyderabad,8,101,68,20.2,148.53,10,5,4,11.69
+2015,Parthiv Patel,Sunrisers Hyderabad,3,82,64,27.33,128.12,7,4,0,0.0
+2015,Umesh Yadav,Sunrisers Hyderabad,16,75,86,25.0,87.21,7,2,20,7.88
+2015,Bhuvneshwar Kumar,Sunrisers Hyderabad,15,68,81,11.33,83.95,4,2,23,7.23
+2015,Dale Steyn,Sunrisers Hyderabad,10,30,30,30.0,100.0,3,1,11,6.91
+2015,Kabir Dhillon,Sunrisers Hyderabad,10,19,20,19.0,95.0,0,1,6,7.32
+2015,Harshal Patel,Sunrisers Hyderabad,17,14,25,3.5,56.0,1,0,22,8.24
+2015,Nikhil Saxena,Sunrisers Hyderabad,7,3,5,3.0,60.0,0,0,5,8.18
+2016,Kevin Pietersen,Delhi Capitals,14,364,302,40.44,120.53,31,13,0,0.0
+2016,Shreyas Iyer,Delhi Capitals,14,265,224,22.08,118.3,23,11,0,0.0
+2016,Sanju Samson,Delhi Capitals,9,240,178,30.0,134.83,21,12,0,0.0
+2016,Hendrik Pienaar,Delhi Capitals,11,218,144,54.5,151.39,21,10,0,0.0
+2016,Shane Pascal,Delhi Capitals,10,148,137,21.14,108.03,12,4,0,0.0
+2016,Rishabh Pant,Delhi Capitals,8,147,95,24.5,154.74,11,8,0,0.0
+2016,Rahul Tewatia,Delhi Capitals,8,106,101,13.25,104.95,9,2,4,9.74
+2016,Chris Morris,Delhi Capitals,10,83,69,11.86,120.29,8,5,8,9.03
+2016,Quinton de Kock,Delhi Capitals,6,81,61,13.5,132.79,5,5,0,0.0
+2016,Zaheer Khan,Delhi Capitals,13,71,72,10.14,98.61,6,2,10,8.16
+2016,Mohammed Shami,Delhi Capitals,14,51,59,7.29,86.44,3,2,12,8.29
+2016,Gaurav Naik,Delhi Capitals,4,36,19,36.0,189.47,4,2,0,9.5
+2016,Jason Holder,Delhi Capitals,3,36,34,36.0,105.88,3,1,2,5.79
+2016,Kabir Rawat,Delhi Capitals,12,34,33,6.8,103.03,1,3,6,8.91
+2016,Ojas Sinha,Delhi Capitals,12,10,14,3.33,71.43,0,1,9,8.9
+2016,Arjun Pillai,Delhi Capitals,6,9,10,9.0,90.0,2,0,3,10.78
+2016,Suresh Raina,Gujarat Lions,13,375,314,34.09,119.43,29,14,0,0.0
+2016,Ravindra Jadeja,Gujarat Lions,11,288,213,36.0,135.21,28,14,15,8.09
+2016,Brendon McCullum,Gujarat Lions,12,214,158,19.45,135.44,15,13,0,0.0
+2016,Dwayne Bravo,Gujarat Lions,13,177,166,13.62,106.63,16,6,14,6.72
+2016,Dinesh Karthik,Gujarat Lions,7,135,143,27.0,94.41,12,3,0,0.0
+2016,Ishan Kishan,Gujarat Lions,9,131,132,16.38,99.24,14,2,0,0.0
+2016,Kunal Chauhan,Gujarat Lions,11,118,123,11.8,95.93,10,4,0,0.0
+2016,Dane du Toit,Gujarat Lions,8,79,67,11.29,117.91,11,1,0,0.0
+2016,Yash Kulkarni,Gujarat Lions,13,71,67,11.83,105.97,7,2,10,6.61
+2016,Aarav Sinha,Gujarat Lions,5,70,62,14.0,112.9,8,1,1,10.6
+2016,Dale Steyn,Gujarat Lions,13,43,46,7.17,93.48,2,2,12,6.77
+2016,Tejas Kapoor,Gujarat Lions,13,31,42,3.1,73.81,2,1,14,7.79
+2016,Yash Banerjee,Gujarat Lions,10,26,31,6.5,83.87,4,0,5,9.33
+2016,Aarav Mehta,Gujarat Lions,10,19,26,6.33,73.08,2,0,4,7.72
+2016,Naveen Gupta,Gujarat Lions,6,4,8,1.0,50.0,0,0,6,7.58
+2016,Lakshya Gupta,Kolkata Knight Riders,16,424,355,35.33,119.44,41,12,0,0.0
+2016,Suryakumar Yadav,Kolkata Knight Riders,15,274,220,21.08,124.55,20,10,0,0.0
+2016,Andre Russell,Kolkata Knight Riders,11,268,220,33.5,121.82,16,16,10,7.91
+2016,Gautam Gambhir,Kolkata Knight Riders,15,251,205,20.92,122.44,18,13,0,0.0
+2016,Robin Uthappa,Kolkata Knight Riders,14,173,148,12.36,116.89,17,6,0,0.0
+2016,Sunil Narine,Kolkata Knight Riders,13,141,113,14.1,124.78,17,5,15,6.85
+2016,Kuldeep Yadav,Kolkata Knight Riders,15,115,87,19.17,132.18,11,4,13,7.82
+2016,Shakib Al Hasan,Kolkata Knight Riders,9,89,70,22.25,127.14,9,3,5,7.12
+2016,Lakshya Banerjee,Kolkata Knight Riders,9,76,67,19.0,113.43,8,2,0,0.0
+2016,Yusuf Pathan,Kolkata Knight Riders,4,55,54,13.75,101.85,5,1,2,8.0
+2016,Ishant Sharma,Kolkata Knight Riders,14,48,36,12.0,133.33,5,3,13,9.72
+2016,Arjun Saxena,Kolkata Knight Riders,7,47,39,23.5,120.51,4,2,6,7.5
+2016,Piyush Chawla,Kolkata Knight Riders,14,32,49,4.0,65.31,3,1,10,7.3
+2016,Aditya Rao,Kolkata Knight Riders,14,27,37,13.5,72.97,2,0,16,7.56
+2016,Cole Cranston,Kolkata Knight Riders,4,15,19,7.5,78.95,1,0,5,5.5
+2016,Rohan Sinha,Kolkata Knight Riders,2,9,9,4.5,100.0,1,0,0,0.0
+2016,Rohit Sharma,Mumbai Indians,15,500,344,45.45,145.35,49,21,0,0.0
+2016,Jos Buttler,Mumbai Indians,14,383,264,31.92,145.08,39,14,0,0.0
+2016,Hardik Pandya,Mumbai Indians,10,271,196,33.88,138.27,25,12,19,7.38
+2016,Ambati Rayudu,Mumbai Indians,15,267,226,20.54,118.14,25,9,0,0.0
+2016,Jatin Kulkarni,Mumbai Indians,12,211,153,19.18,137.91,19,11,0,0.0
+2016,Harsh Shetty,Mumbai Indians,6,182,116,60.67,156.9,19,8,0,0.0
+2016,Krunal Pandya,Mumbai Indians,10,174,137,21.75,127.01,18,7,6,7.36
+2016,Tom Whitlock,Mumbai Indians,15,154,125,17.11,123.2,13,4,0,0.0
+2016,Kieron Pollard,Mumbai Indians,7,89,68,12.71,130.88,11,3,2,8.66
+2016,Lasith Malinga,Mumbai Indians,15,66,50,13.2,132.0,6,4,20,6.16
+2016,Harbhajan Singh,Mumbai Indians,13,65,61,16.25,106.56,5,1,14,7.36
+2016,Tim Southee,Mumbai Indians,6,19,11,19.0,172.73,1,2,8,8.94
+2016,Jasprit Bumrah,Mumbai Indians,16,18,17,6.0,105.88,1,1,32,7.3
+2016,Vihaan Joshi,Mumbai Indians,8,16,20,16.0,80.0,1,0,9,7.08
+2016,Sarthak Kulkarni,Mumbai Indians,12,5,6,1.67,83.33,1,0,12,7.37
+2016,Siddharth Dhillon,Mumbai Indians,1,1,3,1.0,33.33,0,0,0,0.0
+2016,Siddharth Zaveri,Mumbai Indians,1,0,0,0.0,0.0,0,0,0,2.0
+2016,David Miller,Punjab Kings,15,387,293,32.25,132.08,23,24,0,0.0
+2016,Murali Vijay,Punjab Kings,12,333,226,41.62,147.35,36,13,0,0.0
+2016,Axar Patel,Punjab Kings,13,304,200,38.0,152.0,29,15,23,7.51
+2016,Mayank Agarwal,Punjab Kings,12,276,187,34.5,147.59,26,11,0,0.0
+2016,Wriddhiman Saha,Punjab Kings,15,253,219,18.07,115.53,22,7,0,0.0
+2016,Manish Pandey,Punjab Kings,13,252,224,36.0,112.5,24,9,0,0.0
+2016,Glenn Maxwell,Punjab Kings,9,115,80,14.38,143.75,6,8,7,7.5
+2016,Mohit Sharma,Punjab Kings,14,48,51,16.0,94.12,3,3,20,8.91
+2016,Aditya Tiwari,Punjab Kings,13,43,40,10.75,107.5,2,3,14,8.3
+2016,Mitchell Marsh,Punjab Kings,3,42,36,21.0,116.67,4,1,2,7.33
+2016,Irfan Pathan,Punjab Kings,6,40,38,13.33,105.26,4,1,3,9.07
+2016,Chirag Gupta,Punjab Kings,9,40,45,20.0,88.89,3,1,8,6.36
+2016,Aniket Deshmukh,Punjab Kings,8,33,52,4.71,63.46,4,0,7,6.89
+2016,Ojas Banerjee,Punjab Kings,14,10,7,10.0,142.86,0,1,16,8.04
+2016,Ojas Kapoor,Punjab Kings,9,6,11,3.0,54.55,0,0,8,7.25
+2016,MS Dhoni,Rising Pune Supergiants,11,447,308,49.67,145.13,38,22,0,0.0
+2016,Marcus Stoinis,Rising Pune Supergiants,8,318,239,53.0,133.05,31,13,3,7.56
+2016,Faf du Plessis,Rising Pune Supergiants,14,210,201,19.09,104.48,21,5,0,0.0
+2016,Steve Smith,Rising Pune Supergiants,13,209,185,20.9,112.97,16,7,0,0.0
+2016,Ajinkya Rahane,Rising Pune Supergiants,12,160,132,17.78,121.21,14,7,0,0.0
+2016,Hemant Pillai,Rising Pune Supergiants,9,121,96,15.12,126.04,12,5,0,0.0
+2016,Ravichandran Ashwin,Rising Pune Supergiants,11,99,103,14.14,96.12,11,2,8,7.26
+2016,Vijay Shankar,Rising Pune Supergiants,8,86,72,17.2,119.44,5,6,5,9.25
+2016,Harshal Patel,Rising Pune Supergiants,14,71,69,23.67,102.9,10,0,15,6.97
+2016,Amit Mishra,Rising Pune Supergiants,13,52,59,13.0,88.14,4,2,6,7.74
+2016,Deepak Chahar,Rising Pune Supergiants,13,52,57,17.33,91.23,4,1,17,7.58
+2016,Naman Ojha,Rising Pune Supergiants,5,39,31,13.0,125.81,5,1,0,0.0
+2016,Adam Zampa,Rising Pune Supergiants,8,30,29,15.0,103.45,3,0,2,8.68
+2016,Sandeep Sharma,Rising Pune Supergiants,13,16,26,16.0,61.54,0,0,9,7.63
+2016,Liam Garrick,Rising Pune Supergiants,2,0,1,0.0,0.0,0,0,1,8.0
+2016,Virat Kohli,Royal Challengers Bengaluru,17,587,386,41.93,152.07,50,31,0,0.0
+2016,Chris Gayle,Royal Challengers Bengaluru,17,448,302,32.0,148.34,38,24,0,0.0
+2016,KL Rahul,Royal Challengers Bengaluru,14,341,229,24.36,148.91,34,14,0,0.0
+2016,AB de Villiers,Royal Challengers Bengaluru,11,310,189,31.0,164.02,25,20,0,0.0
+2016,Shane Watson,Royal Challengers Bengaluru,14,298,236,42.57,126.27,22,18,21,8.47
+2016,Travis Head,Royal Challengers Bengaluru,16,204,149,17.0,136.91,13,14,0,0.0
+2016,Aditya Banerjee,Royal Challengers Bengaluru,12,94,76,15.67,123.68,8,5,9,7.5
+2016,Gaurav Chauhan,Royal Challengers Bengaluru,14,44,47,14.67,93.62,4,0,11,8.72
+2016,Mihir Kulkarni,Royal Challengers Bengaluru,17,43,54,6.14,79.63,0,3,18,8.42
+2016,Hemant Iyengar,Royal Challengers Bengaluru,11,34,29,17.0,117.24,3,1,11,7.83
+2016,Rashaad Payne,Royal Challengers Bengaluru,7,33,29,11.0,113.79,2,2,6,11.62
+2016,Jatin Zaveri,Royal Challengers Bengaluru,7,26,29,6.5,89.66,1,2,0,0.0
+2016,Yuzvendra Chahal,Royal Challengers Bengaluru,15,12,29,2.0,41.38,1,0,19,7.24
+2016,Gaurav Bose,Royal Challengers Bengaluru,12,10,16,1.67,62.5,2,0,9,7.05
+2016,Pieter Erasmus,Royal Challengers Bengaluru,3,1,5,1.0,20.0,0,0,2,8.9
+2016,Shikhar Dhawan,Sunrisers Hyderabad,13,397,307,39.7,129.32,34,14,0,0.0
+2016,David Warner,Sunrisers Hyderabad,13,327,249,27.25,131.33,35,10,0,0.0
+2016,Parthiv Patel,Sunrisers Hyderabad,7,198,152,39.6,130.26,21,5,0,0.0
+2016,Aaron Finch,Sunrisers Hyderabad,12,189,130,18.9,145.38,25,7,0,0.0
+2016,Kane Williamson,Sunrisers Hyderabad,10,163,136,18.11,119.85,20,4,0,0.0
+2016,Hamish Sinclair,Sunrisers Hyderabad,9,152,139,19.0,109.35,10,5,0,0.0
+2016,Tejas Pillai,Sunrisers Hyderabad,6,141,95,47.0,148.42,16,5,8,8.05
+2016,Shardul Thakur,Sunrisers Hyderabad,12,133,108,22.17,123.15,9,7,15,7.77
+2016,Bhuvneshwar Kumar,Sunrisers Hyderabad,14,121,100,30.25,121.0,13,3,13,8.06
+2016,Yuvraj Singh,Sunrisers Hyderabad,12,85,92,7.73,92.39,6,3,11,9.32
+2016,Akeem Payne,Sunrisers Hyderabad,4,28,22,14.0,127.27,2,1,5,5.75
+2016,Kabir Dhillon,Sunrisers Hyderabad,10,27,20,27.0,135.0,1,2,8,6.96
+2016,Umesh Yadav,Sunrisers Hyderabad,12,16,24,4.0,66.67,2,0,13,7.84
+2016,Nikhil Saxena,Sunrisers Hyderabad,12,11,16,11.0,68.75,1,0,5,8.0
+2016,Imran Tahir,Sunrisers Hyderabad,7,5,8,2.5,62.5,0,0,10,7.46
+2016,Mustafizur Rahman,Sunrisers Hyderabad,1,0,0,0.0,0.0,0,0,2,6.0
+2017,Shreyas Iyer,Delhi Capitals,16,534,398,41.08,134.17,40,28,0,0.0
+2017,Rishabh Pant,Delhi Capitals,11,428,288,42.8,148.61,37,23,0,0.0
+2017,Shane Pascal,Delhi Capitals,15,227,170,22.7,133.53,15,12,0,0.0
+2017,Sanju Samson,Delhi Capitals,6,203,156,40.6,130.13,17,8,0,0.0
+2017,Quinton de Kock,Delhi Capitals,5,159,131,39.75,121.37,13,7,0,0.0
+2017,Harsh Hooda,Delhi Capitals,15,158,133,19.75,118.8,15,7,0,0.0
+2017,Aniket Chauhan,Delhi Capitals,13,143,117,17.88,122.22,13,3,0,0.0
+2017,Jason Holder,Delhi Capitals,11,137,107,27.4,128.04,14,6,14,7.79
+2017,Rahul Tewatia,Delhi Capitals,4,118,75,29.5,157.33,8,9,0,7.78
+2017,Chris Morris,Delhi Capitals,10,112,88,28.0,127.27,10,4,13,7.58
+2017,Pat Cummins,Delhi Capitals,10,57,53,19.0,107.55,4,2,16,8.11
+2017,Zaheer Khan,Delhi Capitals,16,50,42,25.0,119.05,6,1,17,7.38
+2017,Kagiso Rabada,Delhi Capitals,12,39,25,19.5,156.0,4,2,16,6.89
+2017,Harsh Kapoor,Delhi Capitals,12,20,12,20.0,166.67,2,1,18,7.66
+2017,Mohammed Shami,Delhi Capitals,13,15,21,5.0,71.43,0,1,13,7.76
+2017,Gaurav Naik,Delhi Capitals,7,4,2,4.0,200.0,1,0,3,10.63
+2017,Suresh Raina,Gujarat Lions,17,560,408,40.0,137.25,48,25,0,0.0
+2017,Brendon McCullum,Gujarat Lions,15,350,222,23.33,157.66,35,18,0,0.0
+2017,Dwayne Bravo,Gujarat Lions,15,345,238,38.33,144.96,31,18,15,7.49
+2017,Ravindra Jadeja,Gujarat Lions,14,287,201,26.09,142.79,22,18,12,8.05
+2017,Ishan Kishan,Gujarat Lions,10,257,205,28.56,125.37,24,10,0,0.0
+2017,Dinesh Karthik,Gujarat Lions,11,201,164,22.33,122.56,10,12,0,0.0
+2017,Jamal Ahmadzai,Gujarat Lions,17,189,170,15.75,111.18,13,8,0,0.0
+2017,Dane du Toit,Gujarat Lions,10,100,70,33.33,142.86,10,4,0,0.0
+2017,Tejas Joshi,Gujarat Lions,14,76,77,38.0,98.7,3,4,19,8.87
+2017,Karan Shetty,Gujarat Lions,17,63,51,15.75,123.53,5,3,22,7.11
+2017,Yash Kulkarni,Gujarat Lions,15,62,46,20.67,134.78,6,3,14,7.84
+2017,Pranav Reddy,Gujarat Lions,10,52,41,26.0,126.83,3,4,6,10.0
+2017,Aniket Bajwa,Gujarat Lions,11,43,50,7.17,86.0,4,1,11,8.61
+2017,Aarav Sinha,Gujarat Lions,4,42,35,21.0,120.0,4,1,3,9.9
+2017,Naveen Gupta,Gujarat Lions,7,30,26,15.0,115.38,4,0,4,7.62
+2017,Suryakumar Yadav,Kolkata Knight Riders,12,328,270,36.44,121.48,30,11,0,0.0
+2017,Andre Russell,Kolkata Knight Riders,12,308,226,28.0,136.28,23,16,4,8.14
+2017,Robin Uthappa,Kolkata Knight Riders,13,288,231,36.0,124.68,25,12,0,0.0
+2017,Gautam Gambhir,Kolkata Knight Riders,13,250,205,20.83,121.95,29,7,0,0.0
+2017,Sunil Narine,Kolkata Knight Riders,9,209,149,34.83,140.27,17,10,13,8.16
+2017,Shakib Al Hasan,Kolkata Knight Riders,9,152,109,38.0,139.45,16,5,7,6.12
+2017,Lakshya Banerjee,Kolkata Knight Riders,12,130,98,26.0,132.65,9,8,0,0.0
+2017,Hemant Shetty,Kolkata Knight Riders,11,107,96,15.29,111.46,13,2,0,0.0
+2017,Yusuf Pathan,Kolkata Knight Riders,4,98,87,32.67,112.64,4,6,3,11.1
+2017,Kuldeep Yadav,Kolkata Knight Riders,11,53,53,17.67,100.0,4,2,7,7.54
+2017,Ishant Sharma,Kolkata Knight Riders,12,46,34,23.0,135.29,5,1,15,7.85
+2017,Naveen Menon,Kolkata Knight Riders,11,22,16,7.33,137.5,0,2,10,8.59
+2017,Pranav Tiwari,Kolkata Knight Riders,6,20,18,20.0,111.11,3,0,7,7.38
+2017,Cole Cranston,Kolkata Knight Riders,5,15,14,15.0,107.14,1,0,2,12.52
+2017,Piyush Chawla,Kolkata Knight Riders,12,7,18,3.5,38.89,0,0,14,8.69
+2017,Rohan Sinha,Kolkata Knight Riders,2,5,4,5.0,125.0,1,0,0,0.0
+2017,Hardik Pandya,Mumbai Indians,12,361,262,36.1,137.79,28,19,7,8.31
+2017,Jos Buttler,Mumbai Indians,14,347,261,24.79,132.95,35,11,0,0.0
+2017,Kieron Pollard,Mumbai Indians,9,242,140,34.57,172.86,22,14,6,11.0
+2017,Jatin Kulkarni,Mumbai Indians,11,234,198,26.0,118.18,24,10,0,0.0
+2017,Rohit Sharma,Mumbai Indians,12,201,167,16.75,120.36,23,6,0,0.0
+2017,Ambati Rayudu,Mumbai Indians,13,127,137,11.55,92.7,10,4,0,0.0
+2017,Krunal Pandya,Mumbai Indians,8,119,105,17.0,113.33,13,2,7,7.55
+2017,Harbhajan Singh,Mumbai Indians,13,75,82,10.71,91.46,5,2,11,7.53
+2017,Hemant Naik,Mumbai Indians,10,59,48,6.56,122.92,6,3,0,0.0
+2017,Siddharth Zaveri,Mumbai Indians,4,45,33,22.5,136.36,5,1,0,13.25
+2017,Lasith Malinga,Mumbai Indians,12,42,35,5.25,120.0,5,1,16,8.35
+2017,Tim Southee,Mumbai Indians,12,35,28,11.67,125.0,2,2,17,7.58
+2017,Jasprit Bumrah,Mumbai Indians,12,25,37,6.25,67.57,2,0,18,7.16
+2017,Liam Garrick,Mumbai Indians,5,25,22,12.5,113.64,1,1,3,7.41
+2017,Vihaan Joshi,Mumbai Indians,7,1,5,1.0,20.0,0,0,4,8.16
+2017,Harsh Shetty,Punjab Kings,10,395,314,49.38,125.8,35,19,0,0.0
+2017,Axar Patel,Punjab Kings,13,238,180,21.64,132.22,17,13,6,7.54
+2017,Aiden Markram,Punjab Kings,11,237,172,23.7,137.79,21,12,0,0.0
+2017,Murali Vijay,Punjab Kings,11,180,141,18.0,127.66,18,6,0,0.0
+2017,Rinku Singh,Punjab Kings,8,172,143,21.5,120.28,17,5,0,0.0
+2017,David Miller,Punjab Kings,13,168,136,12.92,123.53,13,8,0,0.0
+2017,Manish Pandey,Punjab Kings,5,130,102,43.33,127.45,11,5,0,0.0
+2017,Wriddhiman Saha,Punjab Kings,4,124,84,41.33,147.62,12,6,0,0.0
+2017,Irfan Pathan,Punjab Kings,6,92,73,23.0,126.03,7,4,3,9.6
+2017,Aniket Deshmukh,Punjab Kings,8,81,52,16.2,155.77,6,5,2,9.0
+2017,Amit Mishra,Punjab Kings,12,69,55,9.86,125.45,6,3,12,9.11
+2017,Mitchell Marsh,Punjab Kings,3,61,51,30.5,119.61,1,4,0,8.62
+2017,Aditya Tiwari,Punjab Kings,9,57,32,28.5,178.12,6,3,6,8.55
+2017,Glenn Maxwell,Punjab Kings,4,54,35,13.5,154.29,5,4,0,10.82
+2017,Mohit Sharma,Punjab Kings,13,39,31,13.0,125.81,3,2,13,8.95
+2017,Ojas Banerjee,Punjab Kings,12,21,11,21.0,190.91,2,1,12,7.66
+2017,T Natarajan,Punjab Kings,11,8,11,2.67,72.73,1,0,10,7.85
+2017,Mayank Agarwal,Punjab Kings,1,1,2,1.0,50.0,0,0,0,0.0
+2017,Faf du Plessis,Rising Pune Supergiants,14,444,348,34.15,127.59,39,18,0,0.0
+2017,MS Dhoni,Rising Pune Supergiants,13,292,216,26.55,135.19,25,16,0,0.0
+2017,Ben Stokes,Rising Pune Supergiants,11,280,209,35.0,133.97,28,11,3,9.74
+2017,Ajinkya Rahane,Rising Pune Supergiants,13,238,181,21.64,131.49,21,10,0,0.0
+2017,Steve Smith,Rising Pune Supergiants,12,232,209,19.33,111.0,21,9,0,0.0
+2017,Ravichandran Ashwin,Rising Pune Supergiants,13,196,137,39.2,143.07,21,7,18,7.07
+2017,Jamie Carver,Rising Pune Supergiants,9,85,72,14.17,118.06,7,4,0,0.0
+2017,Pranav Rao,Rising Pune Supergiants,10,55,44,27.5,125.0,5,2,1,9.55
+2017,Deepak Chahar,Rising Pune Supergiants,13,54,49,7.71,110.2,7,1,14,8.7
+2017,Harshal Patel,Rising Pune Supergiants,13,44,34,7.33,129.41,5,2,6,8.05
+2017,Marcus Stoinis,Rising Pune Supergiants,4,39,49,9.75,79.59,3,1,2,8.6
+2017,Sandeep Sharma,Rising Pune Supergiants,10,33,27,11.0,122.22,2,1,6,8.73
+2017,Adam Zampa,Rising Pune Supergiants,6,29,26,29.0,111.54,0,2,6,6.26
+2017,Naman Ojha,Rising Pune Supergiants,4,24,31,8.0,77.42,3,0,0,0.0
+2017,Chirag Gupta,Rising Pune Supergiants,9,6,9,6.0,66.67,1,0,7,8.18
+2017,Chris Gayle,Royal Challengers Bengaluru,15,538,350,48.91,153.71,40,34,0,0.0
+2017,Virat Kohli,Royal Challengers Bengaluru,15,458,299,35.23,153.18,52,14,0,0.0
+2017,Travis Head,Royal Challengers Bengaluru,15,388,297,35.27,130.64,33,18,0,0.0
+2017,Shane Watson,Royal Challengers Bengaluru,13,360,250,32.73,144.0,38,14,15,8.48
+2017,AB de Villiers,Royal Challengers Bengaluru,12,350,222,31.82,157.66,29,20,0,0.0
+2017,Washington Sundar,Royal Challengers Bengaluru,6,96,51,48.0,188.24,11,5,5,6.21
+2017,KL Rahul,Royal Challengers Bengaluru,8,86,94,10.75,91.49,5,3,0,0.0
+2017,Jatin Zaveri,Royal Challengers Bengaluru,12,71,60,7.89,118.33,8,2,0,0.0
+2017,Aditya Banerjee,Royal Challengers Bengaluru,9,56,59,9.33,94.92,4,1,13,9.28
+2017,Sarthak Kulkarni,Royal Challengers Bengaluru,15,51,50,17.0,102.0,3,2,14,7.03
+2017,Mihir Kulkarni,Royal Challengers Bengaluru,10,47,41,23.5,114.63,3,3,6,10.32
+2017,Gaurav Chauhan,Royal Challengers Bengaluru,15,27,33,6.75,81.82,3,0,13,8.39
+2017,Gaurav Bose,Royal Challengers Bengaluru,8,24,22,24.0,109.09,4,0,6,8.82
+2017,Yuzvendra Chahal,Royal Challengers Bengaluru,16,22,20,5.5,110.0,2,1,20,8.52
+2017,Pieter Erasmus,Royal Challengers Bengaluru,7,2,7,1.0,28.57,0,0,4,10.71
+2017,David Warner,Sunrisers Hyderabad,13,466,290,35.85,160.69,42,28,0,0.0
+2017,Shikhar Dhawan,Sunrisers Hyderabad,15,371,274,30.92,135.4,38,13,0,0.0
+2017,Yuvraj Singh,Sunrisers Hyderabad,10,298,201,29.8,148.26,27,17,5,9.79
+2017,Kane Williamson,Sunrisers Hyderabad,13,249,186,22.64,133.87,26,10,0,0.0
+2017,Aaron Finch,Sunrisers Hyderabad,11,225,154,28.12,146.1,17,13,0,0.0
+2017,Vijay Shankar,Sunrisers Hyderabad,11,216,168,43.2,128.57,19,7,7,10.14
+2017,Hamish Sinclair,Sunrisers Hyderabad,9,204,178,25.5,114.61,14,7,0,0.0
+2017,Parthiv Patel,Sunrisers Hyderabad,8,164,125,41.0,131.2,10,11,0,0.0
+2017,Shardul Thakur,Sunrisers Hyderabad,12,88,84,11.0,104.76,7,2,7,7.49
+2017,Umesh Yadav,Sunrisers Hyderabad,13,77,44,38.5,175.0,11,3,18,7.54
+2017,Bhuvneshwar Kumar,Sunrisers Hyderabad,12,49,50,16.33,98.0,3,1,9,8.81
+2017,Rashid Khan,Sunrisers Hyderabad,7,31,32,15.5,96.88,2,0,7,7.35
+2017,Mohammed Siraj,Sunrisers Hyderabad,12,6,7,6.0,85.71,0,0,20,8.6
+2017,Kabir Dhillon,Sunrisers Hyderabad,7,4,2,4.0,200.0,1,0,7,9.21
+2017,Imran Tahir,Sunrisers Hyderabad,3,1,1,1.0,100.0,0,0,2,5.83
+2017,Mustafizur Rahman,Sunrisers Hyderabad,3,0,0,0.0,0.0,0,0,5,7.1
+2017,Nikhil Saxena,Sunrisers Hyderabad,6,0,0,0.0,0.0,0,0,7,8.33
+2018,Suresh Raina,Chennai Super Kings,16,487,362,37.46,134.53,43,19,0,0.0
+2018,MS Dhoni,Chennai Super Kings,13,464,286,42.18,162.24,33,31,0,0.0
+2018,Faf du Plessis,Chennai Super Kings,15,423,342,35.25,123.68,43,13,0,0.0
+2018,Ambati Rayudu,Chennai Super Kings,13,397,311,36.09,127.65,38,12,0,0.0
+2018,Shane Watson,Chennai Super Kings,9,237,146,47.4,162.33,21,12,8,7.76
+2018,Ravindra Jadeja,Chennai Super Kings,14,167,125,16.7,133.6,15,9,15,8.01
+2018,Dwayne Bravo,Chennai Super Kings,10,99,80,14.14,123.75,11,3,16,8.93
+2018,Harbhajan Singh,Chennai Super Kings,15,98,62,24.5,158.06,7,6,15,8.3
+2018,Jamie Carver,Chennai Super Kings,12,97,75,19.4,129.33,8,6,0,0.0
+2018,Harshal Patel,Chennai Super Kings,16,32,30,8.0,106.67,2,0,9,8.27
+2018,Deepak Chahar,Chennai Super Kings,11,30,21,15.0,142.86,2,2,15,8.49
+2018,Tiaan Meyer,Chennai Super Kings,3,23,9,23.0,255.56,2,2,0,0.0
+2018,Imran Tahir,Chennai Super Kings,7,13,13,6.5,100.0,0,1,5,7.0
+2018,Mark Wood,Chennai Super Kings,9,8,6,4.0,133.33,0,1,7,8.33
+2018,Rahul Chahar,Chennai Super Kings,13,3,6,1.5,50.0,0,0,4,10.04
+2018,Rishabh Pant,Delhi Capitals,17,501,329,31.31,152.28,49,27,0,0.0
+2018,Gautam Gambhir,Delhi Capitals,14,460,290,41.82,158.62,43,22,0,0.0
+2018,Prithvi Shaw,Delhi Capitals,16,372,289,31.0,128.72,29,16,0,0.0
+2018,Shreyas Iyer,Delhi Capitals,13,235,176,18.08,133.52,22,8,0,0.0
+2018,Abhishek Sharma,Delhi Capitals,6,166,111,27.67,149.55,12,10,2,10.56
+2018,Jason Holder,Delhi Capitals,7,143,107,28.6,133.64,14,5,11,7.82
+2018,Aniket Chauhan,Delhi Capitals,11,139,126,12.64,110.32,9,7,0,0.0
+2018,Kagiso Rabada,Delhi Capitals,15,125,90,15.62,138.89,12,4,17,7.59
+2018,Chris Morris,Delhi Capitals,10,118,90,19.67,131.11,10,4,19,7.3
+2018,Harsh Hooda,Delhi Capitals,7,101,107,20.2,94.39,11,1,0,0.0
+2018,Mohammed Shami,Delhi Capitals,14,99,89,19.8,111.24,5,5,22,7.38
+2018,Trent Boult,Delhi Capitals,15,82,51,27.33,160.78,4,6,15,7.55
+2018,Harsh Kapoor,Delhi Capitals,15,64,35,21.33,182.86,4,5,16,9.3
+2018,Rahul Tewatia,Delhi Capitals,7,62,48,10.33,129.17,7,2,1,11.31
+2018,Glenn Maxwell,Delhi Capitals,4,19,13,4.75,146.15,0,2,5,9.82
+2018,Prasidh Krishna,Delhi Capitals,12,15,18,15.0,83.33,2,0,9,9.15
+2018,Gaurav Naik,Delhi Capitals,4,1,4,1.0,25.0,0,0,3,9.12
+2018,Hemant Shetty,Kolkata Knight Riders,13,358,247,35.8,144.94,35,17,0,0.0
+2018,Andre Russell,Kolkata Knight Riders,10,332,228,36.89,145.61,32,13,9,10.25
+2018,Shubman Gill,Kolkata Knight Riders,13,322,217,26.83,148.39,34,12,0,0.0
+2018,Sunil Narine,Kolkata Knight Riders,13,249,178,27.67,139.89,22,13,6,7.4
+2018,Robin Uthappa,Kolkata Knight Riders,12,160,116,17.78,137.93,9,10,0,0.0
+2018,Lakshya Banerjee,Kolkata Knight Riders,11,150,119,21.43,126.05,16,5,0,0.0
+2018,Rinku Singh,Kolkata Knight Riders,13,141,105,11.75,134.29,13,6,0,0.0
+2018,Dinesh Karthik,Kolkata Knight Riders,4,115,70,28.75,164.29,13,4,0,0.0
+2018,Marcus Stoinis,Kolkata Knight Riders,3,104,67,52.0,155.22,6,7,3,7.67
+2018,Kuldeep Yadav,Kolkata Knight Riders,9,90,77,22.5,116.88,7,2,16,8.42
+2018,Naveen Menon,Kolkata Knight Riders,11,48,50,16.0,96.0,3,2,9,8.82
+2018,Ishant Sharma,Kolkata Knight Riders,11,43,36,8.6,119.44,5,1,15,9.03
+2018,Lockie Ferguson,Kolkata Knight Riders,13,32,38,10.67,84.21,2,0,5,8.74
+2018,Piyush Chawla,Kolkata Knight Riders,12,26,23,3.71,113.04,3,1,13,8.06
+2018,Pranav Tiwari,Kolkata Knight Riders,6,2,8,2.0,25.0,0,0,6,9.33
+2018,Rohit Sharma,Mumbai Indians,15,498,329,38.31,151.37,51,20,0,0.0
+2018,Suryakumar Yadav,Mumbai Indians,15,389,283,29.92,137.46,30,19,0,0.0
+2018,Hardik Pandya,Mumbai Indians,15,289,210,26.27,137.62,19,16,17,8.51
+2018,Kieron Pollard,Mumbai Indians,9,264,177,44.0,149.15,19,16,2,7.69
+2018,Ishan Kishan,Mumbai Indians,12,242,153,34.57,158.17,16,15,0,0.0
+2018,Jatin Kulkarni,Mumbai Indians,14,184,140,16.73,131.43,14,10,0,0.0
+2018,Krunal Pandya,Mumbai Indians,11,176,127,29.33,138.58,21,6,6,10.0
+2018,Hemant Naik,Mumbai Indians,12,83,57,11.86,145.61,9,2,0,0.0
+2018,Siddharth Dhillon,Mumbai Indians,4,67,48,22.33,139.58,8,3,0,0.0
+2018,Jasprit Bumrah,Mumbai Indians,10,50,39,25.0,128.21,2,3,15,7.79
+2018,Tim Southee,Mumbai Indians,12,39,31,13.0,125.81,2,2,15,7.92
+2018,Lasith Malinga,Mumbai Indians,15,31,32,6.2,96.88,2,1,17,8.46
+2018,Vihaan Joshi,Mumbai Indians,12,29,27,14.5,107.41,1,2,14,8.41
+2018,Mustafizur Rahman,Mumbai Indians,16,9,16,1.8,56.25,2,0,11,8.02
+2018,Liam Garrick,Mumbai Indians,4,8,7,8.0,114.29,1,0,4,7.78
+2018,Chris Gayle,Punjab Kings,15,488,304,37.54,160.53,46,24,0,0.0
+2018,Yuvraj Singh,Punjab Kings,7,269,161,67.25,167.08,19,18,1,9.81
+2018,KL Rahul,Punjab Kings,13,251,181,19.31,138.67,24,10,0,0.0
+2018,Murali Vijay,Punjab Kings,8,229,185,32.71,123.78,23,7,0,0.0
+2018,Manish Pandey,Punjab Kings,9,196,125,32.67,156.8,20,7,0,0.0
+2018,David Miller,Punjab Kings,9,166,99,27.67,167.68,14,8,0,0.0
+2018,Umesh Yadav,Punjab Kings,10,135,104,22.5,129.81,16,4,9,8.4
+2018,Aiden Markram,Punjab Kings,12,112,94,11.2,119.15,9,6,0,0.0
+2018,Mitchell Marsh,Punjab Kings,8,109,110,13.62,99.09,6,7,8,9.48
+2018,Ravichandran Ashwin,Punjab Kings,9,84,68,14.0,123.53,4,6,11,7.56
+2018,Naman Ojha,Punjab Kings,2,76,46,76.0,165.22,10,2,0,0.0
+2018,Mayank Agarwal,Punjab Kings,9,47,36,6.71,130.56,5,2,0,0.0
+2018,Axar Patel,Punjab Kings,8,28,50,4.0,56.0,1,1,12,8.53
+2018,Ojas Banerjee,Punjab Kings,11,28,14,28.0,200.0,2,2,9,8.69
+2018,Amit Mishra,Punjab Kings,9,26,17,13.0,152.94,3,1,6,8.71
+2018,T Natarajan,Punjab Kings,10,21,19,4.2,110.53,2,1,12,11.15
+2018,Sarthak Kulkarni,Punjab Kings,8,11,12,5.5,91.67,1,0,10,9.25
+2018,Mohit Sharma,Punjab Kings,8,1,5,0.5,20.0,0,0,7,7.82
+2018,Sanju Samson,Rajasthan Royals,12,361,228,32.82,158.33,34,18,0,0.0
+2018,Ben Stokes,Rajasthan Royals,13,328,228,29.82,143.86,35,12,13,7.63
+2018,Vijay Shankar,Rajasthan Royals,12,318,224,45.43,141.96,34,10,2,10.3
+2018,Steve Smith,Rajasthan Royals,12,299,247,27.18,121.05,17,16,0,0.0
+2018,Jos Buttler,Rajasthan Royals,10,272,191,30.22,142.41,14,18,0,0.0
+2018,Pranav Dhillon,Rajasthan Royals,10,179,122,35.8,146.72,16,9,0,0.0
+2018,Jamal Ahmadzai,Rajasthan Royals,11,111,99,18.5,112.12,10,3,0,0.0
+2018,Tanmay Saxena,Rajasthan Royals,6,98,71,49.0,138.03,11,3,2,9.47
+2018,Ajinkya Rahane,Rajasthan Royals,12,89,72,9.89,123.61,6,4,0,0.0
+2018,Sandeep Sharma,Rajasthan Royals,13,62,40,20.67,155.0,7,3,17,7.51
+2018,Karan Shetty,Rajasthan Royals,12,34,34,11.33,100.0,3,1,18,6.68
+2018,Tejas Joshi,Rajasthan Royals,10,24,23,24.0,104.35,3,0,7,9.67
+2018,Jofra Archer,Rajasthan Royals,7,23,14,23.0,164.29,2,1,4,8.25
+2018,Pranav Reddy,Rajasthan Royals,11,11,10,5.5,110.0,1,0,7,10.2
+2018,Adam Zampa,Rajasthan Royals,3,0,0,0.0,0.0,0,0,5,6.77
+2018,Virat Kohli,Royal Challengers Bengaluru,12,514,340,57.11,151.18,44,26,0,0.0
+2018,AB de Villiers,Royal Challengers Bengaluru,9,408,238,51.0,171.43,31,27,0,0.0
+2018,Brendon McCullum,Royal Challengers Bengaluru,13,365,251,33.18,145.42,25,24,0,0.0
+2018,Kabir Reddy,Royal Challengers Bengaluru,11,131,113,16.38,115.93,9,6,0,0.0
+2018,Moeen Ali,Royal Challengers Bengaluru,9,128,87,25.6,147.13,12,5,6,10.11
+2018,Blair Tennant,Royal Challengers Bengaluru,11,117,90,19.5,130.0,12,4,0,0.0
+2018,Washington Sundar,Royal Challengers Bengaluru,10,98,93,16.33,105.38,11,1,12,7.68
+2018,Quinton de Kock,Royal Challengers Bengaluru,4,87,55,21.75,158.18,6,6,0,0.0
+2018,Aniket Bajwa,Royal Challengers Bengaluru,11,64,55,10.67,116.36,7,1,5,10.8
+2018,Yuzvendra Chahal,Royal Challengers Bengaluru,13,44,50,8.8,88.0,4,1,16,7.43
+2018,Mohammed Siraj,Royal Challengers Bengaluru,13,44,28,11.0,157.14,3,3,16,8.81
+2018,Gaurav Bose,Royal Challengers Bengaluru,8,8,6,8.0,133.33,0,1,9,9.4
+2018,Mihir Kulkarni,Royal Challengers Bengaluru,10,8,16,8.0,50.0,1,0,12,8.94
+2018,Aditya Banerjee,Royal Challengers Bengaluru,5,3,11,1.5,27.27,0,0,5,9.1
+2018,Pieter Erasmus,Royal Challengers Bengaluru,4,0,4,0.0,0.0,0,0,7,11.69
+2018,Shikhar Dhawan,Sunrisers Hyderabad,12,355,286,32.27,124.13,28,14,0,0.0
+2018,David Warner,Sunrisers Hyderabad,12,337,199,28.08,169.35,23,22,0,0.0
+2018,Kane Williamson,Sunrisers Hyderabad,10,192,143,21.33,134.27,18,7,0,0.0
+2018,Shakib Al Hasan,Sunrisers Hyderabad,10,143,119,17.88,120.17,14,5,12,8.34
+2018,Parthiv Patel,Sunrisers Hyderabad,8,133,100,22.17,133.0,12,8,0,0.0
+2018,Wriddhiman Saha,Sunrisers Hyderabad,10,133,86,14.78,154.65,17,5,0,0.0
+2018,Aaron Finch,Sunrisers Hyderabad,11,123,100,13.67,123.0,14,3,0,0.0
+2018,Yusuf Pathan,Sunrisers Hyderabad,9,121,98,13.44,123.47,8,7,7,10.56
+2018,Bhuvneshwar Kumar,Sunrisers Hyderabad,13,101,68,16.83,148.53,9,5,11,8.12
+2018,Shardul Thakur,Sunrisers Hyderabad,8,69,80,11.5,86.25,4,3,6,9.42
+2018,Pranav Rao,Sunrisers Hyderabad,11,63,55,21.0,114.55,3,3,8,9.15
+2018,Rashid Khan,Sunrisers Hyderabad,7,56,44,11.2,127.27,4,4,8,7.35
+2018,Kabir Dhillon,Sunrisers Hyderabad,11,16,24,4.0,66.67,0,1,10,8.91
+2018,Nikhil Saxena,Sunrisers Hyderabad,9,4,11,0.8,36.36,0,0,10,10.87
+2018,Lungi Ngidi,Sunrisers Hyderabad,2,4,10,4.0,40.0,0,0,1,8.47
+2019,Suresh Raina,Chennai Super Kings,14,345,239,28.75,144.35,35,14,0,0.0
+2019,Ambati Rayudu,Chennai Super Kings,14,277,247,27.7,112.15,22,11,0,0.0
+2019,Jamie Carver,Chennai Super Kings,9,263,176,32.88,149.43,23,13,0,0.0
+2019,MS Dhoni,Chennai Super Kings,13,232,176,19.33,131.82,15,16,0,0.0
+2019,Faf du Plessis,Chennai Super Kings,13,217,199,18.08,109.05,22,6,0,0.0
+2019,Ravindra Jadeja,Chennai Super Kings,12,173,153,15.73,113.07,20,4,15,9.58
+2019,Shane Watson,Chennai Super Kings,9,130,98,14.44,132.65,12,7,4,8.67
+2019,Harbhajan Singh,Chennai Super Kings,13,90,86,12.86,104.65,9,1,14,7.85
+2019,Harshal Patel,Chennai Super Kings,12,79,56,26.33,141.07,7,4,15,8.9
+2019,Dwayne Bravo,Chennai Super Kings,8,78,69,19.5,113.04,8,3,3,9.72
+2019,Deepak Chahar,Chennai Super Kings,13,63,52,12.6,121.15,5,3,9,9.06
+2019,Tiaan Meyer,Chennai Super Kings,1,17,19,17.0,89.47,2,0,0,0.0
+2019,Mark Wood,Chennai Super Kings,4,16,22,16.0,72.73,0,0,5,8.77
+2019,Imran Tahir,Chennai Super Kings,12,8,3,8.0,266.67,0,1,10,8.08
+2019,Rahul Chahar,Chennai Super Kings,7,0,3,0.0,0.0,0,0,2,9.67
+2019,Rishabh Pant,Delhi Capitals,11,350,216,38.89,162.04,27,22,0,0.0
+2019,Shreyas Iyer,Delhi Capitals,13,324,202,29.45,160.4,28,15,0,0.0
+2019,Shikhar Dhawan,Delhi Capitals,13,311,202,23.92,153.96,29,16,0,0.0
+2019,Abhishek Sharma,Delhi Capitals,9,248,164,31.0,151.22,26,10,3,10.33
+2019,Prithvi Shaw,Delhi Capitals,13,226,195,20.55,115.9,15,8,0,0.0
+2019,Liam Livingstone,Delhi Capitals,7,139,90,23.17,154.44,14,6,5,8.38
+2019,Harsh Hooda,Delhi Capitals,14,122,120,11.09,101.67,9,2,0,0.0
+2019,Kagiso Rabada,Delhi Capitals,13,121,98,13.44,123.47,11,6,11,9.06
+2019,Trent Boult,Delhi Capitals,12,92,78,18.4,117.95,11,2,14,7.1
+2019,Axar Patel,Delhi Capitals,7,86,67,14.33,128.36,5,7,3,8.44
+2019,Alzarri Joseph,Delhi Capitals,7,50,37,16.67,135.14,4,3,5,10.17
+2019,Lockie Ferguson,Delhi Capitals,12,35,34,5.83,102.94,4,2,11,7.98
+2019,Prasidh Krishna,Delhi Capitals,10,24,28,8.0,85.71,2,0,9,8.29
+2019,Avesh Khan,Delhi Capitals,10,22,17,4.4,129.41,1,2,15,8.98
+2019,Vihaan Chauhan,Delhi Capitals,3,6,10,2.0,60.0,1,0,0,0.0
+2019,Marcus Stoinis,Kolkata Knight Riders,9,382,243,127.33,157.2,36,17,5,8.27
+2019,Andre Russell,Kolkata Knight Riders,9,288,191,32.0,150.79,25,12,10,9.15
+2019,Shubman Gill,Kolkata Knight Riders,13,286,218,26.0,131.19,18,15,0,0.0
+2019,Rinku Singh,Kolkata Knight Riders,13,276,178,39.43,155.06,24,11,0,0.0
+2019,Sunil Narine,Kolkata Knight Riders,14,250,205,25.0,121.95,19,9,23,6.92
+2019,Rovman Powell,Kolkata Knight Riders,15,237,164,23.7,144.51,24,11,0,0.0
+2019,Lakshya Banerjee,Kolkata Knight Riders,13,182,137,18.2,132.85,20,7,0,0.0
+2019,Robin Uthappa,Kolkata Knight Riders,9,172,130,19.11,132.31,16,7,0,0.0
+2019,Dinesh Karthik,Kolkata Knight Riders,11,119,116,13.22,102.59,13,3,0,0.0
+2019,Piyush Chawla,Kolkata Knight Riders,12,74,58,24.67,127.59,7,3,10,8.3
+2019,Ishant Sharma,Kolkata Knight Riders,14,45,37,22.5,121.62,3,1,21,8.36
+2019,Kuldeep Yadav,Kolkata Knight Riders,15,22,24,5.5,91.67,2,0,19,7.78
+2019,Naveen Menon,Kolkata Knight Riders,12,21,26,10.5,80.77,2,0,16,7.95
+2019,Rohan Sinha,Kolkata Knight Riders,1,4,7,4.0,57.14,0,0,0,0.0
+2019,Harsh Kapoor,Kolkata Knight Riders,13,3,7,3.0,42.86,0,0,14,7.86
+2019,Pranav Tiwari,Kolkata Knight Riders,3,0,0,0.0,0.0,0,0,0,6.8
+2019,Suryakumar Yadav,Mumbai Indians,13,410,273,34.17,150.18,45,14,0,0.0
+2019,Quinton de Kock,Mumbai Indians,12,303,228,30.3,132.89,25,16,0,0.0
+2019,Hardik Pandya,Mumbai Indians,12,263,168,26.3,156.55,19,17,9,9.56
+2019,Rohit Sharma,Mumbai Indians,15,235,179,16.79,131.28,20,12,0,0.0
+2019,Yuvraj Singh,Mumbai Indians,7,212,157,42.4,135.03,20,8,2,11.28
+2019,Hemant Naik,Mumbai Indians,12,199,161,33.17,123.6,18,7,0,0.0
+2019,Jatin Kulkarni,Mumbai Indians,11,149,124,24.83,120.16,8,8,0,0.0
+2019,Ishan Kishan,Mumbai Indians,6,146,116,24.33,125.86,13,7,0,0.0
+2019,Krunal Pandya,Mumbai Indians,7,73,71,18.25,102.82,4,2,7,9.49
+2019,Anrich Nortje,Mumbai Indians,13,61,46,12.2,132.61,2,4,14,7.84
+2019,Liam Garrick,Mumbai Indians,5,58,42,58.0,138.1,3,4,1,10.25
+2019,Lasith Malinga,Mumbai Indians,13,57,59,11.4,96.61,6,2,16,7.2
+2019,Tim Southee,Mumbai Indians,11,54,45,27.0,120.0,6,1,11,8.37
+2019,Kieron Pollard,Mumbai Indians,3,18,19,9.0,94.74,0,2,2,7.75
+2019,Jasprit Bumrah,Mumbai Indians,14,15,19,7.5,78.95,1,0,18,7.91
+2019,Naveen Gupta,Mumbai Indians,10,11,8,5.5,137.5,2,0,7,7.88
+2019,Siddharth Dhillon,Mumbai Indians,1,0,0,0.0,0.0,0,0,0,0.0
+2019,Chris Gayle,Punjab Kings,16,454,292,32.43,155.48,43,22,0,0.0
+2019,David Miller,Punjab Kings,15,425,257,35.42,165.37,32,30,0,0.0
+2019,Nicholas Pooran,Punjab Kings,7,233,132,46.6,176.52,20,13,0,0.0
+2019,Mitchell Marsh,Punjab Kings,9,230,159,46.0,144.65,20,12,5,8.08
+2019,KL Rahul,Punjab Kings,11,204,153,20.4,133.33,20,8,0,0.0
+2019,Sam Curran,Punjab Kings,6,180,116,36.0,155.17,18,8,8,8.16
+2019,Manish Pandey,Punjab Kings,13,167,119,20.88,140.34,14,7,0,0.0
+2019,Ravichandran Ashwin,Punjab Kings,14,154,136,19.25,113.24,14,6,11,7.51
+2019,Murali Vijay,Punjab Kings,12,120,116,12.0,103.45,11,3,0,0.0
+2019,Amit Mishra,Punjab Kings,11,109,68,109.0,160.29,8,6,12,9.38
+2019,Umesh Yadav,Punjab Kings,10,71,72,17.75,98.61,5,3,4,9.26
+2019,Varun Chakravarthy,Punjab Kings,12,48,39,16.0,123.08,7,1,10,7.87
+2019,Arshdeep Singh,Punjab Kings,11,46,39,11.5,117.95,5,1,11,8.6
+2019,Mohammed Shami,Punjab Kings,10,44,41,11.0,107.32,3,2,10,9.26
+2019,Mohit Sharma,Punjab Kings,8,33,18,11.0,183.33,5,1,7,7.67
+2019,T Natarajan,Punjab Kings,6,12,11,12.0,109.09,1,0,5,8.91
+2019,Naman Ojha,Punjab Kings,1,9,8,9.0,112.5,1,0,0,0.0
+2019,Ojas Banerjee,Punjab Kings,4,8,14,8.0,57.14,1,0,1,8.0
+2019,Steve Smith,Rajasthan Royals,16,513,336,46.64,152.68,48,23,0,0.0
+2019,Ben Stokes,Rajasthan Royals,14,495,321,61.88,154.21,48,23,19,8.52
+2019,Ajinkya Rahane,Rajasthan Royals,15,353,237,27.15,148.95,37,16,0,0.0
+2019,Jos Buttler,Rajasthan Royals,10,338,190,37.56,177.89,33,17,0,0.0
+2019,Sanju Samson,Rajasthan Royals,14,312,232,24.0,134.48,34,11,0,0.0
+2019,Jamal Ahmadzai,Rajasthan Royals,14,190,153,14.62,124.18,17,9,0,0.0
+2019,Vijay Shankar,Rajasthan Royals,11,173,111,28.83,155.86,9,12,13,9.09
+2019,Pranav Dhillon,Rajasthan Royals,15,123,87,20.5,141.38,14,3,0,0.0
+2019,Riyan Parag,Rajasthan Royals,12,97,85,10.78,114.12,7,5,6,8.52
+2019,Karan Shetty,Rajasthan Royals,17,49,37,24.5,132.43,7,1,27,8.22
+2019,Sandeep Sharma,Rajasthan Royals,16,39,40,9.75,97.5,4,1,12,9.25
+2019,Tanmay Saxena,Rajasthan Royals,4,22,18,7.33,122.22,3,0,1,9.71
+2019,Pranav Reddy,Rajasthan Royals,15,18,24,6.0,75.0,1,0,16,9.29
+2019,Jofra Archer,Rajasthan Royals,7,18,11,18.0,163.64,0,2,11,8.15
+2019,Mustafizur Rahman,Rajasthan Royals,7,8,5,8.0,160.0,0,1,7,8.75
+2019,Virat Kohli,Royal Challengers Bengaluru,13,459,308,41.73,149.03,42,23,0,0.0
+2019,AB de Villiers,Royal Challengers Bengaluru,14,437,286,36.42,152.8,38,23,0,0.0
+2019,Shivam Dube,Royal Challengers Bengaluru,9,289,200,36.12,144.5,17,18,4,13.05
+2019,Moeen Ali,Royal Challengers Bengaluru,10,185,139,26.43,133.09,17,6,8,8.62
+2019,Mayank Agarwal,Royal Challengers Bengaluru,11,174,134,21.75,129.85,22,3,0,0.0
+2019,Washington Sundar,Royal Challengers Bengaluru,11,117,80,14.62,146.25,10,6,7,9.41
+2019,Hemant Shetty,Royal Challengers Bengaluru,12,112,90,12.44,124.44,11,5,0,0.0
+2019,Aniket Bajwa,Royal Challengers Bengaluru,8,105,65,35.0,161.54,8,6,5,8.64
+2019,Blair Tennant,Royal Challengers Bengaluru,13,76,61,7.6,124.59,6,4,0,0.0
+2019,Dale Steyn,Royal Challengers Bengaluru,12,58,55,14.5,105.45,8,1,11,9.67
+2019,Yuzvendra Chahal,Royal Challengers Bengaluru,13,35,38,5.0,92.11,4,0,15,7.89
+2019,Mohammed Siraj,Royal Challengers Bengaluru,14,28,28,9.33,100.0,1,1,11,8.51
+2019,Harsh Patel,Royal Challengers Bengaluru,5,25,28,6.25,89.29,3,0,0,0.0
+2019,Pieter Erasmus,Royal Challengers Bengaluru,6,15,9,15.0,166.67,2,0,5,8.55
+2019,Gaurav Bose,Royal Challengers Bengaluru,3,3,3,3.0,100.0,0,0,1,7.0
+2019,Aaron Finch,Sunrisers Hyderabad,14,381,256,38.1,148.83,26,24,0,0.0
+2019,Jonny Bairstow,Sunrisers Hyderabad,10,361,274,60.17,131.75,31,14,0,0.0
+2019,Yusuf Pathan,Sunrisers Hyderabad,14,327,231,32.7,141.56,28,15,8,9.35
+2019,Wriddhiman Saha,Sunrisers Hyderabad,9,268,180,38.29,148.89,26,11,0,0.0
+2019,Kane Williamson,Sunrisers Hyderabad,12,192,129,21.33,148.84,15,10,0,0.0
+2019,Parthiv Patel,Sunrisers Hyderabad,8,175,132,29.17,132.58,13,9,0,0.0
+2019,Aniket Chauhan,Sunrisers Hyderabad,8,133,119,26.6,111.76,15,3,0,0.0
+2019,Shakib Al Hasan,Sunrisers Hyderabad,6,76,64,19.0,118.75,6,3,5,8.26
+2019,David Warner,Sunrisers Hyderabad,12,75,66,7.5,113.64,6,3,0,0.0
+2019,Shardul Thakur,Sunrisers Hyderabad,11,67,56,9.57,119.64,4,3,20,7.52
+2019,Tejas Joshi,Sunrisers Hyderabad,10,38,18,19.0,211.11,5,2,7,9.02
+2019,Bhuvneshwar Kumar,Sunrisers Hyderabad,14,34,43,6.8,79.07,2,1,23,7.46
+2019,Mihir Kulkarni,Sunrisers Hyderabad,12,16,17,5.33,94.12,1,0,11,9.24
+2019,Pranav Rao,Sunrisers Hyderabad,12,13,10,13.0,130.0,2,0,11,9.58
+2019,Lungi Ngidi,Sunrisers Hyderabad,2,0,0,0.0,0.0,0,0,2,9.71
+2020,Suresh Raina,Chennai Super Kings,13,387,280,32.25,138.21,29,19,0,0.0
+2020,Faf du Plessis,Chennai Super Kings,16,334,263,23.86,127.0,26,16,0,0.0
+2020,Ruturaj Gaikwad,Chennai Super Kings,13,281,220,23.42,127.73,27,10,0,0.0
+2020,Ambati Rayudu,Chennai Super Kings,13,278,210,25.27,132.38,23,13,0,0.0
+2020,MS Dhoni,Chennai Super Kings,14,268,201,20.62,133.33,27,9,0,0.0
+2020,Ravindra Jadeja,Chennai Super Kings,14,238,163,34.0,146.01,24,10,14,9.24
+2020,Shane Watson,Chennai Super Kings,7,189,139,37.8,135.97,17,8,8,7.67
+2020,Piyush Chawla,Chennai Super Kings,16,81,66,13.5,122.73,6,3,15,8.06
+2020,Dwayne Bravo,Chennai Super Kings,9,56,52,9.33,107.69,5,2,10,6.74
+2020,Jamie Carver,Chennai Super Kings,6,56,55,11.2,101.82,3,3,0,0.0
+2020,Harbhajan Singh,Chennai Super Kings,15,51,58,6.38,87.93,3,2,12,8.07
+2020,Imran Tahir,Chennai Super Kings,12,42,26,21.0,161.54,4,2,18,7.28
+2020,Deepak Chahar,Chennai Super Kings,11,38,36,6.33,105.56,3,1,19,8.71
+2020,Mark Wood,Chennai Super Kings,8,26,24,8.67,108.33,2,1,10,7.46
+2020,Rahul Chahar,Chennai Super Kings,7,18,21,6.0,85.71,0,1,3,8.25
+2020,Tiaan Meyer,Chennai Super Kings,2,17,15,17.0,113.33,1,1,0,0.0
+2020,Rishabh Pant,Delhi Capitals,13,319,222,31.9,143.69,28,14,0,0.0
+2020,Axar Patel,Delhi Capitals,13,246,180,24.6,136.67,16,17,13,7.31
+2020,Shikhar Dhawan,Delhi Capitals,12,240,201,21.82,119.4,18,11,0,0.0
+2020,Steve Smith,Delhi Capitals,11,225,181,25.0,124.31,12,12,0,0.0
+2020,Liam Livingstone,Delhi Capitals,6,179,109,35.8,164.22,15,10,4,9.0
+2020,Ravichandran Ashwin,Delhi Capitals,10,173,156,28.83,110.9,10,7,8,8.21
+2020,Shreyas Iyer,Delhi Capitals,8,121,114,15.12,106.14,13,3,0,0.0
+2020,Prithvi Shaw,Delhi Capitals,11,93,83,11.62,112.05,7,3,0,0.0
+2020,Lockie Ferguson,Delhi Capitals,10,74,48,12.33,154.17,7,4,4,8.6
+2020,Ajinkya Rahane,Delhi Capitals,10,60,60,7.5,100.0,4,3,0,0.0
+2020,Avesh Khan,Delhi Capitals,11,46,38,23.0,121.05,2,2,7,8.26
+2020,Kagiso Rabada,Delhi Capitals,12,37,44,4.62,84.09,2,2,16,7.83
+2020,Alzarri Joseph,Delhi Capitals,10,28,33,14.0,84.85,3,0,13,8.03
+2020,Sarthak Kulkarni,Delhi Capitals,9,22,23,5.5,95.65,3,0,6,7.83
+2020,Prasidh Krishna,Delhi Capitals,6,11,9,5.5,122.22,2,0,8,8.31
+2020,Vihaan Chauhan,Delhi Capitals,2,2,7,1.0,28.57,0,0,0,0.0
+2020,Andre Russell,Kolkata Knight Riders,11,313,202,28.45,154.95,28,18,7,10.27
+2020,Shubman Gill,Kolkata Knight Riders,14,278,236,19.86,117.8,26,8,0,0.0
+2020,Dinesh Karthik,Kolkata Knight Riders,13,276,191,23.0,144.5,24,13,0,0.0
+2020,Rinku Singh,Kolkata Knight Riders,13,248,208,22.55,119.23,17,11,0,0.0
+2020,Sunil Narine,Kolkata Knight Riders,12,175,135,15.91,129.63,11,12,11,7.64
+2020,Rovman Powell,Kolkata Knight Riders,12,152,96,13.82,158.33,13,7,0,0.0
+2020,Lakshya Banerjee,Kolkata Knight Riders,10,126,93,18.0,135.48,14,5,0,0.0
+2020,Marcus Stoinis,Kolkata Knight Riders,6,115,102,23.0,112.75,9,3,2,9.18
+2020,Kuldeep Yadav,Kolkata Knight Riders,10,111,97,27.75,114.43,13,3,11,7.87
+2020,Pat Cummins,Kolkata Knight Riders,11,64,68,6.4,94.12,4,4,12,8.64
+2020,Naveen Menon,Kolkata Knight Riders,14,62,58,8.86,106.9,7,0,6,10.07
+2020,Siddharth Saxena,Kolkata Knight Riders,2,36,39,36.0,92.31,4,0,0,0.0
+2020,Varun Chakravarthy,Kolkata Knight Riders,12,31,40,6.2,77.5,1,0,7,8.7
+2020,Ishant Sharma,Kolkata Knight Riders,9,24,28,6.0,85.71,3,0,3,8.07
+2020,Harsh Kapoor,Kolkata Knight Riders,5,13,11,13.0,118.18,1,0,7,8.69
+2020,Hardik Pandya,Mumbai Indians,12,359,285,39.89,125.96,28,14,15,8.65
+2020,Suryakumar Yadav,Mumbai Indians,14,320,256,26.67,125.0,22,14,0,0.0
+2020,Kieron Pollard,Mumbai Indians,8,228,140,38.0,162.86,15,16,7,8.0
+2020,Quinton de Kock,Mumbai Indians,9,151,113,21.57,133.63,8,9,0,0.0
+2020,Rohit Sharma,Mumbai Indians,14,148,115,10.57,128.7,14,7,0,0.0
+2020,Ishan Kishan,Mumbai Indians,6,146,98,29.2,148.98,10,9,0,0.0
+2020,Jatin Kulkarni,Mumbai Indians,12,138,113,15.33,122.12,11,7,0,0.0
+2020,Krunal Pandya,Mumbai Indians,7,121,89,24.2,135.96,16,3,2,8.56
+2020,Trent Boult,Mumbai Indians,13,102,89,17.0,114.61,7,4,13,8.55
+2020,Hemant Naik,Mumbai Indians,10,88,84,14.67,104.76,9,2,0,0.0
+2020,Harshal Patel,Mumbai Indians,12,66,56,9.43,117.86,7,3,13,7.89
+2020,Tim Southee,Mumbai Indians,9,43,53,10.75,81.13,3,2,6,8.36
+2020,Jasprit Bumrah,Mumbai Indians,13,39,33,13.0,118.18,2,2,21,7.44
+2020,Anrich Nortje,Mumbai Indians,13,27,32,3.86,84.38,1,1,6,8.23
+2020,Naveen Gupta,Mumbai Indians,2,9,9,9.0,100.0,2,0,1,6.0
+2020,Chris Gayle,Punjab Kings,13,709,371,70.9,191.11,62,44,0,0.0
+2020,Glenn Maxwell,Punjab Kings,5,250,150,83.33,166.67,23,14,2,11.64
+2020,Shimron Hetmyer,Punjab Kings,13,217,158,24.11,137.34,25,7,0,0.0
+2020,KL Rahul,Punjab Kings,12,196,152,17.82,128.95,19,8,0,0.0
+2020,Murali Vijay,Punjab Kings,13,142,104,17.75,136.54,18,4,0,0.0
+2020,Mitchell Marsh,Punjab Kings,5,122,113,30.5,107.96,5,7,2,8.96
+2020,Umesh Yadav,Punjab Kings,10,104,75,20.8,138.67,12,3,12,9.61
+2020,Nicholas Pooran,Punjab Kings,8,101,68,14.43,148.53,5,7,0,0.0
+2020,Manish Pandey,Punjab Kings,10,92,68,10.22,135.29,9,3,0,0.0
+2020,Mohammed Shami,Punjab Kings,11,76,58,12.67,131.03,7,3,15,7.8
+2020,Naman Ojha,Punjab Kings,3,74,48,74.0,154.17,7,3,0,0.0
+2020,Sam Curran,Punjab Kings,10,63,58,12.6,108.62,6,2,14,8.67
+2020,Mohit Sharma,Punjab Kings,11,56,45,14.0,124.44,4,3,9,8.62
+2020,Arshdeep Singh,Punjab Kings,10,32,32,32.0,100.0,2,1,11,10.93
+2020,T Natarajan,Punjab Kings,9,24,29,8.0,82.76,1,1,13,8.69
+2020,Amit Mishra,Punjab Kings,11,12,20,3.0,60.0,0,0,16,6.94
+2020,Sanju Samson,Rajasthan Royals,12,389,282,43.22,137.94,38,16,0,0.0
+2020,Jos Buttler,Rajasthan Royals,11,386,239,48.25,161.51,29,22,0,0.0
+2020,Robin Uthappa,Rajasthan Royals,11,318,208,39.75,152.88,33,15,0,0.0
+2020,David Miller,Rajasthan Royals,15,282,187,23.5,150.8,30,11,0,0.0
+2020,Ben Stokes,Rajasthan Royals,7,236,151,78.67,156.29,27,8,12,8.73
+2020,Yashasvi Jaiswal,Rajasthan Royals,13,187,165,18.7,113.33,16,6,0,0.0
+2020,Chris Morris,Rajasthan Royals,8,133,84,26.6,158.33,8,9,13,7.17
+2020,Jamal Ahmadzai,Rajasthan Royals,15,102,76,10.2,134.21,3,8,0,0.0
+2020,Shivam Dube,Rajasthan Royals,7,89,69,14.83,128.99,12,3,4,9.35
+2020,Karan Shetty,Rajasthan Royals,15,84,52,14.0,161.54,12,3,21,9.25
+2020,Pranav Dhillon,Rajasthan Royals,7,62,37,20.67,167.57,2,5,0,0.0
+2020,Sandeep Sharma,Rajasthan Royals,15,55,43,13.75,127.91,5,2,18,7.6
+2020,Ravi Bishnoi,Rajasthan Royals,15,51,31,25.5,164.52,4,3,21,8.5
+2020,Vijay Shankar,Rajasthan Royals,6,44,29,22.0,151.72,4,3,4,8.38
+2020,Riyan Parag,Rajasthan Royals,4,11,10,5.5,110.0,2,0,1,14.91
+2020,Jofra Archer,Rajasthan Royals,3,3,8,3.0,37.5,0,0,5,7.36
+2020,Adam Zampa,Rajasthan Royals,1,0,0,0.0,0.0,0,0,2,9.75
+2020,AB de Villiers,Royal Challengers Bengaluru,16,613,382,51.08,160.47,48,35,0,0.0
+2020,Virat Kohli,Royal Challengers Bengaluru,16,448,299,32.0,149.83,44,23,0,0.0
+2020,Shahbaz Ahmed,Royal Challengers Bengaluru,11,258,220,32.25,117.27,25,8,5,7.15
+2020,Mayank Agarwal,Royal Challengers Bengaluru,15,245,176,24.5,139.2,25,10,0,0.0
+2020,Blair Tennant,Royal Challengers Bengaluru,12,216,150,27.0,144.0,18,12,0,0.0
+2020,Moeen Ali,Royal Challengers Bengaluru,13,214,154,35.67,138.96,20,7,14,8.88
+2020,Washington Sundar,Royal Challengers Bengaluru,12,90,73,12.86,123.29,5,6,12,9.36
+2020,Dale Steyn,Royal Challengers Bengaluru,15,88,72,22.0,122.22,7,3,20,8.35
+2020,Hemant Shetty,Royal Challengers Bengaluru,8,87,68,14.5,127.94,9,3,0,0.0
+2020,Harsh Patel,Royal Challengers Bengaluru,2,72,50,36.0,144.0,5,4,0,0.0
+2020,Yuzvendra Chahal,Royal Challengers Bengaluru,15,62,43,20.67,144.19,5,3,18,7.1
+2020,Mohammed Siraj,Royal Challengers Bengaluru,15,16,15,5.33,106.67,0,2,18,9.42
+2020,Aniket Bajwa,Royal Challengers Bengaluru,14,12,13,4.0,92.31,2,0,15,7.58
+2020,Pieter Erasmus,Royal Challengers Bengaluru,6,9,7,9.0,128.57,1,0,10,6.84
+2020,Gaurav Bose,Royal Challengers Bengaluru,6,1,5,1.0,20.0,0,0,6,8.71
+2020,Abhishek Sharma,Sunrisers Hyderabad,12,562,402,62.44,139.8,41,31,9,8.94
+2020,David Warner,Sunrisers Hyderabad,17,451,265,30.07,170.19,31,33,0,0.0
+2020,Jonny Bairstow,Sunrisers Hyderabad,12,322,234,40.25,137.61,24,17,0,0.0
+2020,Kane Williamson,Sunrisers Hyderabad,17,281,217,28.1,129.49,27,9,0,0.0
+2020,Aniket Chauhan,Sunrisers Hyderabad,13,234,176,39.0,132.95,18,13,0,0.0
+2020,Aaron Finch,Sunrisers Hyderabad,13,186,150,20.67,124.0,15,7,0,0.0
+2020,Rahul Tewatia,Sunrisers Hyderabad,10,155,115,31.0,134.78,10,8,11,7.99
+2020,Wriddhiman Saha,Sunrisers Hyderabad,11,127,101,18.14,125.74,11,6,0,0.0
+2020,Bhuvneshwar Kumar,Sunrisers Hyderabad,16,97,80,24.25,121.25,8,4,20,7.73
+2020,Parthiv Patel,Sunrisers Hyderabad,7,77,71,15.4,108.45,10,1,0,0.0
+2020,Shardul Thakur,Sunrisers Hyderabad,11,20,30,2.5,66.67,2,0,15,8.4
+2020,Pranav Rao,Sunrisers Hyderabad,14,19,17,9.5,111.76,1,1,11,8.1
+2020,Tejas Joshi,Sunrisers Hyderabad,12,14,18,4.67,77.78,0,1,13,9.01
+2020,Mihir Kulkarni,Sunrisers Hyderabad,13,12,15,6.0,80.0,2,0,15,8.66
+2020,Rashid Khan,Sunrisers Hyderabad,6,11,14,3.67,78.57,2,0,11,7.41
+2020,Lungi Ngidi,Sunrisers Hyderabad,3,0,0,0.0,0.0,0,0,2,11.33
+2021,Faf du Plessis,Chennai Super Kings,15,598,436,54.36,137.16,55,24,0,0.0
+2021,MS Dhoni,Chennai Super Kings,10,442,283,63.14,156.18,38,25,0,0.0
+2021,Suresh Raina,Chennai Super Kings,15,276,211,21.23,130.81,24,10,0,0.0
+2021,Ambati Rayudu,Chennai Super Kings,11,213,167,30.43,127.54,18,9,0,0.0
+2021,Robin Uthappa,Chennai Super Kings,6,189,132,47.25,143.18,16,10,0,0.0
+2021,Ravindra Jadeja,Chennai Super Kings,10,139,85,23.17,163.53,14,7,11,6.69
+2021,Ruturaj Gaikwad,Chennai Super Kings,13,134,93,11.17,144.09,7,9,0,0.0
+2021,Dwayne Bravo,Chennai Super Kings,10,122,94,13.56,129.79,10,5,8,8.78
+2021,Jamie Carver,Chennai Super Kings,9,84,50,21.0,168.0,9,4,0,0.0
+2021,Moeen Ali,Chennai Super Kings,8,80,69,26.67,115.94,6,3,10,6.63
+2021,Arjun Kulkarni,Chennai Super Kings,13,65,40,21.67,162.5,7,4,12,8.0
+2021,Deepak Chahar,Chennai Super Kings,15,44,43,11.0,102.33,2,2,19,9.09
+2021,Harsh Deshmukh,Chennai Super Kings,8,39,26,39.0,150.0,4,0,9,7.9
+2021,Imran Tahir,Chennai Super Kings,10,31,26,10.33,119.23,1,2,8,8.14
+2021,Mark Wood,Chennai Super Kings,11,26,22,6.5,118.18,2,1,18,9.71
+2021,Rahul Chahar,Chennai Super Kings,12,21,16,21.0,131.25,1,1,6,8.78
+2021,Shikhar Dhawan,Delhi Capitals,16,389,268,32.42,145.15,38,18,0,0.0
+2021,Steve Smith,Delhi Capitals,11,354,243,35.4,145.68,30,18,0,0.0
+2021,Rishabh Pant,Delhi Capitals,15,282,194,21.69,145.36,18,18,0,0.0
+2021,Ajinkya Rahane,Delhi Capitals,11,264,176,26.4,150.0,26,13,0,0.0
+2021,Axar Patel,Delhi Capitals,14,256,222,21.33,115.32,21,7,16,7.82
+2021,Ravichandran Ashwin,Delhi Capitals,10,178,140,59.33,127.14,16,6,8,6.56
+2021,Shreyas Iyer,Delhi Capitals,15,176,149,13.54,118.12,16,5,0,0.0
+2021,Kagiso Rabada,Delhi Capitals,13,139,98,23.17,141.84,18,4,19,7.45
+2021,Liam Livingstone,Delhi Capitals,7,136,90,34.0,151.11,13,7,3,8.12
+2021,Prithvi Shaw,Delhi Capitals,12,130,114,14.44,114.04,14,4,0,0.0
+2021,Lockie Ferguson,Delhi Capitals,14,35,44,11.67,79.55,3,1,17,7.3
+2021,Karan Shetty,Delhi Capitals,8,34,31,11.33,109.68,3,1,15,6.95
+2021,Prasidh Krishna,Delhi Capitals,10,31,39,31.0,79.49,3,1,13,7.73
+2021,Vihaan Chauhan,Delhi Capitals,1,14,22,14.0,63.64,1,0,0,0.0
+2021,Avesh Khan,Delhi Capitals,12,6,8,2.0,75.0,1,0,9,8.45
+2021,Alzarri Joseph,Delhi Capitals,7,1,5,1.0,20.0,0,0,5,8.12
+2021,Rinku Singh,Kolkata Knight Riders,16,489,341,44.45,143.4,36,31,0,0.0
+2021,Andre Russell,Kolkata Knight Riders,11,358,254,44.75,140.94,30,18,3,7.96
+2021,Shubman Gill,Kolkata Knight Riders,17,326,259,23.29,125.87,34,13,0,0.0
+2021,Rovman Powell,Kolkata Knight Riders,14,310,204,44.29,151.96,28,16,0,0.0
+2021,Dinesh Karthik,Kolkata Knight Riders,12,300,237,30.0,126.58,24,13,0,0.0
+2021,Sunil Narine,Kolkata Knight Riders,11,254,163,36.29,155.83,26,11,7,7.71
+2021,Marcus Stoinis,Kolkata Knight Riders,6,162,114,40.5,142.11,13,9,4,9.93
+2021,Lakshya Banerjee,Kolkata Knight Riders,13,74,65,14.8,113.85,7,2,0,0.0
+2021,Siddharth Saxena,Kolkata Knight Riders,5,73,57,73.0,128.07,9,2,0,0.0
+2021,Shakib Al Hasan,Kolkata Knight Riders,6,72,60,24.0,120.0,5,5,9,7.44
+2021,Pat Cummins,Kolkata Knight Riders,12,45,28,45.0,160.71,4,3,7,8.97
+2021,Varun Chakravarthy,Kolkata Knight Riders,14,38,41,38.0,92.68,4,1,13,7.29
+2021,Kuldeep Yadav,Kolkata Knight Riders,12,25,25,8.33,100.0,3,0,10,6.94
+2021,Naveen Menon,Kolkata Knight Riders,11,18,13,18.0,138.46,4,0,5,9.75
+2021,Harbhajan Singh,Kolkata Knight Riders,12,11,12,2.75,91.67,0,1,21,8.23
+2021,Venkatesh Iyer,Kolkata Knight Riders,3,7,10,2.33,70.0,1,0,2,6.83
+2021,Ishant Sharma,Kolkata Knight Riders,7,5,4,5.0,125.0,1,0,8,6.71
+2021,Harsh Kapoor,Kolkata Knight Riders,5,1,3,1.0,33.33,0,0,3,7.31
+2021,Suryakumar Yadav,Mumbai Indians,14,424,318,42.4,133.33,40,18,0,0.0
+2021,Rohit Sharma,Mumbai Indians,12,382,269,38.2,142.01,30,18,0,0.0
+2021,Ishan Kishan,Mumbai Indians,9,240,221,34.29,108.6,17,10,0,0.0
+2021,Hardik Pandya,Mumbai Indians,10,171,156,21.38,109.62,16,5,5,8.39
+2021,Krunal Pandya,Mumbai Indians,8,80,61,16.0,131.15,8,2,10,8.14
+2021,Jatin Kulkarni,Mumbai Indians,11,80,95,13.33,84.21,5,1,0,0.0
+2021,Hemant Naik,Mumbai Indians,13,68,62,11.33,109.68,6,3,0,0.0
+2021,Trent Boult,Mumbai Indians,12,62,38,31.0,163.16,6,3,15,8.51
+2021,Kieron Pollard,Mumbai Indians,7,60,63,12.0,95.24,6,1,6,8.32
+2021,Harshal Patel,Mumbai Indians,8,57,32,57.0,178.12,8,2,9,7.11
+2021,Quinton de Kock,Mumbai Indians,8,55,47,7.86,117.02,6,2,0,0.0
+2021,Marco Jansen,Mumbai Indians,6,52,43,17.33,120.93,7,0,6,8.68
+2021,Piyush Chawla,Mumbai Indians,9,30,24,6.0,125.0,5,0,8,8.1
+2021,Tim Southee,Mumbai Indians,6,26,21,26.0,123.81,3,1,1,6.56
+2021,Anrich Nortje,Mumbai Indians,9,18,15,9.0,120.0,3,0,9,7.75
+2021,Jasprit Bumrah,Mumbai Indians,12,6,7,6.0,85.71,0,0,15,7.37
+2021,KL Rahul,Punjab Kings,12,319,263,29.0,121.29,33,9,0,0.0
+2021,Shimron Hetmyer,Punjab Kings,13,279,199,23.25,140.2,21,16,0,0.0
+2021,Nicholas Pooran,Punjab Kings,7,211,168,35.17,125.6,19,9,0,0.0
+2021,Murali Vijay,Punjab Kings,14,200,156,16.67,128.21,19,8,0,0.0
+2021,Manish Pandey,Punjab Kings,13,174,156,14.5,111.54,11,12,0,0.0
+2021,Chris Gayle,Punjab Kings,13,152,123,11.69,123.58,11,8,0,0.0
+2021,Glenn Maxwell,Punjab Kings,6,142,102,28.4,139.22,17,5,4,8.82
+2021,Jason Holder,Punjab Kings,6,118,84,23.6,140.48,15,4,5,10.35
+2021,Amit Mishra,Punjab Kings,12,107,105,11.89,101.9,3,7,15,8.13
+2021,Sam Curran,Punjab Kings,8,102,80,17.0,127.5,9,5,6,8.4
+2021,Umesh Yadav,Punjab Kings,10,59,61,8.43,96.72,4,3,6,8.83
+2021,Mohammed Shami,Punjab Kings,11,44,42,11.0,104.76,4,1,11,8.29
+2021,Arshdeep Singh,Punjab Kings,12,23,22,4.6,104.55,2,0,16,7.49
+2021,Mohit Sharma,Punjab Kings,10,9,15,2.25,60.0,0,0,7,7.97
+2021,T Natarajan,Punjab Kings,7,8,6,8.0,133.33,1,0,7,8.12
+2021,Jamal Ahmadzai,Rajasthan Royals,12,354,230,39.33,153.91,34,15,0,0.0
+2021,David Miller,Rajasthan Royals,11,282,210,28.2,134.29,22,13,0,0.0
+2021,Sanju Samson,Rajasthan Royals,11,240,172,21.82,139.53,20,12,0,0.0
+2021,Jos Buttler,Rajasthan Royals,6,201,149,40.2,134.9,13,10,0,0.0
+2021,Pranav Dhillon,Rajasthan Royals,9,176,132,29.33,133.33,20,6,0,0.0
+2021,Ben Stokes,Rajasthan Royals,10,168,118,21.0,142.37,16,8,11,7.16
+2021,Yashasvi Jaiswal,Rajasthan Royals,10,109,104,12.11,104.81,8,4,0,0.0
+2021,Chris Morris,Rajasthan Royals,6,82,56,41.0,146.43,7,4,5,9.06
+2021,Shivam Dube,Rajasthan Royals,6,60,59,12.0,101.69,3,3,3,10.55
+2021,Jofra Archer,Rajasthan Royals,5,49,39,12.25,125.64,6,1,9,8.44
+2021,Vijay Shankar,Rajasthan Royals,6,47,51,7.83,92.16,3,1,7,8.43
+2021,Kunal Menon,Rajasthan Royals,10,45,44,7.5,102.27,5,1,9,7.23
+2021,Riyan Parag,Rajasthan Royals,3,42,34,14.0,123.53,3,2,0,9.0
+2021,Gaurav Bose,Rajasthan Royals,11,39,42,19.5,92.86,4,1,3,10.85
+2021,Sandeep Sharma,Rajasthan Royals,13,25,31,25.0,80.65,2,0,10,8.19
+2021,Ravi Bishnoi,Rajasthan Royals,12,24,31,6.0,77.42,3,0,21,7.83
+2021,Adam Zampa,Rajasthan Royals,2,6,5,6.0,120.0,1,0,2,10.0
+2021,AB de Villiers,Royal Challengers Bengaluru,12,435,291,39.55,149.48,36,24,0,0.0
+2021,Shahbaz Ahmed,Royal Challengers Bengaluru,11,226,176,25.11,128.41,20,8,7,9.0
+2021,Blair Tennant,Royal Challengers Bengaluru,12,210,170,21.0,123.53,15,10,0,0.0
+2021,Harsh Patel,Royal Challengers Bengaluru,8,190,162,31.67,117.28,13,9,0,0.0
+2021,Mitchell Marsh,Royal Challengers Bengaluru,10,189,145,21.0,130.34,16,10,6,8.68
+2021,Virat Kohli,Royal Challengers Bengaluru,11,116,76,11.6,152.63,4,9,0,0.0
+2021,Mohammed Siraj,Royal Challengers Bengaluru,12,103,92,20.6,111.96,8,4,12,8.23
+2021,Hemant Shetty,Royal Challengers Bengaluru,10,74,67,9.25,110.45,4,3,0,0.0
+2021,Rajat Patidar,Royal Challengers Bengaluru,12,68,70,6.8,97.14,6,2,0,0.0
+2021,Wanindu Hasaranga,Royal Challengers Bengaluru,9,57,51,9.5,111.76,7,0,11,7.93
+2021,Yuzvendra Chahal,Royal Challengers Bengaluru,13,46,35,9.2,131.43,3,4,16,8.21
+2021,Josh Hazlewood,Royal Challengers Bengaluru,8,38,49,9.5,77.55,2,1,6,7.78
+2021,Hemant Gupta,Royal Challengers Bengaluru,13,22,33,5.5,66.67,1,0,9,8.28
+2021,Pieter Erasmus,Royal Challengers Bengaluru,2,0,1,0.0,0.0,0,0,2,9.6
+2021,David Warner,Sunrisers Hyderabad,14,550,359,55.0,153.2,44,31,0,0.0
+2021,Aaron Finch,Sunrisers Hyderabad,13,280,217,28.0,129.03,20,15,0,0.0
+2021,Kane Williamson,Sunrisers Hyderabad,15,243,247,17.36,98.38,27,7,0,0.0
+2021,Shardul Thakur,Sunrisers Hyderabad,12,196,149,39.2,131.54,23,5,14,7.12
+2021,Wriddhiman Saha,Sunrisers Hyderabad,11,150,122,15.0,122.95,13,6,0,0.0
+2021,Bhuvneshwar Kumar,Sunrisers Hyderabad,15,149,117,37.25,127.35,15,3,17,7.56
+2021,Jonny Bairstow,Sunrisers Hyderabad,10,141,151,20.14,93.38,11,5,0,0.0
+2021,Rahul Tewatia,Sunrisers Hyderabad,10,116,94,19.33,123.4,12,5,7,7.98
+2021,Rashid Khan,Sunrisers Hyderabad,3,103,75,103.0,137.33,12,3,4,7.67
+2021,Aniket Chauhan,Sunrisers Hyderabad,12,85,88,9.44,96.59,5,4,0,0.0
+2021,Abhishek Sharma,Sunrisers Hyderabad,10,69,70,7.67,98.57,4,3,4,7.84
+2021,Tejas Joshi,Sunrisers Hyderabad,10,25,23,8.33,108.7,4,0,21,7.06
+2021,Mihir Kulkarni,Sunrisers Hyderabad,15,19,26,9.5,73.08,2,0,15,8.79
+2021,Pranav Rao,Sunrisers Hyderabad,11,14,9,7.0,155.56,2,0,8,8.06
+2021,Lungi Ngidi,Sunrisers Hyderabad,4,12,16,12.0,75.0,0,0,3,9.8
+2022,Robin Uthappa,Chennai Super Kings,9,320,222,53.33,144.14,25,15,0,0.0
+2022,Ruturaj Gaikwad,Chennai Super Kings,9,278,201,39.71,138.31,27,10,0,0.0
+2022,MS Dhoni,Chennai Super Kings,6,242,135,48.4,179.26,21,15,0,0.0
+2022,Ajinkya Rahane,Chennai Super Kings,8,198,150,33.0,132.0,22,6,0,0.0
+2022,Ambati Rayudu,Chennai Super Kings,10,195,137,32.5,142.34,20,8,0,0.0
+2022,Jamie Carver,Chennai Super Kings,11,176,113,44.0,155.75,16,9,0,0.0
+2022,Ravindra Jadeja,Chennai Super Kings,11,161,141,17.89,114.18,14,6,18,8.06
+2022,Moeen Ali,Chennai Super Kings,8,112,90,28.0,124.44,9,5,4,9.83
+2022,Dwayne Bravo,Chennai Super Kings,9,55,53,7.86,103.77,4,2,6,9.35
+2022,Deepak Chahar,Chennai Super Kings,11,35,39,7.0,89.74,2,1,12,9.21
+2022,Maheesh Theekshana,Chennai Super Kings,3,32,31,32.0,103.23,2,1,2,7.17
+2022,Harsh Deshmukh,Chennai Super Kings,11,23,26,11.5,88.46,3,0,16,9.28
+2022,Devon Conway,Chennai Super Kings,3,18,21,6.0,85.71,2,0,0,0.0
+2022,Mark Wood,Chennai Super Kings,6,17,19,5.67,89.47,0,1,5,8.79
+2022,Matheesha Pathirana,Chennai Super Kings,7,5,6,2.5,83.33,0,0,4,9.0
+2022,Rahul Chahar,Chennai Super Kings,9,0,2,0.0,0.0,0,0,6,9.17
+2022,Tiaan Meyer,Chennai Super Kings,1,0,0,0.0,0.0,0,0,0,0.0
+2022,Rishabh Pant,Delhi Capitals,11,494,289,61.75,170.93,40,30,0,0.0
+2022,David Warner,Delhi Capitals,12,282,213,28.2,132.39,21,14,0,0.0
+2022,Cooper Garrick,Delhi Capitals,10,233,157,33.29,148.41,17,13,0,0.0
+2022,Axar Patel,Delhi Capitals,11,230,182,46.0,126.37,17,7,17,7.2
+2022,Liam Livingstone,Delhi Capitals,11,207,146,25.88,141.78,12,13,9,9.91
+2022,Jatin Kulkarni,Delhi Capitals,10,102,87,14.57,117.24,9,4,0,0.0
+2022,Prithvi Shaw,Delhi Capitals,12,101,80,14.43,126.25,10,4,0,0.0
+2022,Sherfane Rutherford,Delhi Capitals,3,44,28,44.0,157.14,4,2,0,11.25
+2022,Kuldeep Yadav,Delhi Capitals,10,40,36,10.0,111.11,5,1,13,7.62
+2022,Vihaan Chauhan,Delhi Capitals,2,37,36,18.5,102.78,4,2,0,0.0
+2022,Avesh Khan,Delhi Capitals,12,16,15,5.33,106.67,1,1,15,8.52
+2022,Prasidh Krishna,Delhi Capitals,8,8,6,8.0,133.33,0,1,4,9.13
+2022,Mustafizur Rahman,Delhi Capitals,9,2,4,2.0,50.0,0,0,14,8.89
+2022,Karan Shetty,Delhi Capitals,9,1,3,0.5,33.33,0,0,12,7.81
+2022,Alzarri Joseph,Delhi Capitals,2,0,0,0.0,0.0,0,0,1,8.0
+2022,Shubman Gill,Gujarat Titans,12,272,174,22.67,156.32,25,14,0,0.0
+2022,David Miller,Gujarat Titans,12,235,172,19.58,136.63,18,13,0,0.0
+2022,Sai Sudharsan,Gujarat Titans,11,209,147,23.22,142.18,23,7,0,0.0
+2022,Romario Shepherd,Gujarat Titans,10,174,161,17.4,108.07,16,5,2,9.5
+2022,Rashid Khan,Gujarat Titans,12,157,107,19.62,146.73,9,12,18,7.29
+2022,Rahmanullah Gurbaz,Gujarat Titans,8,131,107,21.83,122.43,10,5,0,0.0
+2022,Mayank Agarwal,Gujarat Titans,7,127,94,21.17,135.11,12,5,0,0.0
+2022,Hardik Pandya,Gujarat Titans,10,124,84,12.4,147.62,8,8,5,10.03
+2022,Washington Sundar,Gujarat Titans,7,97,63,16.17,153.97,8,5,6,8.71
+2022,Mohammed Shami,Gujarat Titans,12,95,91,11.88,104.4,8,5,7,9.16
+2022,Wriddhiman Saha,Gujarat Titans,4,71,57,23.67,124.56,2,5,0,0.0
+2022,Mihir Kulkarni,Gujarat Titans,10,45,41,15.0,109.76,7,0,3,10.33
+2022,Lockie Ferguson,Gujarat Titans,4,28,33,28.0,84.85,3,0,6,11.23
+2022,Yash Dayal,Gujarat Titans,4,26,32,26.0,81.25,0,1,5,5.14
+2022,Naveen Menon,Gujarat Titans,9,9,10,3.0,90.0,1,0,6,7.74
+2022,Shreyas Iyer,Kolkata Knight Riders,13,469,338,46.9,138.76,39,21,0,0.0
+2022,Nikhil Gupta,Kolkata Knight Riders,11,330,210,47.14,157.14,28,15,0,0.0
+2022,Rinku Singh,Kolkata Knight Riders,12,259,173,37.0,149.71,24,10,0,0.0
+2022,Arjun Patel,Kolkata Knight Riders,13,222,164,22.2,135.37,20,8,0,0.0
+2022,Andre Russell,Kolkata Knight Riders,10,205,117,25.62,175.21,19,12,5,9.96
+2022,Rovman Powell,Kolkata Knight Riders,11,183,115,26.14,159.13,13,12,0,0.0
+2022,Sunil Narine,Kolkata Knight Riders,10,113,86,14.12,131.4,7,6,10,8.94
+2022,Pat Cummins,Kolkata Knight Riders,12,77,65,12.83,118.46,8,3,16,7.34
+2022,Aarav Naik,Kolkata Knight Riders,3,74,65,24.67,113.85,6,3,0,0.0
+2022,Ishant Sharma,Kolkata Knight Riders,11,56,40,18.67,140.0,5,2,11,9.18
+2022,Varun Chakravarthy,Kolkata Knight Riders,9,56,31,56.0,180.65,8,1,9,8.74
+2022,Harsh Kapoor,Kolkata Knight Riders,10,37,25,18.5,148.0,5,2,13,8.35
+2022,Venkatesh Iyer,Kolkata Knight Riders,3,26,17,13.0,152.94,4,0,1,12.17
+2022,Hemant Zaveri,Kolkata Knight Riders,9,24,14,8.0,171.43,3,1,8,8.87
+2022,Arjun Bajwa,Kolkata Knight Riders,4,13,21,6.5,61.9,0,1,3,8.4
+2022,Marcus Stoinis,Kolkata Knight Riders,2,9,8,4.5,112.5,1,0,1,11.8
+2022,Krunal Pandya,Lucknow Super Giants,10,324,200,46.29,162.0,38,12,14,7.46
+2022,KL Rahul,Lucknow Super Giants,9,294,218,42.0,134.86,27,10,0,0.0
+2022,Johan Meyer,Lucknow Super Giants,10,280,189,28.0,148.15,22,16,0,0.0
+2022,Quinton de Kock,Lucknow Super Giants,7,240,162,40.0,148.15,28,6,0,0.0
+2022,Lakshya Zaveri,Lucknow Super Giants,11,203,147,29.0,138.1,20,8,0,0.0
+2022,Karan Sethi,Lucknow Super Giants,10,161,142,23.0,113.38,16,5,0,0.0
+2022,Kunal Yadav,Lucknow Super Giants,11,118,104,19.67,113.46,11,2,0,0.0
+2022,Aditya Shetty,Lucknow Super Giants,5,96,66,48.0,145.45,10,4,3,10.38
+2022,Dev Rawat,Lucknow Super Giants,5,29,25,9.67,116.0,2,2,3,9.43
+2022,Dev Dhillon,Lucknow Super Giants,10,15,15,7.5,100.0,1,1,12,7.89
+2022,Arjun Nair,Lucknow Super Giants,4,14,15,14.0,93.33,1,0,3,10.0
+2022,Lachlan Whitfield,Lucknow Super Giants,9,6,5,6.0,120.0,1,0,6,9.19
+2022,Arjun Kulkarni,Lucknow Super Giants,10,1,3,0.5,33.33,0,0,7,8.83
+2022,Hemant Saxena,Lucknow Super Giants,4,1,3,1.0,33.33,0,0,2,10.75
+2022,Dilan Pathmasiri,Lucknow Super Giants,6,0,0,0.0,0.0,0,0,4,11.35
+2022,Suryakumar Yadav,Mumbai Indians,10,397,277,66.17,143.32,35,18,0,0.0
+2022,Rohit Sharma,Mumbai Indians,10,230,167,28.75,137.72,22,8,0,0.0
+2022,Kieron Pollard,Mumbai Indians,9,192,142,27.43,135.21,19,9,7,10.05
+2022,Ishan Kishan,Mumbai Indians,9,177,132,22.12,134.09,23,3,0,0.0
+2022,Tilak Varma,Mumbai Indians,12,175,147,17.5,119.05,14,9,0,0.0
+2022,Tim David,Mumbai Indians,8,149,81,29.8,183.95,10,12,2,11.0
+2022,Marco Jansen,Mumbai Indians,6,126,91,42.0,138.46,9,6,9,9.36
+2022,Dewald Brevis,Mumbai Indians,7,124,92,20.67,134.78,11,5,0,0.0
+2022,Tristan Stubbs,Mumbai Indians,5,91,73,30.33,124.66,2,5,0,0.0
+2022,Harshal Patel,Mumbai Indians,11,63,55,15.75,114.55,6,2,15,7.94
+2022,Hemant Naik,Mumbai Indians,7,48,45,16.0,106.67,2,2,0,0.0
+2022,Jasprit Bumrah,Mumbai Indians,10,21,24,7.0,87.5,1,1,5,7.93
+2022,Tim Southee,Mumbai Indians,4,19,16,9.5,118.75,0,1,6,7.85
+2022,Piyush Chawla,Mumbai Indians,8,18,23,9.0,78.26,2,0,6,7.54
+2022,Kunal Pillai,Mumbai Indians,8,7,7,3.5,100.0,1,0,5,8.59
+2022,Anrich Nortje,Mumbai Indians,8,2,5,1.0,40.0,0,0,9,8.37
+2022,Shimron Hetmyer,Punjab Kings,13,352,239,32.0,147.28,24,20,0,0.0
+2022,Sam Curran,Punjab Kings,12,351,237,43.88,148.1,31,20,8,8.44
+2022,Shikhar Dhawan,Punjab Kings,15,350,254,26.92,137.8,35,11,0,0.0
+2022,Kabir Reddy,Punjab Kings,11,242,181,34.57,133.7,16,16,0,0.0
+2022,Manish Pandey,Punjab Kings,15,209,155,14.93,134.84,17,9,0,0.0
+2022,Jonny Bairstow,Punjab Kings,11,193,152,19.3,126.97,19,7,0,0.0
+2022,Jason Holder,Punjab Kings,12,187,148,31.17,126.35,17,7,9,8.36
+2022,Jitesh Sharma,Punjab Kings,7,137,94,34.25,145.74,12,5,0,0.0
+2022,Daryl Mitchell,Punjab Kings,5,110,75,36.67,146.67,9,6,3,10.92
+2022,Amit Mishra,Punjab Kings,13,74,66,12.33,112.12,3,4,13,8.68
+2022,T Natarajan,Punjab Kings,11,45,22,45.0,204.55,6,2,13,8.41
+2022,Arshdeep Singh,Punjab Kings,13,31,30,31.0,103.33,2,1,17,7.34
+2022,Mohit Sharma,Punjab Kings,11,30,22,30.0,136.36,2,2,14,7.76
+2022,Umesh Yadav,Punjab Kings,10,27,41,9.0,65.85,1,0,11,6.63
+2022,Kagiso Rabada,Punjab Kings,6,9,22,3.0,40.91,0,0,10,6.43
+2022,Yashasvi Jaiswal,Rajasthan Royals,13,259,185,21.58,140.0,19,13,0,0.0
+2022,Sanju Samson,Rajasthan Royals,7,256,155,51.2,165.16,25,10,0,0.0
+2022,Ravichandran Ashwin,Rajasthan Royals,9,214,130,42.8,164.62,19,12,8,8.28
+2022,Kunal Zaveri,Rajasthan Royals,8,190,138,38.0,137.68,13,10,0,0.0
+2022,Jos Buttler,Rajasthan Royals,9,183,101,22.88,181.19,12,15,0,0.0
+2022,Nikhil Iyengar,Rajasthan Royals,12,173,136,21.62,127.21,22,4,0,0.0
+2022,Pranav Dhillon,Rajasthan Royals,10,165,135,18.33,122.22,13,7,0,0.0
+2022,Vijay Shankar,Rajasthan Royals,11,159,106,26.5,150.0,14,9,11,8.9
+2022,Jofra Archer,Rajasthan Royals,11,124,93,24.8,133.33,14,3,15,8.44
+2022,Dhruv Jurel,Rajasthan Royals,3,123,89,61.5,138.2,10,5,0,0.0
+2022,Riyan Parag,Rajasthan Royals,8,88,72,12.57,122.22,8,4,4,11.83
+2022,Kunal Menon,Rajasthan Royals,4,39,27,39.0,144.44,3,1,1,10.25
+2022,Trent Boult,Rajasthan Royals,12,36,22,18.0,163.64,3,2,12,8.13
+2022,Yuzvendra Chahal,Rajasthan Royals,11,22,23,22.0,95.65,3,0,12,8.66
+2022,Adam Zampa,Rajasthan Royals,8,15,23,7.5,65.22,0,1,3,10.1
+2022,Gaurav Bose,Rajasthan Royals,2,5,2,5.0,250.0,1,0,0,13.0
+2022,Ravi Bishnoi,Rajasthan Royals,5,1,4,1.0,25.0,0,0,4,8.31
+2022,Faf du Plessis,Royal Challengers Bengaluru,11,260,188,28.89,138.3,24,11,0,0.0
+2022,Virat Kohli,Royal Challengers Bengaluru,11,246,180,22.36,136.67,18,14,0,0.0
+2022,Blair Tennant,Royal Challengers Bengaluru,8,220,180,31.43,122.22,21,4,0,0.0
+2022,Mitchell Marsh,Royal Challengers Bengaluru,8,199,138,33.17,144.2,17,7,5,6.93
+2022,Dinesh Karthik,Royal Challengers Bengaluru,8,185,127,30.83,145.67,15,8,0,0.0
+2022,Wanindu Hasaranga,Royal Challengers Bengaluru,8,128,92,25.6,139.13,13,5,6,7.69
+2022,Rajat Patidar,Royal Challengers Bengaluru,9,104,87,11.56,119.54,10,4,0,0.0
+2022,Sandeep Sharma,Royal Challengers Bengaluru,11,103,99,20.6,104.04,11,2,8,9.34
+2022,Josh Hazlewood,Royal Challengers Bengaluru,6,70,37,35.0,189.19,6,5,9,9.94
+2022,Siddharth Saxena,Royal Challengers Bengaluru,4,67,46,33.5,145.65,4,4,0,0.0
+2022,Shahbaz Ahmed,Royal Challengers Bengaluru,7,64,57,10.67,112.28,2,5,7,9.35
+2022,Hemant Shetty,Royal Challengers Bengaluru,2,61,41,61.0,148.78,3,4,0,0.0
+2022,Tushar Deshpande,Royal Challengers Bengaluru,11,47,29,23.5,162.07,7,1,14,9.07
+2022,Glenn Maxwell,Royal Challengers Bengaluru,5,46,29,9.2,158.62,2,4,0,8.12
+2022,Hemant Gupta,Royal Challengers Bengaluru,12,40,33,10.0,121.21,4,2,4,8.54
+2022,Mohammed Siraj,Royal Challengers Bengaluru,10,39,28,13.0,139.29,3,2,12,7.78
+2022,Pieter Erasmus,Royal Challengers Bengaluru,1,15,9,15.0,166.67,3,0,1,3.0
+2022,Nicholas Pooran,Sunrisers Hyderabad,13,450,268,45.0,167.91,45,23,0,0.0
+2022,Kane Williamson,Sunrisers Hyderabad,14,442,302,34.0,146.36,46,17,0,0.0
+2022,Aiden Markram,Sunrisers Hyderabad,14,388,259,43.11,149.81,34,21,0,0.0
+2022,Aaron Finch,Sunrisers Hyderabad,12,260,191,28.89,136.13,20,15,0,0.0
+2022,Abhishek Sharma,Sunrisers Hyderabad,9,239,146,39.83,163.7,22,12,5,9.51
+2022,Aniket Chauhan,Sunrisers Hyderabad,10,182,132,22.75,137.88,19,7,0,0.0
+2022,Rahul Tewatia,Sunrisers Hyderabad,12,99,72,12.38,137.5,8,5,15,8.12
+2022,Pranav Rao,Sunrisers Hyderabad,13,61,42,20.33,145.24,8,2,9,8.96
+2022,Tejas Joshi,Sunrisers Hyderabad,12,60,46,20.0,130.43,4,4,6,8.09
+2022,Bhuvneshwar Kumar,Sunrisers Hyderabad,13,60,60,12.0,100.0,6,0,23,8.69
+2022,Shardul Thakur,Sunrisers Hyderabad,10,59,56,14.75,105.36,6,1,9,7.86
+2022,Ishan Sinha,Sunrisers Hyderabad,5,15,16,5.0,93.75,2,0,0,0.0
+2022,Chirag Verma,Sunrisers Hyderabad,14,9,14,9.0,64.29,1,0,14,8.62
+2022,Lungi Ngidi,Sunrisers Hyderabad,3,6,4,6.0,150.0,0,0,3,8.0
+2023,Ruturaj Gaikwad,Chennai Super Kings,15,542,377,54.2,143.77,44,25,0,0.0
+2023,Ben Stokes,Chennai Super Kings,7,271,164,54.2,165.24,35,7,7,7.04
+2023,MS Dhoni,Chennai Super Kings,10,262,170,29.11,154.12,28,13,0,0.0
+2023,Ajinkya Rahane,Chennai Super Kings,12,245,176,27.22,139.2,21,12,0,0.0
+2023,Jamie Carver,Chennai Super Kings,12,244,171,30.5,142.69,22,9,0,0.0
+2023,Shivam Dube,Chennai Super Kings,10,232,152,33.14,152.63,20,12,8,9.51
+2023,Ambati Rayudu,Chennai Super Kings,14,172,131,13.23,131.3,11,10,0,0.0
+2023,Ravindra Jadeja,Chennai Super Kings,12,161,123,17.89,130.89,10,11,19,8.87
+2023,Devon Conway,Chennai Super Kings,9,83,58,10.38,143.1,6,6,0,0.0
+2023,Moeen Ali,Chennai Super Kings,6,73,56,36.5,130.36,6,2,7,9.64
+2023,Deepak Chahar,Chennai Super Kings,11,58,49,19.33,118.37,5,3,8,9.16
+2023,Mark Wood,Chennai Super Kings,7,22,28,7.33,78.57,0,1,9,6.88
+2023,Harsh Deshmukh,Chennai Super Kings,7,19,13,19.0,146.15,2,1,8,8.58
+2023,Matheesha Pathirana,Chennai Super Kings,12,17,14,17.0,121.43,1,1,20,9.06
+2023,Maheesh Theekshana,Chennai Super Kings,7,8,11,2.67,72.73,1,0,5,7.89
+2023,Rahul Chahar,Chennai Super Kings,14,7,5,3.5,140.0,0,1,18,9.29
+2023,Rishabh Pant,Delhi Capitals,12,406,256,40.6,158.59,31,22,0,0.0
+2023,Phil Salt,Delhi Capitals,11,276,192,27.6,143.75,24,13,0,0.0
+2023,Prithvi Shaw,Delhi Capitals,8,241,143,60.25,168.53,23,12,0,0.0
+2023,Cooper Garrick,Delhi Capitals,11,234,146,29.25,160.27,13,16,0,0.0
+2023,Jaco Steyl,Delhi Capitals,10,215,143,30.71,150.35,14,14,10,11.1
+2023,David Warner,Delhi Capitals,12,190,132,19.0,143.94,14,11,0,0.0
+2023,Axar Patel,Delhi Capitals,11,180,136,20.0,132.35,13,8,7,8.67
+2023,Jatin Kulkarni,Delhi Capitals,14,164,146,20.5,112.33,15,3,0,0.0
+2023,Kuldeep Yadav,Delhi Capitals,14,99,58,19.8,170.69,8,5,17,7.84
+2023,Sherfane Rutherford,Delhi Capitals,2,70,56,70.0,125.0,4,3,1,9.33
+2023,Avesh Khan,Delhi Capitals,11,33,37,16.5,89.19,3,0,10,8.5
+2023,Prasidh Krishna,Delhi Capitals,13,32,34,10.67,94.12,2,2,13,9.41
+2023,Vihaan Chauhan,Delhi Capitals,2,27,22,13.5,122.73,4,0,0,0.0
+2023,Rohan Bose,Delhi Capitals,4,24,15,12.0,160.0,5,0,4,10.3
+2023,Karan Shetty,Delhi Capitals,11,12,9,4.0,133.33,1,1,9,7.71
+2023,Alzarri Joseph,Delhi Capitals,8,7,17,2.33,41.18,0,0,6,9.63
+2023,Hardik Pandya,Gujarat Titans,9,388,206,55.43,188.35,33,24,8,9.84
+2023,Shubman Gill,Gujarat Titans,12,296,178,26.91,166.29,28,16,0,0.0
+2023,Kane Williamson,Gujarat Titans,7,233,149,38.83,156.38,19,12,0,0.0
+2023,Sai Sudharsan,Gujarat Titans,8,176,121,29.33,145.45,15,11,0,0.0
+2023,David Miller,Gujarat Titans,10,154,108,17.11,142.59,12,8,0,0.0
+2023,Mayank Agarwal,Gujarat Titans,7,135,90,27.0,150.0,14,7,0,0.0
+2023,Mohammed Shami,Gujarat Titans,11,125,87,31.25,143.68,14,3,8,9.97
+2023,Jitesh Sharma,Gujarat Titans,7,123,76,41.0,161.84,9,7,0,0.0
+2023,Rashid Khan,Gujarat Titans,7,119,65,59.5,183.08,11,8,12,10.28
+2023,Washington Sundar,Gujarat Titans,9,109,90,18.17,121.11,9,3,5,10.11
+2023,Naveen Menon,Gujarat Titans,11,86,60,21.5,143.33,8,4,13,8.76
+2023,Romario Shepherd,Gujarat Titans,7,75,71,15.0,105.63,7,2,2,10.08
+2023,Noor Ahmad,Gujarat Titans,7,47,35,23.5,134.29,6,1,12,8.96
+2023,Lockie Ferguson,Gujarat Titans,8,33,23,11.0,143.48,3,1,9,8.38
+2023,Wriddhiman Saha,Gujarat Titans,6,30,33,5.0,90.91,3,0,0,0.0
+2023,Yash Dayal,Gujarat Titans,6,13,11,6.5,118.18,2,0,7,7.81
+2023,Andre Russell,Kolkata Knight Riders,8,287,183,35.88,156.83,24,13,8,7.9
+2023,Nikhil Gupta,Kolkata Knight Riders,10,255,186,25.5,137.1,20,13,0,0.0
+2023,Shreyas Iyer,Kolkata Knight Riders,11,223,176,20.27,126.7,25,5,0,0.0
+2023,Rovman Powell,Kolkata Knight Riders,9,188,146,37.6,128.77,17,8,0,0.0
+2023,Marcus Stoinis,Kolkata Knight Riders,6,169,118,33.8,143.22,15,8,2,10.58
+2023,Rahmanullah Gurbaz,Kolkata Knight Riders,2,128,87,128.0,147.13,14,3,0,0.0
+2023,Pat Cummins,Kolkata Knight Riders,7,120,88,30.0,136.36,13,4,8,7.8
+2023,Arjun Patel,Kolkata Knight Riders,9,111,70,15.86,158.57,14,4,0,0.0
+2023,Sunil Narine,Kolkata Knight Riders,11,102,84,9.27,121.43,10,4,13,7.87
+2023,Rinku Singh,Kolkata Knight Riders,11,72,70,6.55,102.86,9,2,0,0.0
+2023,Varun Chakravarthy,Kolkata Knight Riders,11,43,28,43.0,153.57,3,2,7,8.61
+2023,Anrich Nortje,Kolkata Knight Riders,5,43,35,14.33,122.86,2,3,10,8.03
+2023,Ishant Sharma,Kolkata Knight Riders,10,42,36,10.5,116.67,3,1,12,9.92
+2023,Arjun Bajwa,Kolkata Knight Riders,7,27,20,13.5,135.0,1,2,4,11.61
+2023,Hemant Zaveri,Kolkata Knight Riders,11,23,13,5.75,176.92,2,2,8,8.47
+2023,Venkatesh Iyer,Kolkata Knight Riders,2,12,6,6.0,200.0,1,1,0,10.0
+2023,Aarav Naik,Kolkata Knight Riders,2,5,9,2.5,55.56,0,0,0,0.0
+2023,KL Rahul,Lucknow Super Giants,7,349,199,58.17,175.38,29,19,0,0.0
+2023,Lakshya Zaveri,Lucknow Super Giants,12,317,214,39.62,148.13,31,15,0,0.0
+2023,Liam Livingstone,Lucknow Super Giants,8,211,158,30.14,133.54,20,8,2,9.39
+2023,Krunal Pandya,Lucknow Super Giants,9,199,147,39.8,135.37,17,8,1,9.8
+2023,Kunal Yadav,Lucknow Super Giants,12,160,114,17.78,140.35,17,7,0,0.0
+2023,Aditya Shetty,Lucknow Super Giants,8,148,77,37.0,192.21,11,10,5,12.48
+2023,Nicholas Pooran,Lucknow Super Giants,5,137,90,27.4,152.22,10,9,0,0.0
+2023,Quinton de Kock,Lucknow Super Giants,6,131,96,21.83,136.46,11,6,0,0.0
+2023,Johan Meyer,Lucknow Super Giants,10,81,74,10.12,109.46,3,5,0,0.0
+2023,Karan Sethi,Lucknow Super Giants,7,81,71,13.5,114.08,5,3,0,0.0
+2023,Hemant Saxena,Lucknow Super Giants,7,35,23,8.75,152.17,6,0,6,9.07
+2023,Arjun Nair,Lucknow Super Giants,5,31,29,10.33,106.9,1,1,8,10.16
+2023,Arjun Kulkarni,Lucknow Super Giants,10,29,27,9.67,107.41,1,2,10,9.11
+2023,Dev Dhillon,Lucknow Super Giants,10,27,30,5.4,90.0,3,0,9,10.15
+2023,Lachlan Whitfield,Lucknow Super Giants,11,16,15,5.33,106.67,1,1,9,8.57
+2023,Dilan Pathmasiri,Lucknow Super Giants,5,2,3,2.0,66.67,0,0,2,9.46
+2023,Rohit Sharma,Mumbai Indians,12,349,224,34.9,155.8,29,17,0,0.0
+2023,Suryakumar Yadav,Mumbai Indians,10,249,168,31.12,148.21,20,12,0,0.0
+2023,Tilak Varma,Mumbai Indians,12,235,166,26.11,141.57,17,13,0,0.0
+2023,Cameron Green,Mumbai Indians,12,209,156,41.8,133.97,20,9,16,9.75
+2023,Tim David,Mumbai Indians,8,203,115,33.83,176.52,17,12,0,10.71
+2023,Tristan Stubbs,Mumbai Indians,6,195,110,65.0,177.27,12,14,0,0.0
+2023,Ishan Kishan,Mumbai Indians,7,152,92,30.4,165.22,21,3,0,0.0
+2023,Dewald Brevis,Mumbai Indians,8,72,47,12.0,153.19,7,4,0,0.0
+2023,Tim Southee,Mumbai Indians,7,64,46,64.0,139.13,5,5,5,8.65
+2023,Dev Rawat,Mumbai Indians,6,62,41,62.0,151.22,6,3,0,15.0
+2023,Harshal Patel,Mumbai Indians,10,39,30,19.5,130.0,5,0,9,9.72
+2023,Harsh Zaveri,Mumbai Indians,7,26,25,13.0,104.0,3,0,12,10.24
+2023,Piyush Chawla,Mumbai Indians,9,18,16,18.0,112.5,1,1,10,9.5
+2023,Jasprit Bumrah,Mumbai Indians,11,3,6,1.5,50.0,0,0,17,8.53
+2023,Kunal Pillai,Mumbai Indians,7,1,4,0.33,25.0,0,0,6,9.21
+2023,Manish Pandey,Punjab Kings,11,314,203,44.86,154.68,28,16,0,0.0
+2023,Shikhar Dhawan,Punjab Kings,11,305,209,30.5,145.93,28,14,0,0.0
+2023,Shimron Hetmyer,Punjab Kings,12,294,197,26.73,149.24,19,19,0,0.0
+2023,Jonny Bairstow,Punjab Kings,12,266,175,22.17,152.0,27,13,0,0.0
+2023,Jason Holder,Punjab Kings,8,136,95,34.0,143.16,12,6,10,8.5
+2023,Daryl Mitchell,Punjab Kings,7,130,79,21.67,164.56,10,8,1,10.8
+2023,Umesh Yadav,Punjab Kings,10,101,79,20.2,127.85,9,4,9,8.61
+2023,Kabir Reddy,Punjab Kings,11,88,71,9.78,123.94,8,4,0,0.0
+2023,Sam Curran,Punjab Kings,8,74,80,9.25,92.5,6,0,11,8.65
+2023,Arshdeep Singh,Punjab Kings,12,71,62,23.67,114.52,7,2,11,7.13
+2023,Kunal Menon,Punjab Kings,8,39,39,5.57,100.0,0,4,8,9.99
+2023,Mohit Sharma,Punjab Kings,9,31,30,31.0,103.33,2,2,9,9.0
+2023,Kagiso Rabada,Punjab Kings,3,21,28,7.0,75.0,0,1,2,8.55
+2023,T Natarajan,Punjab Kings,10,21,15,10.5,140.0,3,1,12,8.31
+2023,Jos Buttler,Rajasthan Royals,11,469,263,67.0,178.33,33,30,0,0.0
+2023,Sanju Samson,Rajasthan Royals,7,384,196,64.0,195.92,36,20,0,0.0
+2023,Yashasvi Jaiswal,Rajasthan Royals,12,314,174,31.4,180.46,28,18,0,0.0
+2023,Riyan Parag,Rajasthan Royals,10,259,166,43.17,156.02,22,13,5,11.29
+2023,Vijay Shankar,Rajasthan Royals,10,185,131,23.12,141.22,17,10,9,9.64
+2023,Kunal Zaveri,Rajasthan Royals,13,170,115,18.89,147.83,17,10,0,0.0
+2023,Rohan Sethi,Rajasthan Royals,10,143,115,28.6,124.35,12,6,0,0.0
+2023,Pranav Sinha,Rajasthan Royals,12,131,99,18.71,132.32,14,5,0,0.0
+2023,Jofra Archer,Rajasthan Royals,12,73,56,24.33,130.36,6,3,11,7.95
+2023,Ravichandran Ashwin,Rajasthan Royals,11,67,53,13.4,126.42,4,2,8,8.31
+2023,Ravi Bishnoi,Rajasthan Royals,13,63,47,31.5,134.04,6,3,16,8.44
+2023,Trent Boult,Rajasthan Royals,12,30,47,10.0,63.83,1,0,17,9.05
+2023,Yuzvendra Chahal,Rajasthan Royals,11,29,22,14.5,131.82,3,1,12,9.19
+2023,Adam Zampa,Rajasthan Royals,6,8,10,2.67,80.0,1,0,5,8.0
+2023,Dhruv Jurel,Rajasthan Royals,1,0,1,0.0,0.0,0,0,0,0.0
+2023,Gaurav Bose,Rajasthan Royals,3,0,0,0.0,0.0,0,0,0,5.0
+2023,Virat Kohli,Royal Challengers Bengaluru,13,583,354,58.3,164.69,52,28,0,0.0
+2023,Dinesh Karthik,Royal Challengers Bengaluru,13,316,205,31.6,154.15,28,16,0,0.0
+2023,Rajat Patidar,Royal Challengers Bengaluru,10,266,178,29.56,149.44,20,14,0,0.0
+2023,Faf du Plessis,Royal Challengers Bengaluru,9,232,153,29.0,151.63,22,12,0,0.0
+2023,Glenn Maxwell,Royal Challengers Bengaluru,8,226,147,37.67,153.74,23,9,4,10.26
+2023,Blair Tennant,Royal Challengers Bengaluru,12,162,114,20.25,142.11,20,4,0,0.0
+2023,Shahbaz Ahmed,Royal Challengers Bengaluru,7,120,77,24.0,155.84,16,2,4,8.36
+2023,Josh Hazlewood,Royal Challengers Bengaluru,8,114,66,114.0,172.73,10,7,8,9.47
+2023,Hemant Shetty,Royal Challengers Bengaluru,5,64,31,16.0,206.45,5,5,0,0.0
+2023,Tushar Deshpande,Royal Challengers Bengaluru,10,47,27,47.0,174.07,8,1,13,10.06
+2023,Sandeep Sharma,Royal Challengers Bengaluru,13,45,44,15.0,102.27,4,2,16,9.81
+2023,Mitchell Marsh,Royal Challengers Bengaluru,10,41,46,5.12,89.13,2,2,6,9.32
+2023,Hemant Gupta,Royal Challengers Bengaluru,11,26,18,13.0,144.44,2,1,15,10.48
+2023,Mohammed Siraj,Royal Challengers Bengaluru,10,23,25,7.67,92.0,2,0,18,8.89
+2023,Siddharth Saxena,Royal Challengers Bengaluru,1,3,10,3.0,30.0,0,0,0,0.0
+2023,Pieter Erasmus,Royal Challengers Bengaluru,3,0,0,0.0,0.0,0,0,2,9.6
+2023,Heinrich Klaasen,Sunrisers Hyderabad,11,475,272,47.5,174.63,35,32,0,0.0
+2023,Aiden Markram,Sunrisers Hyderabad,10,237,183,26.33,129.51,13,17,0,0.0
+2023,Nikhil Iyengar,Sunrisers Hyderabad,11,224,137,24.89,163.5,22,11,0,0.0
+2023,Bhuvneshwar Kumar,Sunrisers Hyderabad,11,192,127,48.0,151.18,18,10,16,9.04
+2023,Ishan Bhatt,Sunrisers Hyderabad,9,166,115,23.71,144.35,14,8,0,0.0
+2023,Aniket Chauhan,Sunrisers Hyderabad,9,142,115,20.29,123.48,15,5,0,0.0
+2023,Marco Jansen,Sunrisers Hyderabad,6,122,69,30.5,176.81,11,6,5,10.29
+2023,Rahul Tewatia,Sunrisers Hyderabad,6,90,62,18.0,145.16,9,4,3,9.43
+2023,Nitish Kumar Reddy,Sunrisers Hyderabad,3,73,54,24.33,135.19,5,4,2,7.2
+2023,Ishan Sinha,Sunrisers Hyderabad,3,63,51,21.0,123.53,6,2,0,0.0
+2023,Shardul Thakur,Sunrisers Hyderabad,4,49,44,24.5,111.36,2,2,2,8.93
+2023,Abhishek Sharma,Sunrisers Hyderabad,2,36,26,18.0,138.46,3,1,0,13.67
+2023,Wanindu Hasaranga,Sunrisers Hyderabad,7,28,29,4.67,96.55,1,1,7,9.05
+2023,Mihir Naik,Sunrisers Hyderabad,11,26,25,8.67,104.0,2,1,8,8.9
+2023,Lungi Ngidi,Sunrisers Hyderabad,6,23,19,23.0,121.05,3,1,4,8.75
+2023,Chirag Verma,Sunrisers Hyderabad,8,20,13,20.0,153.85,0,2,8,10.28
+2023,Harsh Kapoor,Sunrisers Hyderabad,11,18,16,9.0,112.5,1,1,6,9.52
+2023,Ewan Lowry,Sunrisers Hyderabad,4,2,2,2.0,100.0,0,0,3,8.51
+2024,MS Dhoni,Chennai Super Kings,6,410,215,136.67,190.7,32,27,0,0.0
+2024,Ruturaj Gaikwad,Chennai Super Kings,12,310,188,31.0,164.89,26,19,0,0.0
+2024,Harsh Mehta,Chennai Super Kings,11,227,137,28.38,165.69,20,12,0,0.0
+2024,Devon Conway,Chennai Super Kings,10,194,113,24.25,171.68,18,11,0,0.0
+2024,Ravindra Jadeja,Chennai Super Kings,11,189,115,18.9,164.35,15,12,13,9.1
+2024,Rachin Ravindra,Chennai Super Kings,5,179,98,59.67,182.65,20,7,1,14.0
+2024,Shivam Dube,Chennai Super Kings,7,173,100,24.71,173.0,11,13,6,12.0
+2024,Jamie Carver,Chennai Super Kings,11,118,82,14.75,143.9,12,6,0,0.0
+2024,Rahul Chahar,Chennai Super Kings,11,101,59,20.2,171.19,9,6,11,10.0
+2024,Hemant Shetty,Chennai Super Kings,8,92,75,18.4,122.67,4,4,0,0.0
+2024,Harsh Deshmukh,Chennai Super Kings,9,83,51,27.67,162.75,3,7,6,11.72
+2024,Moeen Ali,Chennai Super Kings,5,62,39,15.5,158.97,9,2,7,9.65
+2024,Deepak Chahar,Chennai Super Kings,9,57,28,14.25,203.57,6,4,3,10.52
+2024,Matheesha Pathirana,Chennai Super Kings,6,23,12,23.0,191.67,3,1,4,9.17
+2024,Mustafizur Rahman,Chennai Super Kings,4,21,15,21.0,140.0,3,0,4,8.43
+2024,Mark Wood,Chennai Super Kings,5,17,16,8.5,106.25,2,0,5,11.65
+2024,Maheesh Theekshana,Chennai Super Kings,2,14,11,14.0,127.27,0,1,4,9.62
+2024,David Warner,Delhi Capitals,12,542,284,54.2,190.85,43,33,0,0.0
+2024,Rishabh Pant,Delhi Capitals,12,352,196,32.0,179.59,30,21,0,0.0
+2024,Prithvi Shaw,Delhi Capitals,13,338,205,33.8,164.88,39,16,0,0.0
+2024,Axar Patel,Delhi Capitals,12,313,201,44.71,155.72,26,17,17,10.25
+2024,Cooper Garrick,Delhi Capitals,10,168,97,33.6,173.2,20,6,0,0.0
+2024,Jake Fraser-McGurk,Delhi Capitals,11,151,123,16.78,122.76,18,3,0,0.0
+2024,Tristan Stubbs,Delhi Capitals,3,145,91,72.5,159.34,11,8,0,0.0
+2024,Sherfane Rutherford,Delhi Capitals,7,84,58,16.8,144.83,10,1,4,6.36
+2024,Kuldeep Yadav,Delhi Capitals,13,57,38,9.5,150.0,4,3,15,9.09
+2024,Karan Shetty,Delhi Capitals,13,54,36,18.0,150.0,7,2,16,9.63
+2024,Prasidh Krishna,Delhi Capitals,12,49,29,24.5,168.97,4,3,7,11.03
+2024,Jaco Steyl,Delhi Capitals,4,31,14,15.5,221.43,4,1,2,9.78
+2024,Avesh Khan,Delhi Capitals,12,27,33,13.5,81.82,0,1,12,10.41
+2024,Rohan Bose,Delhi Capitals,5,13,9,13.0,144.44,0,1,3,10.91
+2024,Alzarri Joseph,Delhi Capitals,4,0,0,0.0,0.0,0,0,5,12.3
+2024,Sai Sudharsan,Gujarat Titans,9,385,227,48.12,169.6,35,20,0,0.0
+2024,Shubman Gill,Gujarat Titans,10,312,180,34.67,173.33,35,10,0,0.0
+2024,Mayank Agarwal,Gujarat Titans,10,229,146,25.44,156.85,23,10,0,0.0
+2024,David Miller,Gujarat Titans,11,228,143,25.33,159.44,14,15,0,0.0
+2024,Wriddhiman Saha,Gujarat Titans,9,215,139,30.71,154.68,23,5,0,0.0
+2024,Washington Sundar,Gujarat Titans,9,166,90,23.71,184.44,10,12,7,9.65
+2024,Jitesh Sharma,Gujarat Titans,4,141,74,35.25,190.54,11,9,0,0.0
+2024,Kane Williamson,Gujarat Titans,10,138,88,15.33,156.82,6,12,0,0.0
+2024,Rahul Tewatia,Gujarat Titans,7,83,60,16.6,138.33,5,4,5,11.88
+2024,Rashid Khan,Gujarat Titans,9,76,39,25.33,194.87,9,3,17,7.45
+2024,Mohammed Shami,Gujarat Titans,10,51,43,51.0,118.6,4,2,13,10.07
+2024,Romario Shepherd,Gujarat Titans,6,48,24,12.0,200.0,2,5,5,12.0
+2024,Lockie Ferguson,Gujarat Titans,7,48,35,12.0,137.14,4,2,7,10.49
+2024,Naveen Menon,Gujarat Titans,8,28,22,28.0,127.27,2,2,5,11.46
+2024,Noor Ahmad,Gujarat Titans,4,21,15,10.5,140.0,3,0,6,8.29
+2024,Yash Dayal,Gujarat Titans,9,5,8,5.0,62.5,0,0,11,11.0
+2024,Shreyas Iyer,Kolkata Knight Riders,9,339,191,56.5,177.49,25,21,0,0.0
+2024,Phil Salt,Kolkata Knight Riders,5,268,140,67.0,191.43,23,18,0,0.0
+2024,Rinku Singh,Kolkata Knight Riders,10,234,146,33.43,160.27,18,14,0,0.0
+2024,Andre Russell,Kolkata Knight Riders,6,234,119,39.0,196.64,20,17,4,12.5
+2024,Sunil Narine,Kolkata Knight Riders,10,173,102,24.71,169.61,11,12,12,8.53
+2024,Rovman Powell,Kolkata Knight Riders,7,142,91,47.33,156.04,14,7,0,0.0
+2024,Venkatesh Iyer,Kolkata Knight Riders,4,135,83,33.75,162.65,16,4,1,8.5
+2024,Ajinkya Rahane,Kolkata Knight Riders,8,116,85,29.0,136.47,10,3,0,0.0
+2024,Arjun Patel,Kolkata Knight Riders,9,113,68,22.6,166.18,8,7,0,0.0
+2024,Marcus Stoinis,Kolkata Knight Riders,3,83,50,41.5,166.0,3,7,4,9.4
+2024,Varun Chakravarthy,Kolkata Knight Riders,9,39,26,13.0,150.0,3,2,4,10.12
+2024,Anrich Nortje,Kolkata Knight Riders,4,36,26,36.0,138.46,4,1,4,9.45
+2024,Nikhil Gupta,Kolkata Knight Riders,6,35,33,7.0,106.06,1,2,0,0.0
+2024,Rahmanullah Gurbaz,Kolkata Knight Riders,2,34,22,17.0,154.55,1,3,0,0.0
+2024,Ishant Sharma,Kolkata Knight Riders,11,23,26,11.5,88.46,1,1,7,11.0
+2024,Harshit Rana,Kolkata Knight Riders,7,13,5,6.5,260.0,0,2,4,13.6
+2024,Hemant Zaveri,Kolkata Knight Riders,6,7,13,3.5,53.85,0,0,4,10.48
+2024,Mitchell Starc,Kolkata Knight Riders,5,0,2,0.0,0.0,0,0,1,10.56
+2024,Liam Livingstone,Lucknow Super Giants,13,663,337,60.27,196.74,56,43,7,10.88
+2024,Lakshya Zaveri,Lucknow Super Giants,14,364,237,36.4,153.59,30,19,0,0.0
+2024,Johan Meyer,Lucknow Super Giants,12,329,191,29.91,172.25,30,18,0,0.0
+2024,Krunal Pandya,Lucknow Super Giants,11,230,159,28.75,144.65,21,12,11,9.36
+2024,KL Rahul,Lucknow Super Giants,9,214,127,26.75,168.5,11,16,0,0.0
+2024,Nicholas Pooran,Lucknow Super Giants,7,154,95,22.0,162.11,21,5,0,0.0
+2024,Aditya Shetty,Lucknow Super Giants,5,147,92,36.75,159.78,17,6,3,9.2
+2024,Blair Cranston,Lucknow Super Giants,12,136,85,12.36,160.0,17,3,0,0.0
+2024,Sarthak Chauhan,Lucknow Super Giants,10,123,100,30.75,123.0,4,7,0,0.0
+2024,Dev Dhillon,Lucknow Super Giants,13,112,82,28.0,136.59,10,4,11,9.94
+2024,Arjun Kulkarni,Lucknow Super Giants,11,64,39,21.33,164.1,4,5,9,9.91
+2024,Dilan Pathmasiri,Lucknow Super Giants,6,47,24,23.5,195.83,5,2,4,13.07
+2024,Mohit Sharma,Lucknow Super Giants,13,22,20,5.5,110.0,4,0,14,10.1
+2024,Arjun Bajwa,Lucknow Super Giants,8,14,8,14.0,175.0,1,1,6,11.82
+2024,Mayank Yadav,Lucknow Super Giants,10,9,6,4.5,150.0,0,1,14,9.94
+2024,Suryakumar Yadav,Mumbai Indians,12,628,338,62.8,185.8,61,29,0,0.0
+2024,Rohit Sharma,Mumbai Indians,12,403,222,40.3,181.53,44,18,0,0.0
+2024,Ishan Kishan,Mumbai Indians,13,378,210,47.25,180.0,37,16,0,0.0
+2024,Tim David,Mumbai Indians,10,363,191,72.6,190.05,30,21,5,11.52
+2024,Tilak Varma,Mumbai Indians,10,323,187,46.14,172.73,32,16,0,0.0
+2024,Hardik Pandya,Mumbai Indians,12,319,171,35.44,186.55,27,19,13,9.52
+2024,Dev Rawat,Mumbai Indians,6,60,52,15.0,115.38,2,4,4,10.04
+2024,Harshal Patel,Mumbai Indians,12,56,36,28.0,155.56,3,4,17,10.33
+2024,Karan Sethi,Mumbai Indians,9,51,24,25.5,212.5,4,4,0,0.0
+2024,Vihaan Chauhan,Mumbai Indians,1,25,15,25.0,166.67,1,2,0,0.0
+2024,Hemant Saxena,Mumbai Indians,2,22,19,22.0,115.79,3,0,2,10.17
+2024,Kunal Pillai,Mumbai Indians,11,17,15,8.5,113.33,3,0,7,9.87
+2024,Jasprit Bumrah,Mumbai Indians,13,14,12,14.0,116.67,1,1,15,10.14
+2024,Tushar Deshpande,Mumbai Indians,11,6,5,6.0,120.0,1,0,10,10.5
+2024,Harsh Zaveri,Mumbai Indians,9,1,3,1.0,33.33,0,0,5,10.61
+2024,Shimron Hetmyer,Punjab Kings,11,389,219,48.62,177.63,31,22,0,0.0
+2024,Kabir Reddy,Punjab Kings,12,347,217,38.56,159.91,30,16,0,0.0
+2024,Shikhar Dhawan,Punjab Kings,12,297,194,24.75,153.09,29,11,0,0.0
+2024,Jonny Bairstow,Punjab Kings,11,236,153,23.6,154.25,19,12,0,0.0
+2024,Manish Pandey,Punjab Kings,11,213,153,26.62,139.22,21,9,0,0.0
+2024,Sam Curran,Punjab Kings,7,154,97,30.8,158.76,17,5,11,10.62
+2024,Tane Waddell,Punjab Kings,5,130,77,43.33,168.83,11,7,3,7.62
+2024,Daryl Mitchell,Punjab Kings,9,107,63,13.38,169.84,7,9,7,12.34
+2024,Kunal Menon,Punjab Kings,10,90,51,45.0,176.47,9,4,8,9.74
+2024,Tejas Reddy,Punjab Kings,9,68,37,68.0,183.78,6,3,9,10.78
+2024,Tanmay Pillai,Punjab Kings,3,37,29,18.5,127.59,3,2,0,0.0
+2024,Arshdeep Singh,Punjab Kings,11,13,11,3.25,118.18,1,1,14,10.02
+2024,Umesh Yadav,Punjab Kings,8,10,14,2.5,71.43,1,0,12,9.81
+2024,T Natarajan,Punjab Kings,10,8,10,2.0,80.0,1,0,6,10.19
+2024,Kagiso Rabada,Punjab Kings,3,7,5,7.0,140.0,1,0,3,8.7
+2024,Yashasvi Jaiswal,Rajasthan Royals,11,437,275,43.7,158.91,41,20,0,0.0
+2024,Vijay Shankar,Rajasthan Royals,9,387,212,55.29,182.55,35,21,7,11.73
+2024,Jos Buttler,Rajasthan Royals,9,303,154,33.67,196.75,22,21,0,0.0
+2024,Pranav Sinha,Rajasthan Royals,8,124,82,17.71,151.22,14,5,0,0.0
+2024,Sanju Samson,Rajasthan Royals,4,120,66,40.0,181.82,11,6,0,0.0
+2024,Riyan Parag,Rajasthan Royals,7,119,79,23.8,150.63,9,8,3,12.67
+2024,Ravichandran Ashwin,Rajasthan Royals,10,113,82,16.14,137.8,9,6,17,9.22
+2024,Kunal Zaveri,Rajasthan Royals,11,101,63,12.62,160.32,7,5,0,0.0
+2024,Dhruv Jurel,Rajasthan Royals,3,83,59,27.67,140.68,9,3,0,0.0
+2024,Yuzvendra Chahal,Rajasthan Royals,12,72,53,24.0,135.85,9,2,12,10.63
+2024,Trent Boult,Rajasthan Royals,12,68,52,11.33,130.77,8,2,17,10.19
+2024,Rohan Sethi,Rajasthan Royals,8,53,42,8.83,126.19,4,3,0,0.0
+2024,Jofra Archer,Rajasthan Royals,12,40,33,8.0,121.21,3,1,6,10.55
+2024,Rohan Saxena,Rajasthan Royals,8,18,14,9.0,128.57,2,0,5,10.67
+2024,Ravi Bishnoi,Rajasthan Royals,8,14,13,14.0,107.69,0,1,9,9.41
+2024,Virat Kohli,Royal Challengers Bengaluru,11,496,259,55.11,191.51,43,28,0,0.0
+2024,Dinesh Karthik,Royal Challengers Bengaluru,11,480,299,53.33,160.54,37,28,0,0.0
+2024,Faf du Plessis,Royal Challengers Bengaluru,12,241,153,21.91,157.52,19,14,0,0.0
+2024,Glenn Maxwell,Royal Challengers Bengaluru,6,216,122,36.0,177.05,9,18,5,10.5
+2024,Rajat Patidar,Royal Challengers Bengaluru,11,199,124,28.43,160.48,20,8,0,0.0
+2024,Blair Tennant,Royal Challengers Bengaluru,10,181,112,25.86,161.61,20,6,0,0.0
+2024,Mitchell Marsh,Royal Challengers Bengaluru,7,129,90,18.43,143.33,11,6,1,10.06
+2024,Shahbaz Ahmed,Royal Challengers Bengaluru,7,73,55,18.25,132.73,9,2,9,9.73
+2024,Cameron Green,Royal Challengers Bengaluru,3,48,33,24.0,145.45,4,3,2,7.8
+2024,Sandeep Sharma,Royal Challengers Bengaluru,12,43,34,43.0,126.47,4,1,23,10.1
+2024,Hemant Gupta,Royal Challengers Bengaluru,12,37,29,37.0,127.59,2,3,13,10.8
+2024,Josh Hazlewood,Royal Challengers Bengaluru,8,24,26,24.0,92.31,1,1,11,10.21
+2024,Mohammed Siraj,Royal Challengers Bengaluru,11,23,23,5.75,100.0,1,1,11,9.46
+2024,Siddharth Chauhan,Royal Challengers Bengaluru,1,20,10,20.0,200.0,0,2,0,0.0
+2024,Arjun Nair,Royal Challengers Bengaluru,3,12,16,12.0,75.0,1,0,3,8.67
+2024,Harsh Kapoor,Royal Challengers Bengaluru,7,0,2,0.0,0.0,0,0,4,10.63
+2024,Heinrich Klaasen,Sunrisers Hyderabad,15,578,317,44.46,182.33,56,31,0,0.0
+2024,Travis Head,Sunrisers Hyderabad,14,455,250,35.0,182.0,34,30,0,0.0
+2024,Arjun Mehta,Sunrisers Hyderabad,10,274,182,34.25,150.55,18,14,0,0.0
+2024,Abhishek Sharma,Sunrisers Hyderabad,11,267,146,29.67,182.88,30,10,6,10.65
+2024,Ishan Bhatt,Sunrisers Hyderabad,14,259,171,23.55,151.46,20,14,0,0.0
+2024,Aiden Markram,Sunrisers Hyderabad,14,224,172,18.67,130.23,19,11,0,0.0
+2024,Nitish Kumar Reddy,Sunrisers Hyderabad,9,133,98,14.78,135.71,19,3,8,10.64
+2024,Nikhil Iyengar,Sunrisers Hyderabad,11,108,65,21.6,166.15,12,4,0,0.0
+2024,Pat Cummins,Sunrisers Hyderabad,7,87,57,29.0,152.63,8,2,9,8.54
+2024,Shardul Thakur,Sunrisers Hyderabad,11,85,60,10.62,141.67,9,4,21,9.15
+2024,Chirag Verma,Sunrisers Hyderabad,14,75,53,18.75,141.51,6,4,20,9.84
+2024,Marco Jansen,Sunrisers Hyderabad,7,71,41,17.75,173.17,4,6,7,10.83
+2024,Bhuvneshwar Kumar,Sunrisers Hyderabad,13,65,43,16.25,151.16,5,3,19,9.37
+2024,Mihir Naik,Sunrisers Hyderabad,12,55,39,55.0,141.03,4,3,7,9.93
+2024,Lungi Ngidi,Sunrisers Hyderabad,3,14,11,14.0,127.27,0,1,0,12.89
+2025,Ruturaj Gaikwad,Chennai Super Kings,11,519,345,64.88,150.43,53,20,0,0.0
+2025,MS Dhoni,Chennai Super Kings,11,302,203,30.2,148.77,26,14,0,0.0
+2025,Ravindra Jadeja,Chennai Super Kings,11,222,171,31.71,129.82,19,10,12,8.72
+2025,Harsh Mehta,Chennai Super Kings,9,188,140,37.6,134.29,18,7,0,0.0
+2025,Aniket Shetty,Chennai Super Kings,5,169,84,42.25,201.19,14,11,0,0.0
+2025,Jamie Carver,Chennai Super Kings,11,95,75,13.57,126.67,7,4,0,0.0
+2025,Shivam Dube,Chennai Super Kings,5,74,59,74.0,125.42,7,2,4,8.67
+2025,Ravichandran Ashwin,Chennai Super Kings,12,51,54,8.5,94.44,5,1,15,9.28
+2025,Dewald Brevis,Chennai Super Kings,9,42,38,6.0,110.53,2,2,0,0.0
+2025,Sam Curran,Chennai Super Kings,5,32,29,8.0,110.34,5,0,8,12.44
+2025,Rachin Ravindra,Chennai Super Kings,3,30,17,15.0,176.47,3,2,1,7.6
+2025,Noor Ahmad,Chennai Super Kings,6,23,9,23.0,255.56,2,2,8,8.83
+2025,Harsh Deshmukh,Chennai Super Kings,11,22,13,7.33,169.23,2,2,9,9.66
+2025,Mustafizur Rahman,Chennai Super Kings,4,11,12,11.0,91.67,0,1,1,12.0
+2025,Matheesha Pathirana,Chennai Super Kings,6,8,5,8.0,160.0,1,0,7,7.1
+2025,Maheesh Theekshana,Chennai Super Kings,3,3,4,3.0,75.0,0,0,2,9.3
+2025,Arjun Banerjee,Chennai Super Kings,10,2,7,1.0,28.57,0,0,8,9.23
+2025,KL Rahul,Delhi Capitals,9,318,211,45.43,150.71,29,13,0,0.0
+2025,Faf du Plessis,Delhi Capitals,12,257,179,23.36,143.58,15,16,0,0.0
+2025,Axar Patel,Delhi Capitals,12,244,140,30.5,174.29,21,17,11,8.16
+2025,Jaco Steyl,Delhi Capitals,9,241,188,48.2,128.19,21,8,6,10.09
+2025,Parth Joshi,Delhi Capitals,11,195,139,21.67,140.29,20,6,0,0.0
+2025,Cooper Garrick,Delhi Capitals,12,173,124,24.71,139.52,17,7,0,0.0
+2025,Tejas Tiwari,Delhi Capitals,9,117,80,16.71,146.25,10,5,0,0.0
+2025,Mitchell Starc,Delhi Capitals,5,109,68,54.5,160.29,10,5,11,7.69
+2025,Tristan Stubbs,Delhi Capitals,5,97,56,24.25,173.21,10,6,0,0.0
+2025,Karan Shetty,Delhi Capitals,13,90,63,18.0,142.86,5,6,15,7.78
+2025,Kuldeep Yadav,Delhi Capitals,13,85,80,12.14,106.25,8,2,19,9.09
+2025,Rohan Bose,Delhi Capitals,3,71,45,23.67,157.78,2,7,1,12.0
+2025,Prasidh Krishna,Delhi Capitals,12,35,35,17.5,100.0,3,0,13,9.36
+2025,Avesh Khan,Delhi Capitals,12,18,22,4.5,81.82,2,0,8,8.69
+2025,Sherfane Rutherford,Delhi Capitals,4,17,9,8.5,188.89,2,1,1,12.5
+2025,Alzarri Joseph,Delhi Capitals,2,11,5,11.0,220.0,1,1,1,10.67
+2025,Jos Buttler,Gujarat Titans,14,504,275,42.0,183.27,51,25,0,0.0
+2025,Rahul Tewatia,Gujarat Titans,13,387,257,38.7,150.58,41,12,5,8.52
+2025,Sai Sudharsan,Gujarat Titans,14,321,181,26.75,177.35,34,15,0,0.0
+2025,Washington Sundar,Gujarat Titans,10,235,145,33.57,162.07,22,12,10,8.25
+2025,Romario Shepherd,Gujarat Titans,7,193,116,32.17,166.38,15,10,7,10.31
+2025,Ishan Bhatt,Gujarat Titans,10,181,114,30.17,158.77,10,15,0,0.0
+2025,Shubman Gill,Gujarat Titans,14,156,113,11.14,138.05,15,6,0,0.0
+2025,Parth Patel,Gujarat Titans,8,122,98,24.4,124.49,13,4,0,0.0
+2025,Jitesh Sharma,Gujarat Titans,2,80,52,40.0,153.85,7,4,0,0.0
+2025,Rashid Khan,Gujarat Titans,13,69,49,13.8,140.82,6,3,14,8.74
+2025,Kagiso Rabada,Gujarat Titans,12,43,35,6.14,122.86,3,2,15,10.43
+2025,Naveen Menon,Gujarat Titans,11,43,31,14.33,138.71,5,1,10,8.15
+2025,Tushar Deshpande,Gujarat Titans,6,20,17,6.67,117.65,1,1,9,7.9
+2025,Yash Dayal,Gujarat Titans,10,10,18,2.0,55.56,1,0,8,11.87
+2025,Mohammed Siraj,Gujarat Titans,10,2,7,0.67,28.57,0,0,10,9.85
+2025,Andre Russell,Kolkata Knight Riders,10,448,280,49.78,160.0,39,24,10,12.2
+2025,Rinku Singh,Kolkata Knight Riders,11,335,198,30.45,169.19,26,23,0,0.0
+2025,Ajinkya Rahane,Kolkata Knight Riders,9,289,173,36.12,167.05,22,16,0,0.0
+2025,Rovman Powell,Kolkata Knight Riders,12,243,169,27.0,143.79,20,12,0,0.0
+2025,Quinton de Kock,Kolkata Knight Riders,5,205,111,68.33,184.68,19,12,0,0.0
+2025,Nikhil Gupta,Kolkata Knight Riders,4,184,121,46.0,152.07,15,9,0,0.0
+2025,Arjun Patel,Kolkata Knight Riders,11,104,78,13.0,133.33,10,5,0,0.0
+2025,Marcus Stoinis,Kolkata Knight Riders,4,95,65,47.5,146.15,9,2,5,11.36
+2025,Venkatesh Iyer,Kolkata Knight Riders,4,86,61,28.67,140.98,12,2,2,14.31
+2025,Rahmanullah Gurbaz,Kolkata Knight Riders,4,59,34,14.75,173.53,5,4,0,0.0
+2025,Harshit Rana,Kolkata Knight Riders,9,46,39,15.33,117.95,5,1,4,9.56
+2025,Anrich Nortje,Kolkata Knight Riders,5,33,18,16.5,183.33,1,3,4,10.74
+2025,Varun Chakravarthy,Kolkata Knight Riders,11,29,18,14.5,161.11,1,2,10,9.68
+2025,Nikhil Zaveri,Kolkata Knight Riders,11,24,16,8.0,150.0,2,1,9,9.91
+2025,Sunil Narine,Kolkata Knight Riders,7,22,24,3.67,91.67,0,1,16,7.18
+2025,Sarthak Banerjee,Kolkata Knight Riders,9,13,12,13.0,108.33,0,1,11,9.48
+2025,Siddharth Bhatt,Kolkata Knight Riders,6,3,6,1.5,50.0,0,0,5,9.94
+2025,David Miller,Lucknow Super Giants,11,367,235,33.36,156.17,33,17,0,0.0
+2025,Rishabh Pant,Lucknow Super Giants,11,329,204,32.9,161.27,25,20,0,0.0
+2025,Johan Meyer,Lucknow Super Giants,7,244,132,48.8,184.85,18,17,0,0.0
+2025,Blair Cranston,Lucknow Super Giants,10,235,146,33.57,160.96,18,14,0,0.0
+2025,Lakshya Zaveri,Lucknow Super Giants,11,198,151,22.0,131.13,19,7,0,0.0
+2025,Aiden Markram,Lucknow Super Giants,10,163,115,18.11,141.74,17,6,0,0.0
+2025,Shahbaz Ahmed,Lucknow Super Giants,10,125,93,17.86,134.41,13,5,9,8.86
+2025,Sarthak Chauhan,Lucknow Super Giants,4,120,71,60.0,169.01,15,4,0,0.0
+2025,Vihaan Dhillon,Lucknow Super Giants,8,98,68,16.33,144.12,7,6,4,10.05
+2025,Liam Livingstone,Lucknow Super Giants,7,54,46,7.71,117.39,5,2,8,8.85
+2025,Nicholas Pooran,Lucknow Super Giants,3,43,26,14.33,165.38,3,2,0,0.0
+2025,Mohit Sharma,Lucknow Super Giants,12,41,48,10.25,85.42,5,0,17,9.55
+2025,Arjun Yadav,Lucknow Super Giants,8,33,28,11.0,117.86,5,0,10,8.69
+2025,Dev Dhillon,Lucknow Super Giants,10,32,36,10.67,88.89,3,1,11,9.21
+2025,Mayank Yadav,Lucknow Super Giants,12,29,21,5.8,138.1,3,2,17,8.83
+2025,Manav Iyengar,Lucknow Super Giants,5,16,14,16.0,114.29,1,1,5,8.84
+2025,Arjun Bajwa,Lucknow Super Giants,4,11,16,5.5,68.75,0,1,2,11.0
+2025,Rohit Sharma,Mumbai Indians,13,626,359,62.6,174.37,61,29,0,0.0
+2025,Suryakumar Yadav,Mumbai Indians,14,438,258,43.8,169.77,37,25,0,0.0
+2025,Tilak Varma,Mumbai Indians,14,403,211,36.64,191.0,33,26,0,0.0
+2025,Hardik Pandya,Mumbai Indians,11,222,149,22.2,148.99,15,13,17,10.47
+2025,Ishan Bajwa,Mumbai Indians,10,177,122,22.12,145.08,14,10,0,0.0
+2025,Deepak Chahar,Mumbai Indians,13,149,79,74.5,188.61,12,10,14,8.87
+2025,Karan Sethi,Mumbai Indians,9,141,104,28.2,135.58,15,5,0,0.0
+2025,Tim David,Mumbai Indians,7,130,76,21.67,171.05,10,8,0,14.33
+2025,Dev Rawat,Mumbai Indians,10,130,95,21.67,136.84,11,8,6,10.58
+2025,Harshal Patel,Mumbai Indians,12,94,70,31.33,134.29,3,7,17,8.67
+2025,Jatin Yadav,Mumbai Indians,4,55,35,27.5,157.14,5,2,0,0.0
+2025,Kunal Pillai,Mumbai Indians,8,31,16,31.0,193.75,2,2,12,8.17
+2025,Trent Boult,Mumbai Indians,13,12,16,6.0,75.0,0,0,20,8.46
+2025,Jasprit Bumrah,Mumbai Indians,13,1,2,1.0,50.0,0,0,24,7.36
+2025,Hemant Saxena,Mumbai Indians,3,0,0,0.0,0.0,0,0,2,6.0
+2025,Shreyas Iyer,Punjab Kings,11,348,211,38.67,164.93,28,19,0,0.0
+2025,Kabir Mehta,Punjab Kings,12,348,209,38.67,166.51,35,19,0,0.0
+2025,Shimron Hetmyer,Punjab Kings,11,333,177,30.27,188.14,25,21,0,0.0
+2025,Tanmay Pillai,Punjab Kings,8,201,139,33.5,144.6,14,13,0,0.0
+2025,Aditya Yadav,Punjab Kings,5,157,90,52.33,174.44,16,7,0,0.0
+2025,Glenn Maxwell,Punjab Kings,9,145,85,18.12,170.59,16,7,6,10.26
+2025,Daryl Mitchell,Punjab Kings,7,144,112,24.0,128.57,14,3,8,10.74
+2025,Marco Jansen,Punjab Kings,9,117,82,16.71,142.68,13,3,9,11.88
+2025,Tejas Reddy,Punjab Kings,9,77,45,38.5,171.11,10,3,12,8.48
+2025,Kabir Reddy,Punjab Kings,7,77,42,15.4,183.33,4,7,0,0.0
+2025,Yuzvendra Chahal,Punjab Kings,11,58,29,19.33,200.0,4,5,13,9.91
+2025,Kunal Menon,Punjab Kings,5,45,22,45.0,204.55,3,4,5,8.27
+2025,Tane Waddell,Punjab Kings,2,40,26,40.0,153.85,2,3,0,10.5
+2025,Umesh Yadav,Punjab Kings,8,29,31,5.8,93.55,2,1,11,10.1
+2025,Arjun Kulkarni,Punjab Kings,8,14,16,4.67,87.5,2,0,8,9.35
+2025,Arshdeep Singh,Punjab Kings,10,8,7,8.0,114.29,1,0,2,10.38
+2025,Rohan Sethi,Rajasthan Royals,9,213,145,30.43,146.9,21,8,0,0.0
+2025,Wanindu Hasaranga,Rajasthan Royals,10,181,125,22.62,144.8,15,9,6,9.62
+2025,Yashasvi Jaiswal,Rajasthan Royals,9,141,99,15.67,142.42,15,5,0,0.0
+2025,Rohan Saxena,Rajasthan Royals,10,141,104,23.5,135.58,7,10,5,8.74
+2025,Sanju Samson,Rajasthan Royals,8,135,97,19.29,139.18,12,6,0,0.0
+2025,Kunal Zaveri,Rajasthan Royals,10,129,95,14.33,135.79,11,5,0,0.0
+2025,Vijay Shankar,Rajasthan Royals,6,128,90,21.33,142.22,13,3,1,11.09
+2025,Lockie Ferguson,Rajasthan Royals,11,127,105,21.17,120.95,11,5,9,9.33
+2025,Pranav Sinha,Rajasthan Royals,11,126,90,12.6,140.0,9,8,0,0.0
+2025,Riyan Parag,Rajasthan Royals,4,87,68,21.75,127.94,8,3,1,10.91
+2025,Jofra Archer,Rajasthan Royals,10,87,69,14.5,126.09,11,1,12,9.78
+2025,T Natarajan,Rajasthan Royals,10,33,19,11.0,173.68,3,2,10,8.51
+2025,Dhruv Jurel,Rajasthan Royals,3,33,27,11.0,122.22,4,1,0,0.0
+2025,Oliver Whitlock,Rajasthan Royals,2,27,11,27.0,245.45,2,2,3,11.17
+2025,Ravi Bishnoi,Rajasthan Royals,8,23,25,7.67,92.0,1,1,5,9.95
+2025,Virat Kohli,Royal Challengers Bengaluru,11,307,209,30.7,146.89,28,12,0,0.0
+2025,Phil Salt,Royal Challengers Bengaluru,8,295,174,49.17,169.54,24,18,0,0.0
+2025,Krunal Pandya,Royal Challengers Bengaluru,11,215,145,26.88,148.28,19,9,7,9.82
+2025,Blair Tennant,Royal Challengers Bengaluru,11,180,122,20.0,147.54,18,8,0,0.0
+2025,Gaurav Rao,Royal Challengers Bengaluru,10,178,122,17.8,145.9,24,6,0,0.0
+2025,Rajat Patidar,Royal Challengers Bengaluru,9,168,98,21.0,171.43,18,9,0,0.0
+2025,Mitchell Marsh,Royal Challengers Bengaluru,8,132,78,16.5,169.23,17,4,4,9.84
+2025,Bhuvneshwar Kumar,Royal Challengers Bengaluru,12,124,83,17.71,149.4,10,7,8,9.05
+2025,Shardul Thakur,Royal Challengers Bengaluru,7,88,70,17.6,125.71,9,2,5,10.9
+2025,Siddharth Chauhan,Royal Challengers Bengaluru,7,66,58,13.2,113.79,5,3,0,0.0
+2025,Arjun Nair,Royal Challengers Bengaluru,5,61,41,20.33,148.78,3,5,2,11.14
+2025,Sandeep Sharma,Royal Challengers Bengaluru,12,44,27,11.0,162.96,3,2,19,9.88
+2025,Josh Hazlewood,Royal Challengers Bengaluru,11,7,16,1.4,43.75,0,0,14,9.5
+2025,Pranav Mehta,Royal Challengers Bengaluru,7,7,12,7.0,58.33,0,0,4,11.73
+2025,Dilan Pathmasiri,Royal Challengers Bengaluru,3,7,9,7.0,77.78,1,0,4,9.88
+2025,Travis Head,Sunrisers Hyderabad,10,291,163,32.33,178.53,19,21,0,0.0
+2025,Heinrich Klaasen,Sunrisers Hyderabad,7,287,142,47.83,202.11,27,18,0,0.0
+2025,Ishan Kishan,Sunrisers Hyderabad,6,217,129,43.4,168.22,22,11,0,0.0
+2025,Yash Sinha,Sunrisers Hyderabad,10,209,152,29.86,137.5,22,7,0,0.0
+2025,Abhishek Sharma,Sunrisers Hyderabad,7,150,89,25.0,168.54,14,8,0,10.5
+2025,Nikhil Iyengar,Sunrisers Hyderabad,9,147,103,49.0,142.72,18,2,0,0.0
+2025,Sarthak Iyengar,Sunrisers Hyderabad,7,116,73,29.0,158.9,8,8,4,10.93
+2025,Pat Cummins,Sunrisers Hyderabad,11,95,68,19.0,139.71,11,3,11,9.51
+2025,Nitish Kumar Reddy,Sunrisers Hyderabad,6,94,68,15.67,138.24,8,4,0,10.5
+2025,Chirag Kulkarni,Sunrisers Hyderabad,8,88,79,14.67,111.39,5,5,0,0.0
+2025,Mohammed Shami,Sunrisers Hyderabad,11,60,44,15.0,136.36,2,4,20,10.05
+2025,Mihir Naik,Sunrisers Hyderabad,10,44,30,11.0,146.67,4,2,13,8.37
+2025,Lungi Ngidi,Sunrisers Hyderabad,8,23,23,5.75,100.0,2,0,7,8.86
+2025,Chirag Verma,Sunrisers Hyderabad,7,20,10,20.0,200.0,2,1,6,11.12
+2025,Arjun Mehta,Sunrisers Hyderabad,2,14,16,7.0,87.5,1,1,0,0.0
+2025,Ewan Lowry,Sunrisers Hyderabad,2,0,0,0.0,0.0,0,0,1,12.33
